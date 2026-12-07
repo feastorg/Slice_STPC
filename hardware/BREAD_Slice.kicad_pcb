@@ -3577,7 +3577,7 @@
 		(uuid "3ca9a400-76c6-4929-a99e-31634ddcafa0")
 		(at 96.1 95.1 -90)
 		(tags "SparkFun Open Source Hardware Gear")
-		(property "Reference" "Ref**"
+		(property "Reference" "LOGO1"
 			(at 0 -4.5 270)
 			(layer "F.Fab")
 			(hide yes)
