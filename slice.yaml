@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.0 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.0'
+# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.2'
 id: slice-stpc
 name: Stepper Motor Controller Carrier
 summary: Carrier for up to four Stepper_card modules (DRV8825) with SPI encoder feedback and RP2040 MCU.
@@ -13,9 +13,10 @@ hardware:
     dimensions: 100mm x 145mm
     thickness: 1.6mm
   mounting:
-    pattern: null
+    pattern: slice-L-v0
   mcu:
     form_factor: pico
+  core: v1
 interfaces:
   host:
     address_default: null
