@@ -49,11 +49,8 @@ cards, not to this board.
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / Stepper / SLC_STPC / R2 11-2026`.
+  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r1 12-2026`.
 - Tested: no bench records yet.
-- Known issues:
-  [#6](https://github.com/feastorg/Slice_STPC/issues/6) (the rest of the
-  template fix pack).
 
 ## Use
 

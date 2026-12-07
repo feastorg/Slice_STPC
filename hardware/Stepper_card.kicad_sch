@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "dbe0ba16-8f83-4440-8865-b268356f15e9")
 	(paper "A4")
+	(title_block
+		(title "Stepper card socket (sheet used four times)")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "KMLib_Connectors:PCIE-036-02-X-D-TH"
 			(pin_names
