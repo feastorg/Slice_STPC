@@ -5,8 +5,9 @@
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
 	(paper "A3")
 	(title_block
-		(title "Slice_STPC")
-		(rev "0.00")
+		(title "BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r1 12-2026")
+		(date "2026-12")
+		(rev "G3 r1")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"

@@ -15711,8 +15711,8 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nStepper\nSLC_STPC\nR2 11-2026"
-		(at 94.8 126.2 270)
+	(gr_text "BREAD Slice\nStepper Motor Controller Carrier\nSLC_STPC\nG3 r1 12-2026"
+		(at 94.8 58 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
 		(effects

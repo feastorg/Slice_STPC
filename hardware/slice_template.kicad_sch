@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "036a9c01-9729-44e7-aed4-04aeae3c066b")
 	(paper "A3")
+	(title_block
+		(title "Slice template: bus connector, Pico, 12 V to 5 V buck, LED")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Jumper:SolderJumper_2_Bridged"
 			(pin_numbers
