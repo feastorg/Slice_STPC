@@ -7246,7 +7246,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00505cd8-2574-4ea5-a689-d4933582db97")
-		(property "Reference" "A1"
+		(property "Reference" "A2"
 			(at 291.7033 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +7424,7 @@
 		(instances
 			(project ""
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
-					(reference "A1")
+					(reference "A2")
 					(unit 1)
 				)
 			)

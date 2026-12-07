@@ -654,7 +654,7 @@
 		(layer "F.Cu")
 		(uuid "16045f62-f955-437b-9780-035ffbe129df")
 		(at 130.69 157.1375 180)
-		(property "Reference" "A1"
+		(property "Reference" "A2"
 			(at 9 52.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -1939,7 +1939,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(A1-VBUS-Pad40)")
+			(net "unconnected-(A2-VBUS-Pad40)")
 			(pinfunction "VBUS")
 			(pintype "power_out")
 			(uuid "574431b4-5424-4cd8-ac62-faafd85e6ae0")
