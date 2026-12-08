@@ -8301,6 +8301,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 69.85 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b8e53cf6-8048-4959-a1d1-e1417b9985da")
 		)
@@ -10221,6 +10232,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07680KL"
+			(at 224.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc03d3aa-5494-4a9e-9f14-32399e1839aa")
 		)
@@ -10336,6 +10358,17 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0797K6L"
+			(at 232.41 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10488,15 +10521,14 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47n"
-			(at 242.57 39.37 0)
+		(property "Value" "47n 25V C0G"
+			(at 240.03 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
@@ -10522,6 +10554,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 240.03 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C473J3GACTU"
 			(at 240.03 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10720,6 +10763,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-073K01L"
+			(at 247.65 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d7827d0-3839-4638-85b8-33d124d56aee")
 		)
@@ -10902,6 +10956,17 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0747KL"
+			(at 262.89 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11096,6 +11161,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0717K8L"
+			(at 270.51 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9dd859ea-4165-4623-8014-5de2d6113c47")
 		)
@@ -11242,7 +11318,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10n 25V C0G"
 			(at 280.67 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11276,6 +11352,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 278.13 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C103J3GACTU"
 			(at 278.13 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11468,6 +11555,17 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 285.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
