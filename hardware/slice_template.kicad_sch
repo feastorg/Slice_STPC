@@ -5,7 +5,7 @@
 	(uuid "036a9c01-9729-44e7-aed4-04aeae3c066b")
 	(paper "A3")
 	(title_block
-		(title "Slice template: bus connector, Pico, 12 V to 5 V buck, LED")
+		(title "SLC_STPC G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)

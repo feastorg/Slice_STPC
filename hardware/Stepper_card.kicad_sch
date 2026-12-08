@@ -5,7 +5,7 @@
 	(uuid "dbe0ba16-8f83-4440-8865-b268356f15e9")
 	(paper "A4")
 	(title_block
-		(title "Stepper card socket (sheet used four times)")
+		(title "SLC_STPC G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
