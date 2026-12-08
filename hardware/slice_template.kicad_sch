@@ -4490,7 +4490,7 @@
 		)
 		(uuid "757f0dd6-de53-42d7-9331-f2d97b846ebd")
 	)
-	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply."
+	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply.\n- 3V3 budget: +3V3 (U3, R2, R9 and pins A11/B11 of the four card slots J3-J6) comes from the Pico regulator,\n  rated 300 mA. The Pico takes all its power from VSYS through D2 (BAT54WS, 200 mA), so D2 sets the limit:\n  the Pico and the four cards' 3V3 loads together must stay under 200 mA through D2."
 		(exclude_from_sim no)
 		(at 14.478 252.984 0)
 		(effects
