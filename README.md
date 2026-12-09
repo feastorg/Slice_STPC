@@ -9,7 +9,7 @@ e-stop is low.
 **Board:** L, 100 × 145 mm · **MCU:** Raspberry Pi Pico (RP2040) ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_STPC/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_STPC/)
 
 ## Connections
 
