@@ -14,6 +14,10 @@ hardware:
     thickness: 1.6mm
   mounting:
     pattern: slice-L-v0
+  exceptions:
+  - item: copper
+    reason: the 6 A motor supply passes 2.35 mm of F.Cu at U2, a 20 K rise on 1 oz and 6 K on 2 oz (IPC-2221)
+    retire_by: r2 widens the motor supply copper at Q1 and U2
   mcu:
     form_factor: pico
   core: v1
