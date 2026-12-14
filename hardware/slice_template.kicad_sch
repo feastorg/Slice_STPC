@@ -10078,7 +10078,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCA9306DCUR"
+		(property "Value" "PCA9306DCTR"
 			(at 58.42 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10089,7 +10089,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 54.61 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10111,7 +10111,7 @@
 				)
 			)
 		)
-		(property "Part #" "PCA9306DCUR"
+		(property "Part #" "PCA9306DCTR"
 			(at 46.99 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10794,7 +10794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCA9306DCUR"
+		(property "Value" "PCA9306DCTR"
 			(at 129.54 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10805,7 +10805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+		(property "Footprint" "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
 			(at 125.73 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10827,7 +10827,7 @@
 				)
 			)
 		)
-		(property "Part #" "PCA9306DCUR"
+		(property "Part #" "PCA9306DCTR"
 			(at 118.11 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
