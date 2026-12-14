@@ -7172,7 +7172,7 @@
 			(uuid "2513a3cf-5539-49c6-ba0f-e57e8d240dcc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/RJ45_Connfly_DS1128-09.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10564,7 +10564,7 @@
 			(uuid "2254e344-205c-4b2d-a89a-4fcaadfc9a23")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_TE-Connectivity.3dshapes/TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/TerminalBlock_282834-4_DB125.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10992,7 +10992,7 @@
 			(uuid "80a2e4ac-1426-4335-8d51-c046e7d273bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_TE-Connectivity.3dshapes/TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/TerminalBlock_282834-4_DB125.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15955,7 +15955,7 @@
 			(uuid "c5398342-af91-4dad-991b-81354e83a525")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/RJ45_Connfly_DS1128-09.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21708,7 +21708,7 @@
 			(uuid "e327322a-91fe-4298-b0f2-4e8671219f88")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_TE-Connectivity.3dshapes/TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/TerminalBlock_282834-4_DB125.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24431,7 +24431,7 @@
 			(uuid "f72b5977-4432-4c3c-bfe9-83fbb85d8944")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/RJ45_Connfly_DS1128-09.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26573,7 +26573,7 @@
 			(uuid "cdb25c1f-085c-400e-8861-873374d0eb8d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_TE-Connectivity.3dshapes/TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/TerminalBlock_282834-4_DB125.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35067,7 +35067,7 @@
 			(uuid "5f4bfde3-1cd7-4e24-920e-6e00f8c9bb38")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Connfly_DS1128-09-S8xx-S_Horizontal.step"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/RJ45_Connfly_DS1128-09.step"
 			(offset
 				(xyz 0 0 0)
 			)
