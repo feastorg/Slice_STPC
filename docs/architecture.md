@@ -33,7 +33,7 @@ This Slice drives four stepper motors from StepStick driver modules for BREADS-c
 ## 🔋 Power Domains
 
 - Logic power: the bus 12 V feeds the AP63205 buck (5 V); the slice 5 V enters the
-  Pico's VSYS through D1, and the Pico's 3.3 V feeds the four driver sockets' logic. The
+  Pico's VSYS through D2, and the Pico's 3.3 V feeds the four driver sockets' logic. The
   Pico's VBUS is left unconnected.
 - Motor power (VM): 12-24 V nominal on J1, up to 6 A for all four axes. Q1 blocks
   reverse polarity; U2, a TPS26630 eFuse, switches VM, limits it to 6 A (latch-off

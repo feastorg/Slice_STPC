@@ -11622,7 +11622,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 313.69 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)

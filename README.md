@@ -40,11 +40,18 @@ Each socket has four solder jumpers, set for the module fitted:
 | --- | --- | --- | --- |
 | MS1 | MS1 | UART address bit 0 | microstep bit, bridge = high |
 | MS2 | MS2 | UART address bit 1 | microstep bit, bridge = high |
-| MS3/UART (3-pad) | 4th from EN | UART side bridged (XDG, BTT modules) | bridge to the +3V3 side for MS3 high, or leave open |
+| MS3/UART (3-pad) | 4th from EN | UART side bridged (modules with UART on this pin, e.g. XDG) | **cut the default UART bridge**; bridge to the +3V3 side for MS3 high, or leave open |
 | RST (3-pad) | 5th from EN | open; bridge to UART for modules that carry UART on this pin (BTT TMC2209 V1.3) | bridge to SLP |
 
 MS1 and MS2 come bridged so that socket *n* answers at UART address *n*
 (A3: open/open, A4: MS1, A5: MS2, A6: both).
+
+Check the module's own pin map before fitting it. Some TMC2209 modules carry
+SPREAD, not UART, on the 4th pin: with the default bridge, SPREAD follows the
+UART line, so cut that bridge and bridge RST to UART instead. An A4988 or
+DRV8825 fitted with the default jumpers reads MS3 high from the idle UART line
+and its MS1/MS2 address straps as microstep bits: set all three for the step
+size wanted.
 
 ## Pico pin map
 
@@ -84,13 +91,18 @@ requires of a G3 board.
 - Motor supply: 12-24 V on J1, up to 6 A total for the four axes. Q1 blocks a
   reversed supply. U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
+- With TMC2209 modules keep the motor supply at or below 28 V: their motor
+  supply maximum (29 V) is below U2's over-voltage trip (34.3 V).
 - A fault (over-current, over-voltage) latches the motor supply off until GPIO3
   is cycled or the power is; GPIO5 reads LOW while latched.
 - TMC2209 modules lose their UART settings when the motor supply is off:
   firmware sends them again after turning it on.
 - The bus jumpers JP1-JP4 are bridged by default; cut one to isolate that bus
   line from the Pico. The bus stays 5 V: U4 and U5 translate it to the Pico's
-  3.3 V ([#11](https://github.com/feastorg/Slice_STPC/issues/11)).
+  3.3 V ([#11](https://github.com/feastorg/Slice_STPC/issues/11)). Drive INT
+  open-drain (low, or released): another Slice may pull it low while this one
+  drives it high, and U5 would join the two. STPC fits no pull-up on INT (R19 is
+  not fitted): the controller provides it.
 
 ### E-stop
 
