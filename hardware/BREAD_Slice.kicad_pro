@@ -653,22 +653,6 @@
     [
       "a4d66d05-b498-454f-8d54-68b671c284b9",
       "slice_template"
-    ],
-    [
-      "f4526ff2-fe07-4467-a937-911c014d52e3",
-      "Stepper_card"
-    ],
-    [
-      "f5513ef3-0e61-46f0-9947-38308ddef54a",
-      "Stepper_card1"
-    ],
-    [
-      "f619a8b7-4532-47fb-ad5f-06ccb6ce9665",
-      "Stepper_card2"
-    ],
-    [
-      "d8306a08-064c-4eaa-a20b-e93bd3d278a4",
-      "Stepper_card3"
     ]
   ],
   "text_variables": {

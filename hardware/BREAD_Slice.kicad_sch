@@ -4579,17 +4579,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 87.63) (xy 120.65 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "0640d9bf-630f-4c46-a0fd-4691e7a4344f")
-	)
-	(wire
-		(pts
 			(xy 45.72 142.24) (xy 54.61 142.24)
 		)
 		(stroke
@@ -4607,16 +4596,6 @@
 			(type default)
 		)
 		(uuid "16392ecf-01f7-487b-acb8-7c5287f6258b")
-	)
-	(wire
-		(pts
-			(xy 91.44 135.89) (xy 91.44 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a113d3f-3064-49b0-8422-2c13b0e29c95")
 	)
 	(wire
 		(pts
@@ -4640,16 +4619,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 113.03) (xy 158.75 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31b4a59b-ca1b-4740-ae83-b267433a4299")
-	)
-	(wire
-		(pts
 			(xy 45.72 80.01) (xy 113.03 80.01)
 		)
 		(stroke
@@ -4658,17 +4627,6 @@
 			(color 194 0 194 1)
 		)
 		(uuid "32f4f2c9-60fc-4862-83d0-16c74d12a96d")
-	)
-	(wire
-		(pts
-			(xy 250.19 87.63) (xy 250.19 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "35baedf6-9947-4638-8bfd-7cdc766e1b40")
 	)
 	(wire
 		(pts
@@ -4692,49 +4650,6 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 95.25) (xy 326.39 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "3fd989ee-873d-4907-b5b0-1f93adf62b29")
-	)
-	(wire
-		(pts
-			(xy 285.75 130.81) (xy 288.29 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45532ba7-a985-4fa8-9942-751039d4304b")
-	)
-	(wire
-		(pts
-			(xy 265.43 99.06) (xy 330.2 99.06)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "45983a12-8c3a-4285-8694-7f225e88db49")
-	)
-	(wire
-		(pts
-			(xy 177.8 80.01) (xy 177.8 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "4763be1e-dbff-4361-ad11-f9641dd16dbc")
-	)
-	(wire
-		(pts
 			(xy 45.72 172.72) (xy 54.61 172.72)
 		)
 		(stroke
@@ -4742,17 +4657,6 @@
 			(type default)
 		)
 		(uuid "497cbbb3-baae-4a04-9d77-383bc2524603")
-	)
-	(wire
-		(pts
-			(xy 113.03 80.01) (xy 113.03 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "4ea7e898-efd6-41f5-98aa-45f448ce1391")
 	)
 	(wire
 		(pts
@@ -4773,26 +4677,6 @@
 			(type default)
 		)
 		(uuid "583de2ee-2fe7-43ed-b16b-353b9b369f6f")
-	)
-	(wire
-		(pts
-			(xy 214.63 113.03) (xy 223.52 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f6d1a37-89b2-4fbb-8c45-939c40306a39")
-	)
-	(wire
-		(pts
-			(xy 214.63 115.57) (xy 223.52 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64d6fa45-e8a2-4be9-8eef-ff63cf7bdf25")
 	)
 	(wire
 		(pts
@@ -4837,27 +4721,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 83.82) (xy 116.84 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "6c298823-ef1e-4529-933c-ff33d46179f4")
-	)
-	(wire
-		(pts
-			(xy 279.4 115.57) (xy 288.29 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "710d93d6-06b4-4193-9b9d-00c1445956fa")
-	)
-	(wire
-		(pts
 			(xy 185.42 87.63) (xy 250.19 87.63)
 		)
 		(stroke
@@ -4879,16 +4742,6 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 135.89) (xy 285.75 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "792f31a8-0de1-48c7-b50b-ecba88c3ee8a")
-	)
-	(wire
-		(pts
 			(xy 45.72 34.29) (xy 52.07 34.29)
 		)
 		(stroke
@@ -4896,28 +4749,6 @@
 			(type default)
 		)
 		(uuid "7a418e7d-c796-45cf-8815-1e3c9b506ac6")
-	)
-	(wire
-		(pts
-			(xy 314.96 87.63) (xy 314.96 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "7cb02e98-c74e-4234-8ab4-a2e11bf8da3e")
-	)
-	(wire
-		(pts
-			(xy 185.42 87.63) (xy 185.42 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "7d065613-0722-4c3a-8d2a-fb1dc5a29fff")
 	)
 	(wire
 		(pts
@@ -4942,16 +4773,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 130.81) (xy 93.98 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83c99cb9-e20a-4e09-b735-96a4c62d4abd")
-	)
-	(wire
-		(pts
 			(xy 45.72 25.4) (xy 52.07 25.4)
 		)
 		(stroke
@@ -4973,48 +4794,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 80.01) (xy 307.34 80.01)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "912339ed-1140-4c22-a0b3-66d67ef30189")
-	)
-	(wire
-		(pts
-			(xy 200.66 99.06) (xy 200.66 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "97c69be4-0c27-4eac-b78d-419a5ba91402")
-	)
-	(wire
-		(pts
-			(xy 149.86 120.65) (xy 158.75 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98419766-79c3-4062-9628-7dc9ad50c7b9")
-	)
-	(wire
-		(pts
-			(xy 85.09 120.65) (xy 93.98 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99ff2e7c-e6b8-41d8-9efd-55bef4b4e5ef")
-	)
-	(wire
-		(pts
 			(xy 181.61 83.82) (xy 246.38 83.82)
 		)
 		(stroke
@@ -5026,27 +4805,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 130.81) (xy 158.75 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a50046a7-9a94-4b65-bf26-ae9780b0f76f")
-	)
-	(wire
-		(pts
-			(xy 135.89 99.06) (xy 135.89 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "a55acf52-85ad-49fb-901e-bfadfd63cd4c")
-	)
-	(wire
-		(pts
 			(xy 116.84 83.82) (xy 181.61 83.82)
 		)
 		(stroke
@@ -5055,27 +4813,6 @@
 			(color 194 0 194 1)
 		)
 		(uuid "a657acfe-0486-4b13-9274-5a31848be934")
-	)
-	(wire
-		(pts
-			(xy 181.61 83.82) (xy 181.61 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "a65dd3b6-1137-4501-87da-9d497ca0df49")
-	)
-	(wire
-		(pts
-			(xy 158.75 123.19) (xy 149.86 123.19)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-		)
-		(uuid "a9b68dec-74d8-4316-91cd-80d876ed3073")
 	)
 	(wire
 		(pts
@@ -5116,49 +4853,6 @@
 			(type default)
 		)
 		(uuid "ace0b7e8-5a50-47d8-a133-1b29a5f6a3c0")
-	)
-	(wire
-		(pts
-			(xy 279.4 120.65) (xy 288.29 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae1b55df-9465-4510-a3c2-e6515bde6915")
-	)
-	(wire
-		(pts
-			(xy 330.2 99.06) (xy 330.2 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "ae7b1249-2ada-4db0-a27f-59b0f95df0c9")
-	)
-	(wire
-		(pts
-			(xy 261.62 95.25) (xy 326.39 95.25)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "b18d4aaa-9ab2-4c90-a895-581118756f1c")
-	)
-	(wire
-		(pts
-			(xy 265.43 99.06) (xy 265.43 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "b27eec70-e442-4eb4-9e7c-70f01a0d7265")
 	)
 	(wire
 		(pts
@@ -5204,27 +4898,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 123.19) (xy 85.09 123.19)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-		)
-		(uuid "c6a6bfe4-fa3c-4566-bb64-43a4dcd31296")
-	)
-	(wire
-		(pts
-			(xy 196.85 95.25) (xy 196.85 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "c74548d5-a235-49c4-bdb3-d88f3bad2d7d")
-	)
-	(wire
-		(pts
 			(xy 196.85 95.25) (xy 261.62 95.25)
 		)
 		(stroke
@@ -5233,27 +4906,6 @@
 			(color 0 194 194 1)
 		)
 		(uuid "c85574a3-7041-452c-80e3-fde9bf0eb86f")
-	)
-	(wire
-		(pts
-			(xy 223.52 123.19) (xy 214.63 123.19)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-		)
-		(uuid "d1592ab3-f8b9-4145-b583-a70034aaaf9e")
-	)
-	(wire
-		(pts
-			(xy 311.15 83.82) (xy 311.15 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "d1b52520-256a-45f0-9c1b-28d81dd3d502")
 	)
 	(wire
 		(pts
@@ -5268,26 +4920,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 115.57) (xy 158.75 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6602b9a-fa7e-430c-a8f9-c42781b15ff4")
-	)
-	(wire
-		(pts
-			(xy 279.4 113.03) (xy 288.29 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d76babb2-99ea-4fdc-98d2-31303921eef9")
-	)
-	(wire
-		(pts
 			(xy 45.72 38.1) (xy 52.07 38.1)
 		)
 		(stroke
@@ -5295,28 +4927,6 @@
 			(type default)
 		)
 		(uuid "d7a98eeb-cb7b-48a6-a2c2-e4b764038d91")
-	)
-	(wire
-		(pts
-			(xy 307.34 80.01) (xy 307.34 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "de9fc1d0-f7ae-4cd5-ada3-89062ff347b1")
-	)
-	(wire
-		(pts
-			(xy 250.19 87.63) (xy 314.96 87.63)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "e1a31f2b-4326-4522-b48a-e740f8e2178d")
 	)
 	(wire
 		(pts
@@ -5352,58 +4962,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 135.89) (xy 156.21 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4d51922-f795-4ddc-8010-ab7d97cf4903")
-	)
-	(wire
-		(pts
-			(xy 85.09 113.03) (xy 93.98 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e761e493-1a67-438b-b361-f3f9c492ff35")
-	)
-	(wire
-		(pts
-			(xy 246.38 83.82) (xy 311.15 83.82)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "ed1a8986-dbd1-450c-bf90-674bc5584a0e")
-	)
-	(wire
-		(pts
-			(xy 85.09 115.57) (xy 93.98 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f50d26fb-0870-45a3-9c72-8cfed826f98b")
-	)
-	(wire
-		(pts
-			(xy 132.08 95.25) (xy 132.08 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "f8177917-3aed-4943-bcd1-4705b7d6a8b3")
-	)
-	(wire
-		(pts
 			(xy 45.72 118.11) (xy 54.61 118.11)
 		)
 		(stroke
@@ -5411,79 +4969,6 @@
 			(type default)
 		)
 		(uuid "f887e89c-1898-4fe6-bedc-ab2078ce5452")
-	)
-	(wire
-		(pts
-			(xy 220.98 135.89) (xy 220.98 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa7d0245-3374-45d6-b5f4-07bc07532523")
-	)
-	(wire
-		(pts
-			(xy 214.63 120.65) (xy 223.52 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa8aed42-3d77-4994-a378-bdd57b31f926")
-	)
-	(wire
-		(pts
-			(xy 220.98 130.81) (xy 223.52 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fba7f367-fcd5-49d2-807a-84f970416ad0")
-	)
-	(wire
-		(pts
-			(xy 242.57 80.01) (xy 242.57 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "fcc63574-7ae8-47d3-a0cc-29843450f2ed")
-	)
-	(wire
-		(pts
-			(xy 261.62 95.25) (xy 261.62 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 0 194 194 1)
-		)
-		(uuid "ff284824-cfc7-4643-a2df-bb510c98aac5")
-	)
-	(wire
-		(pts
-			(xy 288.29 123.19) (xy 279.4 123.19)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-		)
-		(uuid "ff9176b2-7f90-4198-b4b0-19a8dde3606d")
-	)
-	(wire
-		(pts
-			(xy 246.38 83.82) (xy 246.38 102.87)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 194 0 194 1)
-		)
-		(uuid "fffc87d6-ca48-47df-9b08-f9f4438f9c20")
 	)
 	(label "DIR2"
 		(at 54.61 125.73 180)
@@ -5495,16 +4980,6 @@
 		)
 		(uuid "00c8d711-f2a7-423f-867c-42d0d4aa8335")
 	)
-	(label "nFAULT"
-		(at 214.63 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "010ba587-a0e4-4888-80f1-4878393264f3")
-	)
 	(label "DIR3"
 		(at 54.61 129.54 180)
 		(effects
@@ -5514,16 +4989,6 @@
 			(justify right bottom)
 		)
 		(uuid "01b5a776-0c4e-4468-bfe4-b0a397c6c855")
-	)
-	(label "DIR2"
-		(at 214.63 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "067f1fc3-0843-4eab-b674-3d7a81846f69")
 	)
 	(label "DIR0"
 		(at 54.61 118.11 180)
@@ -5544,36 +5009,6 @@
 			(justify right bottom)
 		)
 		(uuid "1eb5ee1c-08a4-47d1-91e1-6555723e96e1")
-	)
-	(label "DIR3"
-		(at 279.4 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "20ade128-fcc7-41a8-8c00-ee4be12a73aa")
-	)
-	(label "DIR1"
-		(at 149.86 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "330b1b75-4d6f-4be8-ba16-e032732ac48c")
-	)
-	(label "CS3"
-		(at 279.4 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3b7728ad-23bf-4088-a281-b2b144ead1f0")
 	)
 	(label "STEP2"
 		(at 54.61 106.68 180)
@@ -5605,16 +5040,6 @@
 		)
 		(uuid "48582400-6e07-4091-a827-52b2b0c32711")
 	)
-	(label "nFAULT"
-		(at 279.4 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5117fee0-7671-41c5-9708-0f4a6065a639")
-	)
 	(label "COPI"
 		(at 57.15 83.82 0)
 		(effects
@@ -5624,16 +5049,6 @@
 			(justify left bottom)
 		)
 		(uuid "51474776-cd1a-46f2-8549-6458488123ff")
-	)
-	(label "STEP0"
-		(at 85.09 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a8ae6c8-47f6-412c-a071-c792a95e1e45")
 	)
 	(label "STEP3"
 		(at 54.61 102.87 180)
@@ -5645,16 +5060,6 @@
 		)
 		(uuid "5aa50740-409f-48c4-bfb9-d9e16d36800a")
 	)
-	(label "CS1"
-		(at 149.86 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6321ff65-e77a-49ce-a73c-dac191ae3544")
-	)
 	(label "STEP0"
 		(at 54.61 114.3 180)
 		(effects
@@ -5664,36 +5069,6 @@
 			(justify right bottom)
 		)
 		(uuid "706e3ea7-81ba-4925-a4ed-fd01372d9716")
-	)
-	(label "STEP1"
-		(at 149.86 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "969efcaa-eed2-495b-bf76-be238044d318")
-	)
-	(label "STEP3"
-		(at 279.4 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1539fde-c605-413c-9b03-5e0f2b4bc6d0")
-	)
-	(label "CS2"
-		(at 214.63 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8eb8668-3640-4beb-99f8-404b3562e51c")
 	)
 	(label "SCLK"
 		(at 57.15 80.01 0)
@@ -5705,26 +5080,6 @@
 		)
 		(uuid "ba805a8d-76ee-4f0b-97cb-aba6243c8191")
 	)
-	(label "nFAULT"
-		(at 149.86 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c8c7bb84-ad10-46d5-84be-bef34b06ab44")
-	)
-	(label "STEP2"
-		(at 214.63 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb9f629c-f4cf-4cad-b000-c887610e6c68")
-	)
 	(label "STEP1"
 		(at 54.61 110.49 180)
 		(effects
@@ -5734,26 +5089,6 @@
 			(justify right bottom)
 		)
 		(uuid "cedc5ab3-fa63-47de-b0ff-61815962ab36")
-	)
-	(label "CS0"
-		(at 85.09 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e0af5244-e554-48e3-b5a2-1de5bd269305")
-	)
-	(label "nFAULT"
-		(at 85.09 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8a5fc48-e0e0-4437-b490-ec5fa1dd7f69")
 	)
 	(label "DIR1"
 		(at 54.61 121.92 180)
@@ -5794,93 +5129,6 @@
 			(justify left bottom)
 		)
 		(uuid "f5ba1fa8-46dd-445e-a492-df8236fa10af")
-	)
-	(label "DIR0"
-		(at 85.09 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fbec9060-69df-448b-a1fe-edd8df7a2dc4")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 220.98 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00d525d5-cf10-4a6f-b83c-1692457c0337")
-		(property "Reference" "#PWR016"
-			(at 220.98 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 220.98 139.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3727fb2f-63e4-4f92-8c97-0bd25ae50aaf")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
@@ -5965,237 +5213,6 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 208.28 105.41 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f519c6d-b12c-490b-94f3-ac78e878137c")
-		(property "Reference" "#PWR015"
-			(at 204.47 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VM"
-			(at 211.836 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 208.28 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71d2896e-89d7-4562-b73c-3875cdcca9a6")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 156.21 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2369b331-d8a9-487f-8bc2-a5b4d0152233")
-		(property "Reference" "#PWR010"
-			(at 156.21 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 156.21 139.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55527ae4-21f5-42cf-88c7-f1741dee547b")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 158.75 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "25128f16-de3a-4db3-8f11-84cc32b9cf4b")
-		(property "Reference" "#PWR012"
-			(at 162.56 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 155.194 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 158.75 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f789e60e-4a85-4c71-b8fa-8c8661b9a7f1")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
 		(at 52.07 34.29 0)
 		(unit 1)
 		(body_style 1)
@@ -6266,83 +5283,6 @@
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 273.05 105.41 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b697a2c-57f6-44ab-97d8-552d0e6f3839")
-		(property "Reference" "#PWR018"
-			(at 269.24 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VM"
-			(at 276.606 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 273.05 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 273.05 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 273.05 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8216627f-992b-464c-91c7-5a39b541911e")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6503,83 +5443,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 285.75 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4a04cbac-292e-4553-a558-d6f073407ecf")
-		(property "Reference" "#PWR019"
-			(at 285.75 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 285.75 139.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 285.75 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 285.75 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 285.75 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "af4f4a92-4fc1-432e-a249-4b44ea048a12")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDA")
 		(at 49.53 66.04 0)
 		(unit 1)
@@ -6734,83 +5597,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 93.98 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7425af65-6d1e-4fa3-84e2-1141b6ddf679")
-		(property "Reference" "#PWR08"
-			(at 97.79 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 90.424 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 93.98 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44eaded4-95b3-474c-aae7-14bbd52c55dc")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 52.07 60.96 0)
 		(unit 1)
@@ -6888,314 +5674,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 223.52 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9322f11a-843a-4fe2-8a99-3b28b94ea963")
-		(property "Reference" "#PWR017"
-			(at 227.33 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 219.964 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 223.52 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 223.52 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2cb7fcd-e0b4-413a-be16-be5b76f472b9")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 288.29 105.41 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93454d29-6c8c-4b08-b49d-08d6f1ccbcb5")
-		(property "Reference" "#PWR020"
-			(at 292.1 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 284.734 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 288.29 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 288.29 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 288.29 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c4f349a-50c5-4a9a-a28d-45dc2815feb8")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 143.51 105.41 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b9d52fd5-07a9-4805-8514-105579004948")
-		(property "Reference" "#PWR09"
-			(at 139.7 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VM"
-			(at 147.066 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 143.51 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93013624-6e81-413b-ad7a-fd89a8a3cd76")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 337.82 105.41 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d4d3621a-5bb6-4134-a845-ac4af6278467")
-		(property "Reference" "#PWR021"
-			(at 334.01 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VM"
-			(at 341.376 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 337.82 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 337.82 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 337.82 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e6b14b3a-de5d-4f54-bdf2-5c0444af6db0")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 82.55 210.82 0)
 		(unit 1)
@@ -7267,83 +5745,6 @@
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 91.44 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fd8e41e9-d793-438c-a864-0ddc70663af0")
-		(property "Reference" "#PWR07"
-			(at 91.44 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 139.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a02a2eb-8329-443a-acf9-0b420bb3666f")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7721,670 +6122,6 @@
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 288.29 102.87)
-		(size 49.53 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d8306a08-064c-4eaa-a20b-e93bd3d278a4")
-		(property "Sheetname" "Stepper_card3"
-			(at 288.29 102.1584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Stepper_card.kicad_sch"
-			(at 288.29 133.9346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "+3V3" input
-			(at 288.29 105.41 180)
-			(uuid "b841e858-9537-46d7-8346-4c3f58ac8876")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CIPO" input
-			(at 314.96 102.87 90)
-			(uuid "75f8cc4d-0c4a-4ed2-8eb3-26ff19b1a565")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "COPI" input
-			(at 311.15 102.87 90)
-			(uuid "e39c3091-5a7d-40de-ace5-5d68716754d4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CS" input
-			(at 288.29 120.65 180)
-			(uuid "360e0178-e028-40d1-8168-856520534a1e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIR" input
-			(at 288.29 115.57 180)
-			(uuid "957f9ce8-23c5-4cc9-a82a-f8383e95ec60")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCL" input
-			(at 330.2 102.87 90)
-			(uuid "96fd4df4-06fc-419e-8fb0-5621e8e5e1d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SCLK" input
-			(at 307.34 102.87 90)
-			(uuid "8cf3feae-3352-4521-b44c-e7475fb6a8ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA" input
-			(at 326.39 102.87 90)
-			(uuid "9462d50f-f3ab-4fe0-bd9c-d7aa35f7c678")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEP" input
-			(at 288.29 113.03 180)
-			(uuid "3cac12f7-bafc-41b1-86ec-7f5380abd821")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VM" input
-			(at 337.82 105.41 0)
-			(uuid "0a5e1427-2250-4b81-8f9c-2fdfef887535")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 288.29 130.81 180)
-			(uuid "a6292cd5-7b60-4cca-9a7c-b249c3f736de")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nFAULT" input
-			(at 288.29 123.19 180)
-			(uuid "deda37e1-04bc-440c-92ec-b80dc121bcb2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 93.98 102.87)
-		(size 49.53 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f4526ff2-fe07-4467-a937-911c014d52e3")
-		(property "Sheetname" "Stepper_card"
-			(at 93.98 102.1584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Stepper_card.kicad_sch"
-			(at 93.98 133.9346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "+3V3" input
-			(at 93.98 105.41 180)
-			(uuid "81824e2e-51ae-4dfb-b0d5-6aa1edc57f28")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CIPO" input
-			(at 120.65 102.87 90)
-			(uuid "d5b7fc23-36a2-4f4e-9eb8-18c9799b6596")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "COPI" input
-			(at 116.84 102.87 90)
-			(uuid "5da8e817-7cce-45e0-af84-c0be5d75f6b7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CS" input
-			(at 93.98 120.65 180)
-			(uuid "50f1cacf-d978-4370-a426-34a7d8a08929")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIR" input
-			(at 93.98 115.57 180)
-			(uuid "81d67a95-640f-42db-85d1-7ba2a76e2776")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCL" input
-			(at 135.89 102.87 90)
-			(uuid "cbc47465-e69d-45d9-ac66-fc46aab14ab4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SCLK" input
-			(at 113.03 102.87 90)
-			(uuid "13702a29-2be3-4260-a4e3-48b29981e248")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA" input
-			(at 132.08 102.87 90)
-			(uuid "f67eccd6-54ed-4457-988c-c68d457381c8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEP" input
-			(at 93.98 113.03 180)
-			(uuid "662017f2-3455-4ed0-bc04-d6f7c533467c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VM" input
-			(at 143.51 105.41 0)
-			(uuid "dfaa9946-3b70-4968-a9b8-6a95bada3c5e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 93.98 130.81 180)
-			(uuid "8c59c12f-8084-474b-9a97-c18646a36d95")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nFAULT" input
-			(at 93.98 123.19 180)
-			(uuid "7097f222-601d-425f-aa6d-3c6cb6abc8ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 158.75 102.87)
-		(size 49.53 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f5513ef3-0e61-46f0-9947-38308ddef54a")
-		(property "Sheetname" "Stepper_card1"
-			(at 158.75 102.1584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Stepper_card.kicad_sch"
-			(at 158.75 133.9346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "+3V3" input
-			(at 158.75 105.41 180)
-			(uuid "f2cda686-a37f-4ffb-94cc-d024093a62f4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CIPO" input
-			(at 185.42 102.87 90)
-			(uuid "1e5ed212-ea9b-4583-b7b5-6a01b4837703")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "COPI" input
-			(at 181.61 102.87 90)
-			(uuid "9c94e63b-098d-4071-b008-56aed975dfea")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CS" input
-			(at 158.75 120.65 180)
-			(uuid "458dc9a9-2c3f-4136-a13a-9dbd7ed301ef")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIR" input
-			(at 158.75 115.57 180)
-			(uuid "43b118ff-cad6-4a80-ad40-920e005fccef")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCL" input
-			(at 200.66 102.87 90)
-			(uuid "87578133-e631-4b03-a8c2-c3be28ebe019")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SCLK" input
-			(at 177.8 102.87 90)
-			(uuid "97746f81-c347-4653-8593-e26189d2622e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA" input
-			(at 196.85 102.87 90)
-			(uuid "62053729-6b67-49bd-af32-3bd07c72a404")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEP" input
-			(at 158.75 113.03 180)
-			(uuid "925c1b59-738c-44b1-8d98-dd52035ae2d6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VM" input
-			(at 208.28 105.41 0)
-			(uuid "aa89a0f6-dace-4baf-be76-ddd75dc22607")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 158.75 130.81 180)
-			(uuid "78a36196-30bc-48ff-a99d-28d3cd4348b4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nFAULT" input
-			(at 158.75 123.19 180)
-			(uuid "3f5deed1-6c4c-450a-ae85-429b7f058fb0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 223.52 102.87)
-		(size 49.53 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f619a8b7-4532-47fb-ad5f-06ccb6ce9665")
-		(property "Sheetname" "Stepper_card2"
-			(at 223.52 102.1584 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Stepper_card.kicad_sch"
-			(at 223.52 133.9346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "+3V3" input
-			(at 223.52 105.41 180)
-			(uuid "74363f3d-d7b3-465f-856f-5ee8969b086c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CIPO" input
-			(at 250.19 102.87 90)
-			(uuid "48cf833e-6875-417b-badf-613da51ab709")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "COPI" input
-			(at 246.38 102.87 90)
-			(uuid "9a2a2d8e-4f05-42f6-9d69-4357cb6083e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CS" input
-			(at 223.52 120.65 180)
-			(uuid "18958bb0-f9a7-4115-b3f5-e60d8136dcd8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIR" input
-			(at 223.52 115.57 180)
-			(uuid "6f2148a3-8b97-442c-9e12-7eb7eb9f002f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCL" input
-			(at 265.43 102.87 90)
-			(uuid "cc6e406a-0147-45a9-9347-63acd8ed08af")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SCLK" input
-			(at 242.57 102.87 90)
-			(uuid "5c78f1dc-042d-4290-8788-f07b0ef919a7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA" input
-			(at 261.62 102.87 90)
-			(uuid "b95a813b-3a1d-4eab-8e68-873f7d8608d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEP" input
-			(at 223.52 113.03 180)
-			(uuid "0d6e7057-4bb6-44f7-95a0-5bb475640fdc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VM" input
-			(at 273.05 105.41 0)
-			(uuid "743607aa-866f-4e7b-844b-bef07069707c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "GND" input
-			(at 223.52 130.81 180)
-			(uuid "9e15af6c-d6d9-4bba-9b88-e4bb1b003aa3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nFAULT" input
-			(at 223.52 123.19 180)
-			(uuid "c8453093-3bab-4176-a2e5-7cb93a92af81")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(page "5")
 				)
 			)
 		)
