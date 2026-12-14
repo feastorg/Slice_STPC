@@ -653,6 +653,10 @@
     [
       "a4d66d05-b498-454f-8d54-68b671c284b9",
       "slice_template"
+    ],
+    [
+      "b0fa5385-64a9-46fd-8d89-a32e5ce474d4",
+      "Encoders and AUX"
     ]
   ],
   "text_variables": {
