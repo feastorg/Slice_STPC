@@ -18,6 +18,23 @@ hardware:
   - item: copper
     reason: the 6 A motor supply passes 2.35 mm of F.Cu at U2, a 20 K rise on 1 oz and 6 K on 2 oz (IPC-2221)
     retire_by: r2 widens the motor supply copper at Q1 and U2
+  - item: zones.front_edge:CE1
+    reason: CE1 marks where the axis 0 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE2
+    reason: CE2 marks where the axis 1 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE3
+    reason: CE3 marks where the axis 2 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE4
+    reason: CE4 marks where the axis 3 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  heights:
+    CE1: 13.1
+    CE2: 13.1
+    CE3: 13.1
+    CE4: 13.1
   mcu:
     form_factor: pico
   core: v1
