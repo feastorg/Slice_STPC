@@ -4308,6 +4308,253 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Interface:PCA9306DC"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PCA9306DC"
+				(at 3.81 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf"
+				(at -7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual bidirectional I2C Bus and SMBus voltage level translator, VSSOP-8, Discontinued"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "I2C SMBus"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "VSSOP*2.3x2mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PCA9306DC_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PCA9306DC_1_1"
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 12.7 270)
+					(length 2.54)
+					(name "VREF1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SCL1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "SDA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "SDA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "SCL2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 12.7 270)
+					(length 2.54)
+					(name "VREF2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 187.96 92.71)
@@ -7666,6 +7913,162 @@
 			)
 		)
 	)
+		(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 82.55 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "657a9d88-4cb1-4919-aeeb-234b70b9883b")
+		(property "Reference" "#FLG08"
+			(at 82.55 205.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 78.74 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 82.55 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e3531c9-1ec2-43dc-86ba-9de7a52a1e31")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "#FLG08")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 153.67 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdcfa932-acc8-4bf9-b97c-d7372a2f7882")
+		(property "Reference" "#FLG09"
+			(at 153.67 205.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 149.86 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 153.67 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d939fc55-200e-469a-8a83-0aa9aad4c83f")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 166.37 127 180)
@@ -9470,4 +9873,1537 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Interface:PCA9306DC")
+		(at 54.61 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3fcc2e00-32be-46db-8bae-660e6ad37db9")
+		(property "Reference" "U4"
+			(at 46.99 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCA9306DCUR"
+			(at 58.42 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+			(at 54.61 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf"
+			(at 46.99 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual bidirectional I2C Bus and SMBus voltage level translator, VSSOP-8, Discontinued"
+			(at 54.61 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d6239c9-946f-47e6-ad28-2102e86c5701")
+		)
+		(pin "2"
+			(uuid "aec08906-f4e8-4835-b99d-491fc65d2ada")
+		)
+		(pin "3"
+			(uuid "668484af-687a-4e3c-b702-476731de569a")
+		)
+		(pin "4"
+			(uuid "55452247-7c51-445b-bca2-a537cf5cf5e5")
+		)
+		(pin "5"
+			(uuid "e89d79a4-d9fe-4366-895a-138d22cd4df2")
+		)
+		(pin "6"
+			(uuid "d1dee1ca-910c-430e-aad3-f60beb96720b")
+		)
+		(pin "7"
+			(uuid "276d2e1c-7833-4c99-ab17-f71e7158e3fe")
+		)
+		(pin "8"
+			(uuid "93ce77e1-e455-4313-ab61-5bc18c916be2")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 232.41) (xy 54.61 234.95)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "78298676-f75c-4490-85fa-d6cb648528be")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ced4254c-048f-43b6-9444-d5d04aa5ae33")
+		(property "Reference" "#PWR0207"
+			(at 54.61 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.61 238.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 54.61 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9872dc1b-f1fa-4765-91d0-9f69c73c1ef8")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "#PWR0207")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 52.07 207.01) (xy 52.07 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "adefb8c8-5bfe-41d6-a0e8-c68c21b3aec1")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 52.07 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "767dbd04-2568-49c2-8810-1b62c91ffa5a")
+	)
+	(wire
+		(pts
+			(xy 44.45 219.71) (xy 41.91 219.71)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "d0caca1e-0d1a-4af7-a54c-2e0bfc9eb05b")
+	)
+	(label "I2C_CLK_LV"
+		(at 41.91 219.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f727a595-855a-4510-bbb0-f560bdbfe705")
+	)
+	(wire
+		(pts
+			(xy 44.45 222.25) (xy 41.91 222.25)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "5155c238-5efc-4154-8aa2-6bbedd1b9026")
+	)
+	(label "I2C_DAT_LV"
+		(at 41.91 222.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffe26b75-e225-4f7d-860d-96e0918e2591")
+	)
+	(wire
+		(pts
+			(xy 64.77 222.25) (xy 67.31 222.25)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "0790f7c6-361c-496d-8ac4-80aeab2ae258")
+	)
+	(label "I2C_DAT"
+		(at 67.31 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf1d1001-702e-4bb3-9d95-388848b22e36")
+	)
+	(wire
+		(pts
+			(xy 64.77 219.71) (xy 67.31 219.71)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "01548884-fdca-480b-afdb-11b2ff6108da")
+	)
+	(label "I2C_CLK"
+		(at 67.31 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef1180da-ede6-4f56-a116-807df53175af")
+	)
+	(wire
+		(pts
+			(xy 57.15 207.01) (xy 57.15 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "ded3627a-6ad5-4e38-b3c8-55dd20be6c2a")
+	)
+	(label "PCA_REF1"
+		(at 57.15 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a6d9e0a-62fe-4791-8217-b4629a71f1dd")
+	)
+	(wire
+		(pts
+			(xy 64.77 217.17) (xy 67.31 217.17)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "e0b42e0e-d112-45cd-ad9d-b9f648c5c79c")
+	)
+	(label "PCA_REF1"
+		(at 67.31 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1dba4f9-e336-4419-b2dd-e0c766fd9a56")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 82.55 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70278d8b-c8a4-4635-9449-b263b7e1547c")
+		(property "Reference" "R13"
+			(at 84.582 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 82.55 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 80.772 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 82.55 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1967acaa-2ffa-4256-8e07-a15e49501a76")
+		)
+		(pin "2"
+			(uuid "f39d4f8e-e568-42d5-a666-c4c94a652a8c")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 82.55 207.01) (xy 82.55 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "7a5e5a78-a8ac-4be1-90f4-9928c893752a")
+	)
+	(label "PCA_REF1"
+		(at 82.55 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "956d80d3-5bce-441b-b36d-c896dd66ab15")
+	)
+	(wire
+		(pts
+			(xy 82.55 214.63) (xy 82.55 217.17)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "e1316829-44f6-49d6-b551-e9ccc20b407e")
+	)
+	(hierarchical_label "5V"
+		(shape input)
+		(at 82.55 217.17 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "69e2770f-1d50-4523-a96a-dc138a84f6b9")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 90.17 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25490d90-8d7b-4ee0-b067-57edb7b2f8a5")
+		(property "Reference" "R14"
+			(at 92.202 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 90.17 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 88.392 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 90.17 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ade0f4e-ebe0-48f5-8384-885300bd4981")
+		)
+		(pin "2"
+			(uuid "f5301e25-9dd6-4a6f-8b3a-6fd903428fa7")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 90.17 201.93) (xy 90.17 199.39)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "ea77579f-b4d1-44b7-88c9-28f1a197cecc")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 90.17 199.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a51d33eb-eae2-494c-a149-9e4f4294d2c8")
+	)
+	(wire
+		(pts
+			(xy 90.17 209.55) (xy 90.17 212.09)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "bd5314cc-c59b-48af-957f-d81cd96729c5")
+	)
+	(label "I2C_CLK_LV"
+		(at 90.17 212.09 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8945efbd-11ad-4040-80c4-c18158f9164c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 97.79 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "072d89c8-ee15-4928-9403-29a1b67c898a")
+		(property "Reference" "R15"
+			(at 99.822 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 97.79 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 96.012 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 97.79 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "459f1d69-2587-4f96-9dee-b86ee100182b")
+		)
+		(pin "2"
+			(uuid "e0fea110-0478-4505-a38a-8a8c6e66f59c")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 97.79 201.93) (xy 97.79 199.39)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "5ac4dbb4-b076-47ab-a8f3-c780537d85aa")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 97.79 199.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86e8dfb5-0aeb-4eb7-b0a0-4dfb54cb38e4")
+	)
+	(wire
+		(pts
+			(xy 97.79 209.55) (xy 97.79 212.09)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "5749d7b6-f0d4-4e32-aafa-735de0f65f58")
+	)
+	(label "I2C_DAT_LV"
+		(at 97.79 212.09 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "82147e0f-4574-4e94-97c7-95acde94c727")
+	)
+	(symbol
+		(lib_id "Interface:PCA9306DC")
+		(at 125.73 219.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "089ca3d1-3b3b-4fbd-8a2d-cd4c3811e0f6")
+		(property "Reference" "U5"
+			(at 118.11 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCA9306DCUR"
+			(at 129.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+			(at 125.73 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf"
+			(at 118.11 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual bidirectional I2C Bus and SMBus voltage level translator, VSSOP-8, Discontinued"
+			(at 125.73 219.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b239c988-5910-497f-afce-8fa14928f1b3")
+		)
+		(pin "2"
+			(uuid "f9be10a2-d8f3-4fc9-bd49-e4a0d9a44159")
+		)
+		(pin "3"
+			(uuid "bf7a2380-af4f-4480-bb85-d2283e3f889d")
+		)
+		(pin "4"
+			(uuid "1b04a477-d06e-48c9-b068-b01afe0f03ab")
+		)
+		(pin "5"
+			(uuid "fd03981f-92c3-4139-8c83-a7ef2a3c7eaa")
+		)
+		(pin "6"
+			(uuid "427a8d1b-8fa0-4c35-aa9b-0c7756b42c3b")
+		)
+		(pin "7"
+			(uuid "2347f763-1243-473c-b7d5-de882f96b698")
+		)
+		(pin "8"
+			(uuid "5c973fed-67bc-48b8-8a9f-be6b456b0396")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 125.73 232.41) (xy 125.73 234.95)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "883f9cf9-094a-4939-a746-584d6c1f5972")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "524c46d3-f7c6-462c-bebc-665484396aad")
+		(property "Reference" "#PWR0208"
+			(at 125.73 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 238.506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 125.73 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "659eea1e-c037-4b05-b445-b0fea29ab690")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 123.19 207.01) (xy 123.19 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "dc657ef1-2291-416c-9a04-820560235c3a")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 123.19 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c6d48e66-bf70-41f4-8751-82b202aa54ee")
+	)
+	(wire
+		(pts
+			(xy 115.57 219.71) (xy 113.03 219.71)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "583032d7-20f3-4ce6-a863-44de93a93d85")
+	)
+	(label "INT_LV"
+		(at 113.03 219.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d72b5630-3734-45fd-ab78-9459349c3d9d")
+	)
+	(wire
+		(pts
+			(xy 115.57 222.25) (xy 113.03 222.25)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "59e43681-1c78-47e8-8d69-0e16c4078f57")
+	)
+	(label "SYNC_LV"
+		(at 113.03 222.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f8146a41-41d0-4e76-ab7c-d3c7221f1830")
+	)
+	(wire
+		(pts
+			(xy 135.89 222.25) (xy 138.43 222.25)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "0e439559-3fee-49f8-a7c8-d11b8843e5e1")
+	)
+	(label "SYNC"
+		(at 138.43 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11b71106-b7ac-4b3a-9b21-a5be8e3d3da0")
+	)
+	(wire
+		(pts
+			(xy 135.89 219.71) (xy 138.43 219.71)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "4788dd75-e6cb-48d9-912f-27c6ea33dba7")
+	)
+	(label "INT"
+		(at 138.43 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c55c85e-c339-4d22-9c42-1cb2b5e6159d")
+	)
+	(wire
+		(pts
+			(xy 128.27 207.01) (xy 128.27 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "844ac576-872f-4d99-bc82-d749d120054e")
+	)
+	(label "PCA_REF2"
+		(at 128.27 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e622806b-78da-48cc-9fa0-0df49fb42aa9")
+	)
+	(wire
+		(pts
+			(xy 135.89 217.17) (xy 138.43 217.17)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "cf73afe6-bf0d-4e37-a59d-6179ecf6d817")
+	)
+	(label "PCA_REF2"
+		(at 138.43 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c4fcc4a-9163-48df-b175-b523b909da58")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6846e02f-c92c-4f9f-96ab-bdfcb67620f4")
+		(property "Reference" "R16"
+			(at 155.702 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 153.67 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 151.892 210.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c57404fb-01ea-4ebc-8be8-f7928a4971f9")
+		)
+		(pin "2"
+			(uuid "ebafa563-3e8e-498d-a298-d8670b372617")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 153.67 207.01) (xy 153.67 204.47)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "5f9d2e69-40e4-4527-9957-f0b848379fbd")
+	)
+	(label "PCA_REF2"
+		(at 153.67 204.47 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "914334be-eada-4727-a293-90840d05279b")
+	)
+	(wire
+		(pts
+			(xy 153.67 214.63) (xy 153.67 217.17)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "d98000be-3619-4ec5-b8e8-472744e4aad1")
+	)
+	(hierarchical_label "5V"
+		(shape input)
+		(at 153.67 217.17 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "52bd81f6-a696-4368-9471-27c8544486b8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 161.29 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7aa08ad2-de7d-494b-949e-bf78f2bc3f8f")
+		(property "Reference" "R17"
+			(at 163.322 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 161.29 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 159.512 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 161.29 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2036a663-df1c-45a4-8595-0de084080604")
+		)
+		(pin "2"
+			(uuid "9a38707e-42e2-4be4-99f0-5258d8ccff9d")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 161.29 201.93) (xy 161.29 199.39)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "01c7c4d6-5e62-462e-919f-2e1d4fe7cd20")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 161.29 199.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3dbb2c76-466d-4dd6-bf11-baf0fe7cc788")
+	)
+	(wire
+		(pts
+			(xy 161.29 209.55) (xy 161.29 212.09)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "0b8ad341-0d94-4e53-96dd-0efb4c9a943b")
+	)
+	(label "INT_LV"
+		(at 161.29 212.09 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "77955932-22b5-458c-9c5b-f6f68c5a8b98")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 168.91 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1947dcd-5372-40b7-808e-faf56c3a45c5")
+		(property "Reference" "R18"
+			(at 170.942 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 168.91 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 167.132 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 168.91 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cff71690-d6ce-462f-b864-f9b18d767e40")
+		)
+		(pin "2"
+			(uuid "06640553-56ed-442b-a2d6-af207da17bb2")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 168.91 201.93) (xy 168.91 199.39)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "0765e9c5-afd1-449d-82fc-5d98ee237c5b")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 168.91 199.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f4fd43e9-fd84-44ea-b3e3-6c3efa42bcaa")
+	)
+	(wire
+		(pts
+			(xy 168.91 209.55) (xy 168.91 212.09)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "9c03aba2-febe-4816-8190-3be597b8037b")
+	)
+	(label "SYNC_LV"
+		(at 168.91 212.09 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c388cf3d-e60d-4d00-b7a5-f368d906f2e7")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 176.53 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8435599e-4c62-4ecd-bcdd-7c6eb424f74d")
+		(property "Reference" "R19"
+			(at 178.562 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 176.53 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 174.752 205.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d6fe0b2-703d-4193-bffc-b293c658c09d")
+		)
+		(pin "2"
+			(uuid "ef8ee8f2-bffd-4ff8-9845-c43d73f4f8fd")
+		)
+		(instances
+			(project ""
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 176.53 201.93) (xy 176.53 199.39)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "97d07359-33e1-4396-8cb2-2cf59bd75d5b")
+	)
+	(hierarchical_label "5V"
+		(shape input)
+		(at 176.53 199.39 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2085fe4-cd0d-4a0f-b80e-797f43ca35d8")
+	)
+	(wire
+		(pts
+			(xy 176.53 209.55) (xy 176.53 212.09)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 230 5 126 1)
+		)
+		(uuid "20264140-ec04-4cc5-b55f-47df76f88557")
+	)
+	(label "INT"
+		(at 176.53 212.09 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6e7e7c00-acf8-479f-84d0-266933a2183a")
 	))
