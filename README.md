@@ -50,8 +50,9 @@ Check the module's own pin map before fitting it. Some TMC2209 modules carry
 SPREAD, not UART, on the 4th pin: with the default bridge, SPREAD follows the
 UART line, so cut that bridge and bridge RST to UART instead. An A4988 or
 DRV8825 fitted with the default jumpers reads MS3 high from the idle UART line
-and its MS1/MS2 address straps as microstep bits: set all three for the step
-size wanted.
+and its MS1/MS2 address straps as microstep bits. That gives an A4988 codes
+its step table does not list, and MS3 then toggles with UART traffic to the
+other sockets: cut the bridge and set all three for the step size wanted.
 
 ## Pico pin map
 
@@ -91,8 +92,8 @@ requires of a G3 board.
 - Motor supply: 12-24 V on J1, up to 6 A total for the four axes. Q1 blocks a
   reversed supply. U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
-- With TMC2209 modules keep the motor supply at or below 28 V: their motor
-  supply maximum (29 V) is below U2's over-voltage trip (34.3 V).
+- With TMC2209 modules keep the motor supply at or below 28 V: the TMC2209's
+  supply range ends at 29 V, below U2's over-voltage trip (34.3 V).
 - A fault (over-current, over-voltage) latches the motor supply off until GPIO3
   is cycled or the power is; GPIO5 reads LOW while latched.
 - TMC2209 modules lose their UART settings when the motor supply is off:
@@ -102,7 +103,8 @@ requires of a G3 board.
   3.3 V ([#11](https://github.com/feastorg/Slice_STPC/issues/11)). Drive INT
   open-drain (low, or released): another Slice may pull it low while this one
   drives it high, and U5 would join the two. STPC fits no pull-up on INT (R19 is
-  not fitted): the controller provides it.
+  not fitted). SI1 does not say who provides one, so the controller must; with
+  none, INT floats while released.
 
 ### E-stop
 
