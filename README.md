@@ -24,7 +24,7 @@ The bus socket on this board is J2.
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J1 | (none) | motor supply in, 12-24 V, up to 6 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
-| J3-J6 | (r2 layout) | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2). 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s); for StepStick currents, about 1 A rms |
+| J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s); for StepStick currents, about 1 A rms |
 | J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 

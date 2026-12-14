@@ -13158,7 +13158,7 @@
 		)
 		(uuid "2c14fb37-7405-48f7-9898-992210d0b0c9")
 	)
-	(label "M0_1B"
+	(label "M0_2B"
 		(at 425.45 72.39 180)
 		(effects
 			(font
@@ -13179,7 +13179,7 @@
 		)
 		(uuid "3abe0153-011a-4b27-bcfd-637a9b6c53d8")
 	)
-	(label "M0_1A"
+	(label "M0_2A"
 		(at 425.45 74.93 180)
 		(effects
 			(font
@@ -13200,7 +13200,7 @@
 		)
 		(uuid "019cabe1-e114-4e5d-a353-f496088d80ee")
 	)
-	(label "M0_2A"
+	(label "M0_1A"
 		(at 425.45 77.47 180)
 		(effects
 			(font
@@ -13221,7 +13221,7 @@
 		)
 		(uuid "86a8c87f-3200-4857-a67b-60ed34b1e723")
 	)
-	(label "M0_2B"
+	(label "M0_1B"
 		(at 425.45 80.01 180)
 		(effects
 			(font
@@ -15331,7 +15331,7 @@
 		)
 		(uuid "bc6ae3f1-7449-4f02-b898-8b1cc3b0f763")
 	)
-	(label "M1_1B"
+	(label "M1_2B"
 		(at 554.99 72.39 180)
 		(effects
 			(font
@@ -15352,7 +15352,7 @@
 		)
 		(uuid "eb2dcf18-307b-4081-aa53-c3da13d9c41f")
 	)
-	(label "M1_1A"
+	(label "M1_2A"
 		(at 554.99 74.93 180)
 		(effects
 			(font
@@ -15373,7 +15373,7 @@
 		)
 		(uuid "a9487fa7-5ca2-442b-9fa4-fed40bee81a4")
 	)
-	(label "M1_2A"
+	(label "M1_1A"
 		(at 554.99 77.47 180)
 		(effects
 			(font
@@ -15394,7 +15394,7 @@
 		)
 		(uuid "49e4d24d-51ea-42d7-ad4e-59d8a9b16b5c")
 	)
-	(label "M1_2B"
+	(label "M1_1B"
 		(at 554.99 80.01 180)
 		(effects
 			(font
@@ -17504,7 +17504,7 @@
 		)
 		(uuid "d1ec7eba-d629-406e-a553-a34202f0fd4c")
 	)
-	(label "M2_1B"
+	(label "M2_2B"
 		(at 425.45 232.41 180)
 		(effects
 			(font
@@ -17525,7 +17525,7 @@
 		)
 		(uuid "faf0ee90-9afc-4c00-b4f5-41094028f82b")
 	)
-	(label "M2_1A"
+	(label "M2_2A"
 		(at 425.45 234.95 180)
 		(effects
 			(font
@@ -17546,7 +17546,7 @@
 		)
 		(uuid "c8ad8184-ca69-4e9d-8356-edf922ebe451")
 	)
-	(label "M2_2A"
+	(label "M2_1A"
 		(at 425.45 237.49 180)
 		(effects
 			(font
@@ -17567,7 +17567,7 @@
 		)
 		(uuid "94f631f4-7640-4e5b-a158-4b193c6053fe")
 	)
-	(label "M2_2B"
+	(label "M2_1B"
 		(at 425.45 240.03 180)
 		(effects
 			(font
@@ -19677,7 +19677,7 @@
 		)
 		(uuid "3a23bd22-39ff-415a-be12-bc908d03bbec")
 	)
-	(label "M3_1B"
+	(label "M3_2B"
 		(at 554.99 232.41 180)
 		(effects
 			(font
@@ -19698,7 +19698,7 @@
 		)
 		(uuid "99160e0c-bf37-470f-9e9c-fb8053caf932")
 	)
-	(label "M3_1A"
+	(label "M3_2A"
 		(at 554.99 234.95 180)
 		(effects
 			(font
@@ -19719,7 +19719,7 @@
 		)
 		(uuid "46907fc1-6665-4bc7-9a74-7f7eda249e00")
 	)
-	(label "M3_2A"
+	(label "M3_1A"
 		(at 554.99 237.49 180)
 		(effects
 			(font
@@ -19740,7 +19740,7 @@
 		)
 		(uuid "3cf14642-2727-4de0-ae42-b49bb97d0bde")
 	)
-	(label "M3_2B"
+	(label "M3_1B"
 		(at 554.99 240.03 180)
 		(effects
 			(font
