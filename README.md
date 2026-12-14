@@ -31,8 +31,9 @@ The bus socket on this board is J2.
 ## Driver sockets
 
 A3-A6 take Pololu-format (StepStick) modules for axes 0-3. Each socket's logic
-runs at 3.3 V; VMOT is the switched motor supply, with 100 µF and 100 nF per
-socket. All four share one active-low ENABLE (see [E-stop](#e-stop)).
+runs at 3.3 V; VMOT is the switched motor supply, with a 100 µF 50 V polymer
+capacitor at each socket's VMOT pin (the modules carry their own ceramics).
+All four share one active-low ENABLE (see [E-stop](#e-stop)).
 
 Each socket has four solder jumpers, set for the module fitted:
 
