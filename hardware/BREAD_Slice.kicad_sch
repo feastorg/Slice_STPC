@@ -4378,7 +4378,7 @@
 		)
 		(uuid "654fef5c-98b4-4ef7-b5f4-c913d8a6f430")
 	)
-	(label "VM_SHDN"
+	(label "ESTOP_OK"
 		(at 127 187.96 270)
 		(effects
 			(font
@@ -5000,7 +5000,7 @@
 		)
 		(uuid "141a98b0-603d-40b2-b93d-0866dc2e9791")
 	)
-	(label "nFAULT"
+	(label "DRV_EN"
 		(at 54.61 172.72 180)
 		(effects
 			(font
@@ -5040,7 +5040,7 @@
 		)
 		(uuid "48582400-6e07-4091-a827-52b2b0c32711")
 	)
-	(label "COPI"
+	(label "VM_EN"
 		(at 57.15 83.82 0)
 		(effects
 			(font
@@ -6227,83 +6227,6 @@
 		)
 		(uuid "749480a4-4833-4680-a5c5-8722c4f203d0")
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 69.85 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bee54450-8ca8-4b01-a503-8762bb35d441")
-		(property "Reference" "#PWR0106"
-			(at 69.85 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 69.85 24.384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 69.85 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6a45c9f-bda4-4983-ab38-620ca6a1f625")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687"
-					(reference "#PWR0106")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 69.85 38.1) (xy 69.85 40.64)
@@ -6315,7 +6238,7 @@
 		)
 		(uuid "bc7da68c-ea84-4571-8a7a-04b3554065ec")
 	)
-	(label "nFAULT"
+	(label "DRV_EN"
 		(at 69.85 40.64 270)
 		(effects
 			(font
@@ -9585,6 +9508,83 @@
 		)
 		(uuid "f6e67d5b-09cd-4f30-9863-f353cdcdeb82")
 	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 27.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbdd4ef4-6f79-40c6-9543-c4a46d1ab059")
+		(property "Reference" "#PWR0206"
+			(at 69.85 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 24.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 69.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c121c916-3bbd-4d32-8aff-18d436ba46f2")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "#PWR0206")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
@@ -9736,6 +9736,26 @@
 			(justify left bottom)
 		)
 		(uuid "37b39bd6-9c24-476a-94bf-12d2cb95a21e")
+	)
+	(label "TMC_TX"
+		(at 45.72 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb8bbc83-72cd-4229-95f5-678058ccfee6")
+	)
+	(label "TMC_RX"
+		(at 45.72 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91f48ae4-0c36-44d2-bea7-1d2e02238e93")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")

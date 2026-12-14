@@ -6562,6 +6562,86 @@
 		)
 		(uuid "ef3b382e-2d01-4786-a004-c9cf51fb376b")
 	)
+	(label "I2C_CLK_LV"
+		(at 196.85 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f35242b7-131d-443a-8e15-79fc390e14e1")
+	)
+	(label "I2C_CLK"
+		(at 194.31 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "978b6664-457b-4436-b3bb-6e328d076b54")
+	)
+	(label "I2C_DAT_LV"
+		(at 196.85 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1007d51c-3c5a-41d3-95a2-04c61ef1bf13")
+	)
+	(label "I2C_DAT"
+		(at 194.31 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c93fa483-73e4-4766-9cb8-602533480fd7")
+	)
+	(label "INT_LV"
+		(at 196.85 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ed0168cd-3a96-418a-93bc-6c41f847a302")
+	)
+	(label "INT"
+		(at 194.31 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4aad2df-741d-4c6b-b648-ca0167559f2a")
+	)
+	(label "SYNC_LV"
+		(at 196.85 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7f2f14e-610f-46be-a5e6-1ef99cd8edee")
+	)
+	(label "SYNC"
+		(at 194.31 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57cf48c0-e229-4311-a20e-c4646ee7c609")
+	)
 	(hierarchical_label "3V3"
 		(shape input)
 		(at 332.74 81.28 0)
@@ -8838,16 +8918,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 100.33) (xy 196.85 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d099619-29b4-4dfa-9879-67c6af3dd9b6")
-	)
-	(wire
-		(pts
 			(xy 207.01 100.33) (xy 209.55 100.33)
 		)
 		(stroke
@@ -8936,16 +9006,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 194.31 102.87) (xy 196.85 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f96f37b-0196-446c-88ee-950cce3040de")
 	)
 	(wire
 		(pts
@@ -9040,16 +9100,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 105.41) (xy 196.85 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4828704-e2ac-4f34-bb62-810eb799779e")
-	)
-	(wire
-		(pts
 			(xy 207.01 105.41) (xy 209.55 105.41)
 		)
 		(stroke
@@ -9138,16 +9188,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 194.31 107.95) (xy 196.85 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9e430aa-9073-45c6-8d03-bd14f161b1b9")
 	)
 	(wire
 		(pts
