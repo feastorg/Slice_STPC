@@ -4747,6 +4747,30 @@
 		(uuid "1871e435-0cb0-4299-8785-f14112d98163")
 	)
 	(rectangle
+		(start 35.56 187.96)
+		(end 217.17 241.3)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "90cfb1b7-1762-44a7-a7fe-af05755ea08a")
+	)
+	(text "Bus level translation (5 V bus, 3.3 V Pico)"
+		(exclude_from_sim no)
+		(at 38.1 193.04 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.381)
+				(bold yes)
+			)
+		)
+		(uuid "84230b32-45f7-437c-807b-5853510b7b32")
+	)
+	(rectangle
 		(start 60.96 85.09)
 		(end 91.44 162.56)
 		(stroke
@@ -4917,7 +4941,7 @@
 	)
 	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply.\n- 3V3 budget: +3V3 (driver sockets A3-A6 VDD, U3, U4/U5 VREF1, pull-ups R9, R14, R15, R17, R18, R21,\n  the MS jumpers) comes from the Pico regulator, rated 300 mA. The Pico takes all its power from VSYS through\n  D2 (BAT54WS, 200 mA), so D2 sets the limit. Board loads: about 35 mA (four A4988 at <= 8 mA IDD each,\n  R21 1.5 mA while enabled, 10k pull-ups 0.33 mA each); the Pico and these must stay under 200 mA through D2."
 		(exclude_from_sim no)
-		(at 14.478 252.984 0)
+		(at 14.478 261.87 0)
 		(effects
 			(font
 				(size 1.651 1.651)
@@ -11443,7 +11467,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 52.07 36.83 0)
+		(at 184.15 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11454,7 +11478,7 @@
 		(fields_autoplaced yes)
 		(uuid "80fef772-c240-443e-9218-99a5e3e086b9")
 		(property "Reference" "R19"
-			(at 54.102 36.83 90)
+			(at 186.18 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11464,7 +11488,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 52.07 36.83 90)
+			(at 184.15 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11474,7 +11498,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 50.292 36.83 90)
+			(at 182.37 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11485,7 +11509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 36.83 0)
+			(at 184.15 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11496,7 +11520,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 52.07 36.83 0)
+			(at 184.15 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11523,7 +11547,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 33.02) (xy 52.07 30.48)
+			(xy 184.15 201.93) (xy 184.15 199.39)
 		)
 		(stroke
 			(width 0.2032)
@@ -11533,7 +11557,7 @@
 		(uuid "403922ce-3fc3-4d79-aecf-6a7dd66222ee")
 	)
 	(label "INT_PU"
-		(at 52.07 30.48 90)
+		(at 184.15 199.39 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11544,7 +11568,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 40.64) (xy 52.07 43.18)
+			(xy 184.15 209.55) (xy 184.15 212.09)
 		)
 		(stroke
 			(width 0.2032)
@@ -11554,7 +11578,7 @@
 		(uuid "07cba439-9275-42c9-9350-45de8656d171")
 	)
 	(label "INT"
-		(at 52.07 43.18 270)
+		(at 184.15 212.09 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11565,7 +11589,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 69.85 24.13 0)
+		(at 199.39 224.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11576,7 +11600,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6e3c4a9-77fc-40d6-92cd-631473b0b4a7")
 		(property "Reference" "JP22"
-			(at 69.85 22.098 0)
+			(at 199.39 222.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11586,7 +11610,7 @@
 			)
 		)
 		(property "Value" "INT PU 5V"
-			(at 69.85 26.67 0)
+			(at 199.39 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11596,7 +11620,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 69.85 24.13 0)
+			(at 199.39 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11607,7 +11631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 31.75 0)
+			(at 199.39 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11618,7 +11642,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 69.85 29.21 0)
+			(at 199.39 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -11645,7 +11669,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 24.13) (xy 62.23 24.13)
+			(xy 194.31 224.79) (xy 191.77 224.79)
 		)
 		(stroke
 			(width 0.2032)
@@ -11656,7 +11680,7 @@
 	)
 	(hierarchical_label "5V"
 		(shape input)
-		(at 62.23 24.13 180)
+		(at 191.77 224.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11667,7 +11691,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 24.13) (xy 77.47 24.13)
+			(xy 204.47 224.79) (xy 207.01 224.79)
 		)
 		(stroke
 			(width 0.2032)
@@ -11677,7 +11701,7 @@
 		(uuid "e70a2038-a4af-4d06-9609-6f593b38f118")
 	)
 	(label "INT_PU"
-		(at 77.47 24.13 0)
+		(at 207.01 224.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
