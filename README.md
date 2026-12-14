@@ -132,9 +132,8 @@ header.
 
 ## Status
 
-- Built: not yet built. r1's silkscreen title reads
-  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r1 12-2026`;
-  r2 takes `G3 r2`.
+- Built: not yet built. The silkscreen title reads
+  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
 - Tested: no bench records yet.
 
 ## Use

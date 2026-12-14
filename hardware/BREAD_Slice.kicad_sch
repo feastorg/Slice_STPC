@@ -5,9 +5,9 @@
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
 	(paper "A2")
 	(title_block
-		(title "SLC_STPC G3 r1")
+		(title "SLC_STPC G3 r2")
 		(date "2026-12")
-		(rev "G3 r1")
+		(rev "G3 r2")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"

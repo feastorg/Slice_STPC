@@ -5,7 +5,7 @@
 	(uuid "caabbd97-e5c4-42a1-89ea-25902a72bc92")
 	(paper "A3")
 	(title_block
-		(title "SLC_STPC G3 r2: encoders and AUX")
+		(title "SLC_STPC G3 r2")
 		(date "2026-12")
 		(rev "G3 r2")
 	)
