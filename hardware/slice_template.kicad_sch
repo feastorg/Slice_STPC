@@ -4939,7 +4939,7 @@
 		)
 		(uuid "757f0dd6-de53-42d7-9331-f2d97b846ebd")
 	)
-	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply.\n- 3V3 budget: +3V3 (driver sockets A3-A6 VDD, U3, U4/U5 VREF1, pull-ups R9, R14, R15, R17, R18, R21,\n  the MS jumpers) comes from the Pico regulator, rated 300 mA. The Pico takes all its power from VSYS through\n  D2 (BAT54WS, 200 mA), so D2 sets the limit. Board loads: about 35 mA (four A4988 at <= 8 mA IDD each,\n  R21 1.5 mA while enabled, 10k pull-ups 0.33 mA each); the Pico and these must stay under 200 mA through D2."
+	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply.\n- 3V3 budget: +3V3 (driver sockets A3-A6 VDD, U3, U4/U5 VREF1, pull-ups R9, R14, R15, R17, R18, R21,\n  the MS jumpers) comes from the Pico regulator, rated 300 mA. The Pico takes all its power from VSYS through\n  D2 (BAT54WS, 200 mA), so D2 sets the limit. Board loads: about 65 mA (four A4988 at <= 8 mA IDD each,\n  U8 AM26LV32E <= 17 mA, MISO bias 4 x 2.2 mA, R21 1.5 mA while enabled, 10k pull-ups 0.33 mA each);\n  the Pico and these must stay under 200 mA through D2. The encoder and AUX 5 V loads are on +5V, not 3V3."
 		(exclude_from_sim no)
 		(at 14.478 261.87 0)
 		(effects
@@ -10111,6 +10111,17 @@
 				)
 			)
 		)
+		(property "Part #" "PCA9306DCUR"
+			(at 46.99 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Dual bidirectional I2C Bus and SMBus voltage level translator, VSSOP-8, Discontinued"
 			(at 54.61 219.71 0)
 			(show_name no)
@@ -10806,6 +10817,17 @@
 			)
 		)
 		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf"
+			(at 118.11 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "PCA9306DCUR"
 			(at 118.11 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)

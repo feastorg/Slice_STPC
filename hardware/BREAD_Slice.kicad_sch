@@ -13104,6 +13104,17 @@
 				)
 			)
 		)
+		(property "Part #" "DB125-2.54-4P-GN-S"
+			(at 433.07 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 433.07 74.93 0)
 			(show_name no)
@@ -13484,7 +13495,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 50V"
+		(property "Value" "100u 50V polymer"
 			(at 390.52 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13495,7 +13506,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
 			(at 390.86 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13507,6 +13518,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 389.89 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "50PFV100M10X10.5"
 			(at 389.89 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15512,6 +15534,17 @@
 				)
 			)
 		)
+		(property "Part #" "DB125-2.54-4P-GN-S"
+			(at 562.61 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 562.61 74.93 0)
 			(show_name no)
@@ -15892,7 +15925,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 50V"
+		(property "Value" "100u 50V polymer"
 			(at 520.07 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15903,7 +15936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
 			(at 520.4 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15915,6 +15948,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 519.43 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "50PFV100M10X10.5"
 			(at 519.43 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17920,6 +17964,17 @@
 				)
 			)
 		)
+		(property "Part #" "DB125-2.54-4P-GN-S"
+			(at 433.07 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 433.07 234.95 0)
 			(show_name no)
@@ -18300,7 +18355,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 50V"
+		(property "Value" "100u 50V polymer"
 			(at 390.52 300.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18311,7 +18366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
 			(at 390.86 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18323,6 +18378,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 389.89 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "50PFV100M10X10.5"
 			(at 389.89 298.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20328,6 +20394,17 @@
 				)
 			)
 		)
+		(property "Part #" "DB125-2.54-4P-GN-S"
+			(at 562.61 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 562.61 234.95 0)
 			(show_name no)
@@ -20708,7 +20785,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u 50V"
+		(property "Value" "100u 50V polymer"
 			(at 520.07 300.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20719,7 +20796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
 			(at 520.4 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20731,6 +20808,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 519.43 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part #" "50PFV100M10X10.5"
 			(at 519.43 298.45 0)
 			(show_name no)
 			(do_not_autoplace no)

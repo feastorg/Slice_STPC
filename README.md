@@ -24,7 +24,7 @@ The bus socket on this board is J2.
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J1 | (none) | motor supply in, 12-24 V, up to 6 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
-| J3-J6 | (r2 layout) | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2) |
+| J3-J6 | (r2 layout) | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2). 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s); for StepStick currents, about 1 A rms |
 | J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
@@ -66,7 +66,8 @@ header.
   register's load and 5 into its read. U10 (74HC151) puts the same address's
   data on CIPO: port 0-3's MISO, or the limit register's output at 5.
 - **Encoder ports J7-J10.** RS-422 on shielded Cat5e: U6 and U7 (AM26C31, 5 V)
-  drive SCK and CS, U8 (AM26LV32E, 3.3 V) receives MISO. Each port terminates
+  drive SCK and CS, fed through U13 (SN74LVC8T245, 3.3 V to 5 V); U8
+  (AM26LV32E, 3.3 V) receives MISO. Each port terminates
   MISO in 120 ohm and biases it high (680 ohm up and down) so an unplugged
   cable reads as idle, and feeds +5 V to the module through a 0.2 A PTC. The
   module reads its angle register only: MOSI is not carried.
@@ -76,20 +77,29 @@ header.
   sets the final clock.
 - **Limit inputs** come in on the AUX header: each has a 10 k pull-up to 3.3 V,
   then 10 k and 10 nF into U11 (74HC165). A switch to GND reads LOW. Read them
-  with address 4 (load), then address 5 and eight SPI clocks: four zeros
-  (unused inputs D7-D4), then LIM3, LIM2, LIM1, LIM0.
+  with address 4 (load), then address 5 and eight SPI clocks in SPI mode 0:
+  four zeros (unused inputs D7-D4), then LIM3, LIM2, LIM1, LIM0. In mode 1, the
+  encoders' mode, every bit arrives one place late.
 - **External drivers** (DM542/TB6600 class, opto inputs, common anode): U12
-  (74ACT244, 5 V, 24 mA) sinks STEP- and DIR- of each axis from the same STEP
-  and DIR lines as the sockets, and is three-stated while the drivers are
-  disabled (nEN high: e-stop or firmware), so no pulses reach them. Q5 sinks
-  ENA- at the same time, which disables DM542/TB6600-class drivers. Set the
-  drivers' signal level to 5 V (DM542: switch S2).
+  (SN74LVC8T245, 3.3 V to 5 V, 32 mA) sinks STEP- and DIR- of each axis from
+  the same STEP and DIR lines as the sockets, and is three-stated while the
+  drivers are disabled (nEN high: e-stop or firmware), so no pulses reach them.
+  Q5 (AO3400A) sinks ENA- at the same time, which disables DM542/TB6600-class
+  drivers. Set the drivers' signal level to 5 V (DM542: switch S2). An output
+  LOW turns the opto on: before enabling, hold an external axis's STEP HIGH,
+  so enabling is not also a step edge.
+- **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
+  while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
+  supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
+  an unpowered 5 V input.
+- **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
+  can glitch.
 
 ### AUX header J11
 
 | Pin | Net | Pin | Net |
 | --- | --- | --- | --- |
-| 1 | +5 V (common anode, 0.5 A PTC) | 2 | ENA- (all axes) |
+| 1 | +5 V (common anode, 0.5 A PTC F5; part number to be chosen at sourcing) | 2 | ENA- (all axes) |
 | 3 | STEP0- | 4 | DIR0- |
 | 5 | STEP1- | 6 | DIR1- |
 | 7 | STEP2- | 8 | DIR2- |
