@@ -15,9 +15,7 @@ planned in [#29](https://github.com/feastorg/Slice_STPC/issues/29).
 
 > **r2 in progress.** The schematic below is r2's; the board layout is still
 > r1's (four vertical stepper-card sockets) until
-> [#33](https://github.com/feastorg/Slice_STPC/issues/33). The encoder ports,
-> limit inputs and external-driver headers come in
-> [#32](https://github.com/feastorg/Slice_STPC/issues/32).
+> [#33](https://github.com/feastorg/Slice_STPC/issues/33).
 
 ## Connections
 
@@ -27,6 +25,8 @@ The bus socket on this board is J2.
 | --- | --- | --- |
 | J1 | (none) | motor supply in, 12-24 V, up to 6 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
 | J3-J6 | (r2 layout) | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2) |
+| J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
+| J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
 ## Driver sockets
 
@@ -54,20 +54,65 @@ and its MS1/MS2 address straps as microstep bits. That gives an A4988 codes
 its step table does not list, and MS3 then toggles with UART traffic to the
 other sockets: cut the bridge and set all three for the step size wanted.
 
+
+## Encoders, limits and AUX header
+
+The "Encoders and AUX" sheet joins the Pico to four motor-mounted encoders
+([stepper-encoder](https://github.com/feastorg/stepper-encoder)) and to the AUX
+header.
+
+- **Selects.** GPIO16-18 give an address and GPIO19 enables it (LOW). U9
+  (74HC138) turns address 0-3 into that port's chip select, 4 into the limit
+  register's load and 5 into its read. U10 (74HC151) puts the same address's
+  data on CIPO: port 0-3's MISO, or the limit register's output at 5.
+- **Encoder ports J7-J10.** RS-422 on shielded Cat5e: U6 and U7 (AM26C31, 5 V)
+  drive SCK and CS, U8 (AM26LV32E, 3.3 V) receives MISO. Each port terminates
+  MISO in 120 ohm and biases it high (680 ohm up and down) so an unplugged
+  cable reads as idle, and feeds +5 V to the module through a 0.2 A PTC. The
+  module reads its angle register only: MOSI is not carried.
+- **Encoder SPI clock.** Start at 1 MHz: U10's 74HC151 at 3.3 V adds up to
+  about 126 ns to MISO, so 4 MHz does not fit without sampling late (PIO can).
+  The bench test ([#30](https://github.com/feastorg/Slice_STPC/issues/30))
+  sets the final clock.
+- **Limit inputs** come in on the AUX header: each has a 10 k pull-up to 3.3 V,
+  then 10 k and 10 nF into U11 (74HC165). A switch to GND reads LOW. Read them
+  with address 4 (load), then address 5 and eight SPI clocks: four zeros
+  (unused inputs D7-D4), then LIM3, LIM2, LIM1, LIM0.
+- **External drivers** (DM542/TB6600 class, opto inputs, common anode): U12
+  (74ACT244, 5 V, 24 mA) sinks STEP- and DIR- of each axis from the same STEP
+  and DIR lines as the sockets, and is three-stated while the drivers are
+  disabled (nEN high: e-stop or firmware), so no pulses reach them. Q5 sinks
+  ENA- at the same time, which disables DM542/TB6600-class drivers. Set the
+  drivers' signal level to 5 V (DM542: switch S2).
+
+### AUX header J11
+
+| Pin | Net | Pin | Net |
+| --- | --- | --- | --- |
+| 1 | +5 V (common anode, 0.5 A PTC) | 2 | ENA- (all axes) |
+| 3 | STEP0- | 4 | DIR0- |
+| 5 | STEP1- | 6 | DIR1- |
+| 7 | STEP2- | 8 | DIR2- |
+| 9 | STEP3- | 10 | DIR3- |
+| 11 | LIM0 | 12 | LIM1 |
+| 13 | LIM2 | 14 | LIM3 |
+| 15 | GND | 16 | GND |
+
 ## Pico pin map
 
 | Pin | GPIO | Net | Purpose |
 | --- | --- | --- | --- |
 | 1 | GPIO0 | ESTOP_MCU | e-stop input (buffered bus e-stop), LOW = stop |
 | 2 | GPIO1 | LED | WS2812B status LED |
-| 4 | GPIO2 | SCLK | encoder SPI clock (#32) |
+| 4 | GPIO2 | SCLK | encoder SPI clock; also clocks the limit register |
 | 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
-| 6 | GPIO4 | CIPO | encoder SPI data in (#32) |
+| 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
 | 7 | GPIO5 | MOT_FLT | U2 fault, LOW while the motor supply is latched off |
 | 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets) |
 | 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses (100 Ω to each socket) |
 | 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions (100 Ω to each socket) |
-| 21, 22, 24, 25 | GPIO16-19 | CS3, CS2, CS1, CS0 | encoder selects (#32) |
+| 21, 22, 24 | GPIO16-18 | SEL_A0-SEL_A2 | select address: 0-3 encoder ports, 4 load the limit register, 5 read it |
+| 25 | GPIO19 | SEL_nEN | select enable, LOW = selected (R44 pull-up: nothing selected at boot) |
 | 26, 27 | GPIO20, GPIO21 | I2C0 SDA, SCL | bus I2C, through JP2 and JP1 and the U4 translator |
 | 29 | GPIO22 | INT | bus INT, through JP3 and U5 |
 | 31 | GPIO26 | SYNC | bus SYNC, through JP4 and U5 |
