@@ -2471,7 +2471,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SM6T33A"
+		(symbol "Device:D_Zener"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2494,7 +2494,7 @@
 					)
 				)
 			)
-			(property "Value" "SM6T33A"
+			(property "Value" "D_Zener"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2504,29 +2504,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMB"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/sm6t.pdf"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "600W unidirectional Transil Transient Voltage Suppressor, 33Vrwm, DO-214AA"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2537,7 +2515,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode TVS voltage suppressor"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2548,7 +2526,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "D*SMB*"
+			(property "Description" "Zener diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2559,10 +2537,32 @@
 					)
 				)
 			)
-			(symbol "SM6T33A_0_1"
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2574,7 +2574,19 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2585,11 +2597,11 @@
 					)
 				)
 			)
-			(symbol "SM6T33A_1_1"
+			(symbol "D_Zener_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name "A1"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2607,7 +2619,7 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name "A2"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5300,6 +5312,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 69.85 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 69.85 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "71d6b2ec-340a-4e08-a34c-24981a492347")
 		)
@@ -5416,6 +5450,28 @@
 		)
 		(property "Description" "Resistor"
 			(at 78.74 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 80.772 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 80.772 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5697,6 +5753,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 85.852 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 85.852 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "734c6ef2-697a-4c7d-9b42-f367c7b3d709")
 		)
@@ -5866,8 +5944,19 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "74LVC1G17W5-7"
 			(at 111.76 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C151394"
+			(at 113.03 192.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6078,6 +6167,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 124.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 126.492 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 126.492 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6380,6 +6491,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 134.62 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 134.62 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11e04e67-aeb7-4a6f-9344-fe711ebc5a40")
 		)
@@ -6587,7 +6720,7 @@
 		)
 		(uuid "e7058e76-93a2-48e1-bd62-fb7e5cdaea70")
 	)
-	(text "ESTOP_BUS (bus pin 6): high = run. JP5 open: low or unwired = drivers off, whatever the firmware does.\nR1 1k in series and R11 100k to GND: the per-slice load on the line (spec/slice/firmware.md).\nU3 SN74LVC1G17 on +3V3: VT+ max 1.92 V at 3 V, inputs to 5.5 V (TI SCES351Y, p.6). U3 drives\nESTOP_OK: the gate of Q3, and GPIO0 through R10 1k; the Pico reads it as an input only.\nDriver ENABLE (nEN, active low) is pulled up by R21 (2.2k, stiffer than the fleet's 10k: it must hold nEN high\nagainst the four modules' EN pull-downs); it goes low only through Q3 (ESTOP_OK)\nand Q4 (DRV_EN, GPIO27, R2 pull-down) in series: firmware can disable, never override the e-stop.\nThe motor supply stays on through an e-stop (TMC2209s keep their UART settings).\nJP5 BENCH: close only off the Loaf; it pulls the line up through R12 10k. OPEN IN LOAF."
+	(text "ESTOP_BUS (bus pin 6): high = run. JP5 open: low or unwired = drivers off, whatever the firmware does.\nR1 1k in series and R11 100k to GND: the per-slice load on the line (spec/slice/firmware.md).\nU3 SN74LVC1G17 on +3V3: VT+ max 1.92 V at 3 V, inputs to 5.5 V (TI SCES351Y, p.6). U3 drives\nESTOP_OK: the gate of Q3, and GPIO0 through R10 1k; the Pico reads it as an input only.\nDriver ENABLE (nEN, active low) is pulled up by R21 (680, stiffer than the fleet's 10k: it holds nEN at 2.6 V even against\nfour 10k module EN pull-downs, above the A4988's 2.31 V; Q3/Q4 then sink 4.9 mA); it goes low only through Q3 (ESTOP_OK)\nand Q4 (DRV_EN, GPIO27, R2 pull-down) in series: firmware can disable, never override the e-stop.\nThe motor supply stays on through an e-stop (TMC2209s keep their UART settings).\nJP5 BENCH: close only off the Loaf; it pulls the line up through R12 10k. OPEN IN LOAF."
 		(exclude_from_sim no)
 		(at 162.56 153.67 0)
 		(effects
@@ -7130,6 +7263,28 @@
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 77.47 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MX126-5.0-02P-GN01-Cu-S-A"
+			(at 77.47 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 77.47 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8133,8 +8288,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 69.85 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 69.85 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8213,7 +8379,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPS26630PWP"
+		(property "Value" "TPS26631PWP"
 			(at 102.87 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,6 +8417,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS26631PWPT"
+			(at 102.87 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2832195"
+			(at 102.87 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9199,6 +9387,28 @@
 				)
 			)
 		)
+		(property "MPN" "CSD19537Q3"
+			(at 165.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 165.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2427fa0b-764b-4c51-b064-f6668bc9578c")
 		)
@@ -9397,6 +9607,28 @@
 				)
 			)
 		)
+		(property "MPN" "BSS138-7-F"
+			(at 186.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C40912"
+			(at 186.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "703d2a3c-fe14-414c-8bc1-836a23abad39")
 		)
@@ -9479,7 +9711,7 @@
 		(uuid "8d23dcad-c158-42b9-b188-f75adbd0e311")
 	)
 	(symbol
-		(lib_id "Diode:SM6T33A")
+		(lib_id "Device:D_Zener")
 		(at 200.66 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -9536,6 +9768,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM6T33A"
+			(at 200.66 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7436536"
+			(at 200.66 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9723,6 +9977,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 217.17 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31B105KBHNNNE"
+			(at 219.71 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1848"
+			(at 219.71 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9920,8 +10196,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680KL"
+		(property "MPN" "0603WAF6803T5E"
 			(at 224.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25822"
+			(at 227.33 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10052,8 +10339,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0797K6L"
+		(property "MPN" "0603WAF9762T5E"
 			(at 232.41 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23269"
+			(at 234.95 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10209,7 +10507,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47n 25V C0G"
+		(property "Value" "47n 50V X7R"
 			(at 240.03 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10252,8 +10550,19 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C473J3GACTU"
+		(property "MPN" "CL10B473KB8NNNC"
 			(at 240.03 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1622"
+			(at 240.03 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,8 +10760,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-073K01L"
+		(property "MPN" "0603WAF4021T5E"
 			(at 247.65 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23040"
+			(at 250.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10650,8 +10970,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "0603WAF4702T5E"
 			(at 262.89 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 265.43 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10806,7 +11137,7 @@
 				)
 			)
 		)
-		(property "Value" "17.8k 1%"
+		(property "Value" "11.0k 1%"
 			(at 273.05 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10849,8 +11180,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0717K8L"
+		(property "MPN" "0603WAF1102T5E"
 			(at 270.51 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25950"
+			(at 273.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11006,7 +11348,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n 25V C0G"
+		(property "Value" "10n 50V C0G"
 			(at 280.67 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11050,8 +11392,19 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C103J3GACTU"
+		(property "MPN" "GRM1885C1H103JA01D"
 			(at 278.13 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 280.67 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11249,8 +11602,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 285.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 288.29 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11525,6 +11889,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 160.02 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 160.02 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7baa993c-b9d0-4974-86b9-cd51a8de968b")
 		)
@@ -11603,7 +11989,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "680"
 			(at 190.5 232.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11640,6 +12026,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F6800T5E"
+			(at 190.5 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17798"
+			(at 190.5 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11839,6 +12247,28 @@
 				)
 			)
 		)
+		(property "MPN" "2N7002"
+			(at 217.17 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
+			(at 217.17 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de6a6779-7bc5-4c35-ab4d-7aaa45cca13b")
 		)
@@ -11983,6 +12413,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 217.17 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
+			(at 217.17 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12201,6 +12653,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 245.11 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 245.11 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "473dbd3e-ab10-4ced-945d-539a429e87b9")
 		)
@@ -12322,6 +12796,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 261.62 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 261.62 232.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "66591aae-1526-40e8-bf75-f12bfbfff5a6")
 		)
@@ -12435,11 +12931,33 @@
 				)
 			)
 		)
-		(property "Description" "Pololu Breakout Board, Stepper Driver A4988"
+		(property "Description" "1x8 2.54 mm female header, two per driver"
 			(at 384.81 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPTC081LFBN-RC"
+			(at 382.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 382.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13160,7 +13678,7 @@
 				)
 			)
 		)
-		(property "Part #" "DB125-2.54-4P-GN-S"
+		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 433.07 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13171,11 +13689,22 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 433.07 74.93 0)
+		(property "MPN" "DB125-2.54-4P-GN-S"
+			(at 433.07 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 433.07 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13351,6 +13880,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 345.44 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 345.44 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "784fc885-ca6b-471b-b52f-046a9e0231a8")
 		)
@@ -13472,6 +14023,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 359.41 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 359.41 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65b293fb-502c-415e-a029-a0cb9e3030ea")
 		)
@@ -13584,7 +14157,7 @@
 				)
 			)
 		)
-		(property "Part #" "50PFV100M10X10.5"
+		(property "Description" "Polarized capacitor"
 			(at 389.89 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13595,11 +14168,22 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 389.89 138.43 0)
+		(property "MPN" "EEHZA1H101V"
+			(at 390.52 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C454363"
+			(at 390.52 140.97 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14608,11 +15192,33 @@
 				)
 			)
 		)
-		(property "Description" "Pololu Breakout Board, Stepper Driver A4988"
+		(property "Description" "1x8 2.54 mm female header, two per driver"
 			(at 515.62 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPTC081LFBN-RC"
+			(at 513.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 513.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15333,7 +15939,7 @@
 				)
 			)
 		)
-		(property "Part #" "DB125-2.54-4P-GN-S"
+		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 562.61 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15344,11 +15950,22 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 562.61 74.93 0)
+		(property "MPN" "DB125-2.54-4P-GN-S"
+			(at 562.61 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 562.61 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15524,6 +16141,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 474.98 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 474.98 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1bdc784a-a329-418d-99a9-11f9b17e086c")
 		)
@@ -15645,6 +16284,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 490.22 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 490.22 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "619a97c6-4f1d-4dca-84f2-8ff714957088")
 		)
@@ -15757,7 +16418,7 @@
 				)
 			)
 		)
-		(property "Part #" "50PFV100M10X10.5"
+		(property "Description" "Polarized capacitor"
 			(at 519.43 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15768,11 +16429,22 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 519.43 138.43 0)
+		(property "MPN" "EEHZA1H101V"
+			(at 520.07 140.97 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C454363"
+			(at 520.07 140.97 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16781,11 +17453,33 @@
 				)
 			)
 		)
-		(property "Description" "Pololu Breakout Board, Stepper Driver A4988"
+		(property "Description" "1x8 2.54 mm female header, two per driver"
 			(at 384.81 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPTC081LFBN-RC"
+			(at 382.27 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 382.27 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17506,7 +18200,7 @@
 				)
 			)
 		)
-		(property "Part #" "DB125-2.54-4P-GN-S"
+		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 433.07 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17517,11 +18211,22 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 433.07 234.95 0)
+		(property "MPN" "DB125-2.54-4P-GN-S"
+			(at 433.07 242.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 433.07 242.57 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17697,6 +18402,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 345.44 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 345.44 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3feadfdb-b44d-416b-ae18-f7adc3ac9f51")
 		)
@@ -17818,6 +18545,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 359.41 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 359.41 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f71b9ac5-b4cd-4680-8940-ddae36dd0a0a")
 		)
@@ -17930,7 +18679,7 @@
 				)
 			)
 		)
-		(property "Part #" "50PFV100M10X10.5"
+		(property "Description" "Polarized capacitor"
 			(at 389.89 298.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17941,11 +18690,22 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 389.89 298.45 0)
+		(property "MPN" "EEHZA1H101V"
+			(at 390.52 300.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C454363"
+			(at 390.52 300.99 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18954,11 +19714,33 @@
 				)
 			)
 		)
-		(property "Description" "Pololu Breakout Board, Stepper Driver A4988"
+		(property "Description" "1x8 2.54 mm female header, two per driver"
 			(at 515.62 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PPTC081LFBN-RC"
+			(at 513.08 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 513.08 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19679,7 +20461,7 @@
 				)
 			)
 		)
-		(property "Part #" "DB125-2.54-4P-GN-S"
+		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 562.61 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19690,11 +20472,22 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 562.61 234.95 0)
+		(property "MPN" "DB125-2.54-4P-GN-S"
+			(at 562.61 242.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 562.61 242.57 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19870,6 +20663,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 474.98 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 474.98 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9098dc51-a87e-4293-97fc-61fd369c79b4")
 		)
@@ -19991,6 +20806,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F1000T5E"
+			(at 490.22 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
+			(at 490.22 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d6403c5-53b5-4109-8f25-2af645dc807d")
 		)
@@ -20103,7 +20940,7 @@
 				)
 			)
 		)
-		(property "Part #" "50PFV100M10X10.5"
+		(property "Description" "Polarized capacitor"
 			(at 519.43 298.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20114,11 +20951,22 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 519.43 298.45 0)
+		(property "MPN" "EEHZA1H101V"
+			(at 520.07 300.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C454363"
+			(at 520.07 300.99 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21631,8 +22479,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680KL"
+		(property "MPN" "0603WAF6803T5E"
 			(at 133.35 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25822"
+			(at 135.89 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21763,8 +22622,19 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0797K6L"
+		(property "MPN" "0603WAF3092T5E"
 			(at 140.97 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23022"
+			(at 143.51 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21962,6 +22832,28 @@
 				)
 			)
 		)
+		(property "MPN" "5000"
+			(at 148.59 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 148.59 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "082a2c03-f0eb-4078-9a27-97de1b8f1ba7")
 		)
@@ -22120,6 +23012,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5003"
+			(at 156.21 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 156.21 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22290,6 +23204,28 @@
 				)
 			)
 		)
+		(property "MPN" "5004"
+			(at 163.83 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 163.83 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9658654b-5271-4a33-8313-1da8b8e9596d")
 		)
@@ -22448,6 +23384,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5001"
+			(at 171.45 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 171.45 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22963,7 +23921,7 @@
 			)
 		)
 	)
-	(text "Motor supply (VM), 12-24 V nominal, up to 4 A for all four axes:\nJ1 VM_IN -> Q1 (reverse-polarity blocking FET, driven by U2 B_GATE;\nQ2 is its fast pull-down) -> U2 TPS26630 eFuse -> VM.\nU2 is on only while GPIO3 (VM_EN) is high, through R20 1k;\nR7 47k holds SHDN low otherwise (U2 SHDN <= 0.8 V = off).\nUVLO: on at 9.6 V, off at 8.9 V (R3/R4; A4988 needs 8 V, DRV8825 8.2 V). OVP: off above 27.6 V (R53/R54, below the TMC2209's 29 V). Current limit: 4.5 A (R5 4.02k).\nInrush: about 1.1 V/ms (C9 47n). MODE open = latch-off on a fault; cycle GPIO3 or the power to reset.\nFLT -> GPIO5 (R9 pull-up). IMON -> GPIO28/ADC2: 0.50 V/A into R8 (17.8k), 2.25 V at 4.5 A.\nD3: 600 W TVS, 28.2 V standoff, 33 V breakdown, clamps surges below U2's 67 V rating. TI SLVSE94G (TPS2663)."
+	(text "Motor supply (VM), 12-24 V nominal, up to 4 A for all four axes:\nJ1 VM_IN -> Q1 (reverse-polarity blocking FET, driven by U2 B_GATE;\nQ2 is its fast pull-down) -> U2 TPS26631 eFuse -> VM.\nU2 is on only while GPIO3 (VM_EN) is high, through R20 1k;\nR7 47k holds SHDN low otherwise (U2 SHDN <= 0.8 V = off).\nUVLO: on at 9.6 V, off at 8.9 V (R3/R4; A4988 needs 8 V, DRV8825 8.2 V). OVP: off above 27.6 V (R53/R54, below the TMC2209's 29 V). Current limit: 4.5 A (R5 4.02k); once PGOOD is high a load\nup to 9 A passes for 25.5 ms before U2 limits it to 4.5 A.\nInrush: about 1.1 V/ms (C9 47n). MODE open = latch-off on a fault; cycle GPIO3 or the power to reset.\nFLT -> GPIO5 (R9 pull-up). IMON -> GPIO28/ADC2: 0.31 V/A into R8 (11.0k), 1.38 V at 4.5 A,\nat most 3.2 V at the 9.6 A worst-case pulse.\nD3: 600 W TVS, 28.2 V standoff, 33 V breakdown, clamps surges below U2's 67 V rating. TI SLVSE94G (TPS2663)."
 		(exclude_from_sim no)
 		(at 69.85 107.95 0)
 		(effects

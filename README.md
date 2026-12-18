@@ -3,7 +3,7 @@
 STPC drives four stepper motors from swappable StepStick driver modules
 (TMC2209, A4988 or DRV8825) lying flat on the board. A Raspberry Pi Pico makes
 every axis's STEP and DIR pulses and configures TMC2209 modules over one UART,
-and a TPS26630 eFuse (U2) switches the shared motor supply and limits it to 4.5 A.
+and a TPS26631 eFuse (U2) switches the shared motor supply and limits it to 4.5 A.
 Closed-loop control with a motor-mounted encoder
 ([stepper-encoder](https://github.com/feastorg/stepper-encoder)) per axis is
 planned in [#29](https://github.com/feastorg/Slice_STPC/issues/29).
@@ -128,7 +128,7 @@ header.
 | 29 | GPIO22 | INT | bus INT, through JP3 and U5 |
 | 31 | GPIO26 | SYNC | bus SYNC, through JP4 and U5 |
 | 32 | GPIO27 | DRV_EN | drivers enabled, HIGH = enabled (R2 pull-down) |
-| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.50 V/A |
+| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.31 V/A |
 
 ## Status
 
