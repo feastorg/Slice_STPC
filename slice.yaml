@@ -1,5 +1,5 @@
 # slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+schema_version: '2.3'
 id: slice-stpc
 name: Stepper Motor Controller Carrier
 summary: Four-axis stepper controller with StepStick driver sockets (TMC2209 over UART, A4988, DRV8825) and an RP2040; closed-loop encoders planned.
