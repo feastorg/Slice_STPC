@@ -7599,13 +7599,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 63.5 23.114 0)
+			(at 64.77 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8347,13 +8348,14 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 110.49 23.114 0)
+			(at 111.76 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9162,25 +9164,23 @@
 		(fields_autoplaced yes)
 		(uuid "ad1704b2-f129-4b91-8ccb-43dc871bea40")
 		(property "Reference" "C20"
-			(at 189.865 30.48 0)
+			(at 192.024 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 189.865 35.56 0)
+			(at 193.548 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -9442,25 +9442,23 @@
 		(fields_autoplaced yes)
 		(uuid "89f5f2ab-1d50-4165-8ce3-00c569f17c8f")
 		(property "Reference" "C21"
-			(at 197.485 30.48 0)
+			(at 199.644 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 197.485 35.56 0)
+			(at 201.168 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -9722,25 +9720,23 @@
 		(fields_autoplaced yes)
 		(uuid "d4f788ff-35c3-418b-8f8c-89d18d031a1e")
 		(property "Reference" "C22"
-			(at 205.105 31.75 0)
+			(at 207.264 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 205.105 36.83 0)
+			(at 208.788 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -17606,25 +17602,23 @@
 		(fields_autoplaced yes)
 		(uuid "853b6be0-8f36-45f9-aef5-d2b697372b88")
 		(property "Reference" "C23"
-			(at 377.825 31.75 0)
+			(at 379.984 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 377.825 36.83 0)
+			(at 381.508 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -17886,25 +17880,23 @@
 		(fields_autoplaced yes)
 		(uuid "3e7b5f0a-d1b8-4652-81e8-7fb063081967")
 		(property "Reference" "C24"
-			(at 385.445 31.75 0)
+			(at 387.604 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 385.445 36.83 0)
+			(at 389.128 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -18166,25 +18158,23 @@
 		(fields_autoplaced yes)
 		(uuid "26a9720e-4d33-4828-9e4f-7c8b51869fc6")
 		(property "Reference" "C25"
-			(at 393.065 31.75 0)
+			(at 395.224 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 393.065 36.83 0)
+			(at 396.748 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -20998,7 +20988,7 @@
 		(fields_autoplaced yes)
 		(uuid "9dfa553c-9770-45a2-adf7-5f0c937eb886")
 		(property "Reference" "Q5"
-			(at 99.06 170.815 0)
+			(at 103.505 174.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21009,7 +20999,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 99.06 172.72 0)
+			(at 103.505 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21451,7 +21441,7 @@
 		(fields_autoplaced yes)
 		(uuid "59188948-e288-41dc-87e7-e56da124324e")
 		(property "Reference" "J11"
-			(at 127 151.13 0)
+			(at 127 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22878,83 +22868,6 @@
 		)
 		(uuid "379a821d-8352-445b-a4f7-946efe50022e")
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 179.07 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45a5c98f-af0a-45bd-b1fe-078088f3aacf")
-		(property "Reference" "#PWR0335"
-			(at 179.07 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 179.07 224.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07c36ae8-0500-4908-ab7d-4de5296e8904")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0335")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 179.07 218.44) (xy 179.07 220.98)
@@ -22965,83 +22878,6 @@
 			(color 160 32 240 1)
 		)
 		(uuid "1d1a13bf-f762-450a-8fff-5004caa10132")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 179.07 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9a3744b-ac1e-4a16-84c6-8cc248c1355f")
-		(property "Reference" "#PWR0336"
-			(at 179.07 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 179.07 224.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "353312f0-6b37-41b6-aa2d-faec85941642")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0336")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(wire
 		(pts
@@ -23331,83 +23167,6 @@
 			(color 160 32 240 1)
 		)
 		(uuid "615e0ab3-e971-49b5-b4df-d71f5eb70cb0")
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 181.61 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed50f0cc-5393-4437-873e-af53c7a77959")
-		(property "Reference" "#PWR0338"
-			(at 181.61 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 181.61 156.464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.61 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 181.61 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "30fee164-c328-4c98-94af-c7b8c8b895b7")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0338")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -24503,83 +24262,6 @@
 		)
 		(uuid "9e9b5151-c49c-4a2f-98cd-89c0ee5d077c")
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 232.41 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a54af241-c36f-4780-8180-8f801bd3ba3d")
-		(property "Reference" "#PWR0347"
-			(at 232.41 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 232.41 224.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6ea01011-1462-4ece-bb8f-1e1ade0796c3")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0347")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 232.41 218.44) (xy 232.41 220.98)
@@ -24590,83 +24272,6 @@
 			(color 160 32 240 1)
 		)
 		(uuid "abc018f4-6bbd-46f4-a5b8-e7350ce2890d")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 232.41 220.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ee933018-2ec7-4e2a-85c9-e24b540dcf8d")
-		(property "Reference" "#PWR0348"
-			(at 232.41 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 232.41 224.536 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee046e6c-7f06-4b90-a5c4-f457b80736f3")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0348")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(wire
 		(pts
@@ -24961,83 +24566,6 @@
 		(uuid "e22d3561-578d-4823-803b-6f253dc02296")
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 234.95 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e7414855-e74e-43f8-b514-d47bce58e52c")
-		(property "Reference" "#PWR0351"
-			(at 234.95 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 234.95 156.464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 234.95 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "faae3494-8a2f-40f2-85cd-8fefb1210393")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/b0fa5385-64a9-46fd-8d89-a32e5ce474d4"
-					(reference "#PWR0351")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 260.35 166.37 0)
 		(unit 1)
@@ -25050,25 +24578,23 @@
 		(fields_autoplaced yes)
 		(uuid "294815da-96dd-4b5c-9081-cd45da04ad3c")
 		(property "Reference" "C32"
-			(at 260.985 163.83 0)
+			(at 263.144 170.434 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 260.985 168.91 0)
+			(at 264.668 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -25330,25 +24856,23 @@
 		(fields_autoplaced yes)
 		(uuid "1075108e-c64e-4396-bc95-15b629c5b5ea")
 		(property "Reference" "C33"
-			(at 268.605 162.56 0)
+			(at 270.764 169.164 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 268.605 167.64 0)
+			(at 272.288 165.10 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
