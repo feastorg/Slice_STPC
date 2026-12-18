@@ -15610,7 +15610,7 @@
 		(uuid "e45a4bd2-06d1-40b8-b7f2-3b10ce3f2c0e")
 	)
 	(hierarchical_label "CIPO"
-		(shape input)
+		(shape output)
 		(at 314.96 38.1 0)
 		(effects
 			(font

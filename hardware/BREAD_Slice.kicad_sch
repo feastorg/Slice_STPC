@@ -6587,7 +6587,7 @@
 		)
 		(uuid "e7058e76-93a2-48e1-bd62-fb7e5cdaea70")
 	)
-	(text "ESTOP_BUS (bus pin 6): high = run. JP5 open: low or unwired = drivers off, whatever the firmware does.\nR1 1k in series and R11 100k to GND: the per-slice load on the line (spec/slice/firmware.md).\nU3 SN74LVC1G17 on +3V3: VT+ max 1.92 V at 3 V, inputs to 5.5 V (TI SCES351Y, p.6). U3 drives\nESTOP_OK: the gate of Q3, and GPIO0 through R10 1k; the Pico reads it as an input only.\nDriver ENABLE (nEN, active low) is pulled up by R21; it goes low only through Q3 (ESTOP_OK)\nand Q4 (DRV_EN, GPIO27, R2 pull-down) in series: firmware can disable, never override the e-stop.\nThe motor supply stays on through an e-stop (TMC2209s keep their UART settings).\nJP5 BENCH: close only off the Loaf; it pulls the line up through R12 10k. OPEN IN LOAF."
+	(text "ESTOP_BUS (bus pin 6): high = run. JP5 open: low or unwired = drivers off, whatever the firmware does.\nR1 1k in series and R11 100k to GND: the per-slice load on the line (spec/slice/firmware.md).\nU3 SN74LVC1G17 on +3V3: VT+ max 1.92 V at 3 V, inputs to 5.5 V (TI SCES351Y, p.6). U3 drives\nESTOP_OK: the gate of Q3, and GPIO0 through R10 1k; the Pico reads it as an input only.\nDriver ENABLE (nEN, active low) is pulled up by R21 (2.2k, stiffer than the fleet's 10k: it must hold nEN high\nagainst the four modules' EN pull-downs); it goes low only through Q3 (ESTOP_OK)\nand Q4 (DRV_EN, GPIO27, R2 pull-down) in series: firmware can disable, never override the e-stop.\nThe motor supply stays on through an e-stop (TMC2209s keep their UART settings).\nJP5 BENCH: close only off the Loaf; it pulls the line up through R12 10k. OPEN IN LOAF."
 		(exclude_from_sim no)
 		(at 162.56 153.67 0)
 		(effects
@@ -22963,7 +22963,7 @@
 			)
 		)
 	)
-	(text "Motor supply (VM), 12-24 V nominal, up to 6 A for all four axes:\nJ1 VM_IN -> Q1 (reverse-polarity blocking FET, driven by U2 B_GATE;\nQ2 is its fast pull-down) -> U2 TPS26630 eFuse -> VM.\nU2 is on only while GPIO3 (VM_EN) is high, through R20 1k;\nR7 47k holds SHDN low otherwise (U2 SHDN <= 0.8 V = off).\nUVLO: on at 9.6 V, off at 8.9 V (R3/R4; A4988 needs 8 V, DRV8825 8.2 V). OVP: internal, 34.3 V. Current limit: 6 A (R5 3.01k).\nInrush: about 1.1 V/ms (C9 47n). MODE open = latch-off on a fault; cycle GPIO3 or the power to reset.\nFLT -> GPIO5 (R9 pull-up). IMON -> GPIO28/ADC2: 0.50 V/A into R8 (17.8k), 3.0 V at 6 A.\nD3: 600 W TVS, 33 V standoff, clamps surges below U2's 67 V rating. TI SLVSE94G (TPS2663)."
+	(text "Motor supply (VM), 12-24 V nominal, up to 4 A for all four axes:\nJ1 VM_IN -> Q1 (reverse-polarity blocking FET, driven by U2 B_GATE;\nQ2 is its fast pull-down) -> U2 TPS26630 eFuse -> VM.\nU2 is on only while GPIO3 (VM_EN) is high, through R20 1k;\nR7 47k holds SHDN low otherwise (U2 SHDN <= 0.8 V = off).\nUVLO: on at 9.6 V, off at 8.9 V (R3/R4; A4988 needs 8 V, DRV8825 8.2 V). OVP: off above 27.6 V (R53/R54, below the TMC2209's 29 V). Current limit: 4.5 A (R5 4.02k).\nInrush: about 1.1 V/ms (C9 47n). MODE open = latch-off on a fault; cycle GPIO3 or the power to reset.\nFLT -> GPIO5 (R9 pull-up). IMON -> GPIO28/ADC2: 0.50 V/A into R8 (17.8k), 2.25 V at 4.5 A.\nD3: 600 W TVS, 28.2 V standoff, 33 V breakdown, clamps surges below U2's 67 V rating. TI SLVSE94G (TPS2663)."
 		(exclude_from_sim no)
 		(at 69.85 107.95 0)
 		(effects
