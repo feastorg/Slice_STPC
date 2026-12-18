@@ -35,9 +35,9 @@ This Slice drives four stepper motors from StepStick driver modules for BREADS-c
 - Logic power: the bus 12 V feeds the AP63205 buck (5 V); the slice 5 V enters the
   Pico's VSYS through D2, and the Pico's 3.3 V feeds the four driver sockets' logic. The
   Pico's VBUS is left unconnected.
-- Motor power (VM): 12-24 V nominal on J1, up to 6 A for all four axes. Q1 blocks
-  reverse polarity; U2, a TPS26630 eFuse, switches VM, limits it to 6 A (latch-off
-  on a fault) and soft-starts it, while GPIO3 (VM_EN) is high. The e-stop turns
+- Motor power (VM): 12-24 V nominal on J1, up to 4 A for all four axes. Q1 blocks
+  reverse polarity; U2, a TPS26630 eFuse, switches VM, limits it to 4.5 A, cuts it
+  off above 27.6 V (latch-off on a fault) and soft-starts it, while GPIO3 (VM_EN) is high. The e-stop turns
   the drivers off through their shared ENABLE, not the motor supply. U2 reports a fault on GPIO5 and its current on GPIO28/ADC2
   (0.50 V/A).
 - The WS2812B runs from 5 V with 3.3 V data from GPIO1; its datasheet asks for

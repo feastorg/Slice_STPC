@@ -3,7 +3,7 @@
 STPC drives four stepper motors from swappable StepStick driver modules
 (TMC2209, A4988 or DRV8825) lying flat on the board. A Raspberry Pi Pico makes
 every axis's STEP and DIR pulses and configures TMC2209 modules over one UART,
-and a TPS26630 eFuse (U2) switches the shared motor supply and limits it to 6 A.
+and a TPS26630 eFuse (U2) switches the shared motor supply and limits it to 4.5 A.
 Closed-loop control with a motor-mounted encoder
 ([stepper-encoder](https://github.com/feastorg/stepper-encoder)) per axis is
 planned in [#29](https://github.com/feastorg/Slice_STPC/issues/29).
@@ -23,7 +23,7 @@ The bus socket on this board is J2.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J1 | (none) | motor supply in, 12-24 V, up to 6 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
+| J1 | (none) | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
 | J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s); for StepStick currents, about 1 A rms |
 | J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
@@ -144,11 +144,13 @@ the e-stop (GPIO0 on the Pico) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
 
-- Motor supply: 12-24 V on J1, up to 6 A total for the four axes. Q1 blocks a
+- Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
+  4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
   reversed supply. U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
-- With TMC2209 modules keep the motor supply at or below 28 V: the TMC2209's
-  supply range ends at 29 V, below U2's over-voltage trip (34.3 V).
+- U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 27.1-28.2 V with
+  1 % parts), below the TMC2209's 29 V limit; a 24 V supply has 13 %
+  headroom to the lowest trip.
 - A fault (over-current, over-voltage) latches the motor supply off until GPIO3
   is cycled or the power is; GPIO5 reads LOW while latched.
 - TMC2209 modules lose their UART settings when the motor supply is off:
