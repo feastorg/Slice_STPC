@@ -1,15 +1,21 @@
 # Stepper Motor Controller Carrier (STPC)
 
-STPC carries up to four [stepper cards](https://github.com/feastorg/stepper_card),
-each a DRV8825 stepper driver on a PCIe-edge card with SPI pins for an encoder.
-A Raspberry Pi Pico drives every card's STEP and DIR lines, and a TPS26630 eFuse
-(U2) switches the shared motor supply, limits it to 6 A and cuts it while the bus
-e-stop is low.
+STPC drives four stepper motors from swappable StepStick driver modules
+(TMC2209, A4988 or DRV8825) lying flat on the board. A Raspberry Pi Pico makes
+every axis's STEP and DIR pulses and configures TMC2209 modules over one UART,
+and a TPS26631 eFuse (U2) switches the shared motor supply and limits it to 4.5 A.
+Closed-loop control with a motor-mounted encoder
+([stepper-encoder](https://github.com/feastorg/stepper-encoder)) per axis is
+planned in [#29](https://github.com/feastorg/Slice_STPC/issues/29).
 
 **Board:** L, 100 × 145 mm · **MCU:** Raspberry Pi Pico (RP2040) ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_STPC/)
+
+> **r2 in progress.** The schematic below is r2's; the board layout is still
+> r1's (four vertical stepper-card sockets) until
+> [#33](https://github.com/feastorg/Slice_STPC/issues/33).
 
 ## Connections
 
@@ -17,16 +23,91 @@ The bus socket on this board is J2.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J1 | (none) | motor supply in, 12-24 V, up to 6 A for all four cards: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
-| J3 | PCIE-036-02-X-D-TH | stepper card 0: STEP0, DIR0, CS0 |
-| J4 | PCIE-036-02-X-D-TH | stepper card 1: STEP1, DIR1, CS1 |
-| J5 | PCIE-036-02-X-D-TH | stepper card 2: STEP2, DIR2, CS2 |
-| J6 | PCIE-036-02-X-D-TH | stepper card 3: STEP3, DIR3, CS3 |
+| J1 | (none) | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
+| J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: the coil tracks run 0.5 mm on In1, a 10 K rise at 0.7 A (IPC-2221) and about 21 K at 1 A |
+| J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
+| J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
-J3 is nearest the Pico and J6 nearest the top edge. Every card socket also carries
-VM (the switched motor supply), +3V3, GND, the shared SPI bus (SCLK, COPI, CIPO),
-the cards' I2C (SDA, SCL) and the shared nFAULT line. The motors connect to the
-cards, not to this board.
+## Driver sockets
+
+A3-A6 take Pololu-format (StepStick) modules for axes 0-3. Each socket's logic
+runs at 3.3 V; VMOT is the switched motor supply, with a 100 µF 50 V polymer
+capacitor at each socket's VMOT pin (the modules carry their own ceramics).
+All four share one active-low ENABLE (see [E-stop](#e-stop)).
+
+Each socket has four solder jumpers, set for the module fitted:
+
+| Jumper | Socket pin | TMC2209 (default) | A4988 / DRV8825 |
+| --- | --- | --- | --- |
+| MS1 | MS1 | UART address bit 0 | microstep bit, bridge = high |
+| MS2 | MS2 | UART address bit 1 | microstep bit, bridge = high |
+| MS3/UART (3-pad) | 4th from EN | UART side bridged (modules with UART on this pin, e.g. XDG) | **cut the default UART bridge**; bridge to the +3V3 side for MS3 high, or leave open |
+| RST (3-pad) | 5th from EN | open; bridge to UART for modules that carry UART on this pin (BTT TMC2209 V1.3) | bridge to SLP |
+
+MS1 and MS2 come bridged so that socket *n* answers at UART address *n*
+(A3: open/open, A4: MS1, A5: MS2, A6: both).
+
+Check the module's own pin map before fitting it. Some TMC2209 modules carry
+SPREAD, not UART, on the 4th pin: with the default bridge, SPREAD follows the
+UART line, so cut that bridge and bridge RST to UART instead. An A4988 or
+DRV8825 fitted with the default jumpers reads MS3 high from the idle UART line
+and its MS1/MS2 address straps as microstep bits. That gives an A4988 codes
+its step table does not list, and MS3 then toggles with UART traffic to the
+other sockets: cut the bridge and set all three for the step size wanted.
+
+
+## Encoders, limits and AUX header
+
+The "Encoders and AUX" sheet joins the Pico to four motor-mounted encoders
+([stepper-encoder](https://github.com/feastorg/stepper-encoder)) and to the AUX
+header.
+
+- **Selects.** GPIO16-18 give an address and GPIO19 enables it (LOW). U9
+  (74HC138) turns address 0-3 into that port's chip select, 4 into the limit
+  register's load and 5 into its read. U10 (74HC151) puts the same address's
+  data on CIPO: port 0-3's MISO, or the limit register's output at 5.
+- **Encoder ports J7-J10.** RS-422 on shielded Cat5e: U6 and U7 (AM26C31, 5 V)
+  drive SCK and CS, fed through U13 (SN74LVC8T245, 3.3 V to 5 V); U8
+  (AM26LV32E, 3.3 V) receives MISO. Each port terminates
+  MISO in 120 ohm and biases it high (680 ohm up and down) so an unplugged
+  cable reads as idle, and feeds +5 V to the module through a 0.2 A PTC. The
+  module reads its angle register only: MOSI is not carried.
+- **Encoder SPI clock.** Start at 1 MHz: U10's 74HC151 at 3.3 V adds up to
+  about 126 ns to MISO, so 4 MHz does not fit without sampling late (PIO can).
+  The bench test ([#30](https://github.com/feastorg/Slice_STPC/issues/30))
+  sets the final clock.
+- **Limit inputs** come in on the AUX header: each has a 10 k pull-up to 3.3 V,
+  then 10 k and 10 nF into U11 (74HC165). A switch to GND reads LOW. Read them
+  with address 4 (load), then address 5 and eight SPI clocks in SPI mode 0:
+  four zeros (unused inputs D7-D4), then LIM3, LIM2, LIM1, LIM0. In mode 1, the
+  encoders' mode, every bit arrives one place late.
+- **External drivers** (DM542/TB6600 class, opto inputs, common anode): U12
+  (SN74LVC8T245, 3.3 V to 5 V, 32 mA) sinks STEP- and DIR- of each axis from
+  the same STEP and DIR lines as the sockets, and is three-stated while the
+  drivers are disabled (nEN high: e-stop or firmware), so no pulses reach them.
+  Q5 (AO3400A) sinks ENA- at the same time, which disables DM542/TB6600-class
+  drivers. Set the drivers' signal level to 5 V (DM542: switch S2). An output
+  LOW turns the opto on: before enabling, hold an external axis's STEP HIGH,
+  so enabling is not also a step edge.
+- **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
+  while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
+  supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
+  an unpowered 5 V input.
+- **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
+  can glitch.
+
+### AUX header J11
+
+| Pin | Net | Pin | Net |
+| --- | --- | --- | --- |
+| 1 | +5 V (common anode, 0.5 A PTC F5; part number to be chosen at sourcing) | 2 | ENA- (all axes) |
+| 3 | STEP0- | 4 | DIR0- |
+| 5 | STEP1- | 6 | DIR1- |
+| 7 | STEP2- | 8 | DIR2- |
+| 9 | STEP3- | 10 | DIR3- |
+| 11 | LIM0 | 12 | LIM1 |
+| 13 | LIM2 | 14 | LIM3 |
+| 15 | GND | 16 | GND |
 
 ## Pico pin map
 
@@ -34,49 +115,70 @@ cards, not to this board.
 | --- | --- | --- | --- |
 | 1 | GPIO0 | ESTOP_MCU | e-stop input (buffered bus e-stop), LOW = stop |
 | 2 | GPIO1 | LED | WS2812B status LED |
-| 4, 5, 6 | GPIO2-4 | SCLK, COPI, CIPO | SPI to the card sockets |
+| 4 | GPIO2 | SCLK | encoder SPI clock; also clocks the limit register |
+| 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
+| 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
 | 7 | GPIO5 | MOT_FLT | U2 fault, LOW while the motor supply is latched off |
-| 9, 10 | GPIO6, GPIO7 | SDA, SCL | I2C to the card sockets |
-| 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses |
-| 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions |
-| 21, 22, 24, 25 | GPIO16-19 | CS3, CS2, CS1, CS0 | card chip selects |
-| 26, 27 | GPIO20, GPIO21 | I2C0 SDA, SCL | bus I2C, through JP2 and JP1 |
-| 29 | GPIO22 | INT | bus INT, through JP3 |
-| 31 | GPIO26 | SYNC | bus SYNC, through JP4 |
-| 32 | GPIO27 | nFAULT | the cards' DRV8825 fault line (R2 pull-up) |
-| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.50 V/A |
+| 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets) |
+| 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses (100 Ω to each socket) |
+| 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions (100 Ω to each socket) |
+| 21, 22, 24 | GPIO16-18 | SEL_A0-SEL_A2 | select address: 0-3 encoder ports, 4 load the limit register, 5 read it |
+| 25 | GPIO19 | SEL_nEN | select enable, LOW = selected (R44 pull-up: nothing selected at boot) |
+| 26, 27 | GPIO20, GPIO21 | I2C0 SDA, SCL | bus I2C, through JP2 and JP1 and the U4 translator |
+| 29 | GPIO22 | INT | bus INT, through JP3 and U5 |
+| 31 | GPIO26 | SYNC | bus SYNC, through JP4 and U5 |
+| 32 | GPIO27 | DRV_EN | drivers enabled, HIGH = enabled (R2 pull-down) |
+| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.31 V/A |
 
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r1 12-2026`.
+  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
 - Tested: no bench records yet.
 
 ## Use
 
-Firmware: none yet; `firmware/` holds a placeholder. Firmware must read the
-e-stop (GPIO0 on the Pico) with no internal pull-up, as
+Firmware: none yet; `firmware/` holds a placeholder
+([#34](https://github.com/feastorg/Slice_STPC/issues/34)). Firmware must read
+the e-stop (GPIO0 on the Pico) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
 
-- Motor supply: 12-24 V on J1, up to 6 A total for the four cards. Q1 blocks a
-  reversed supply. U2 turns on above 9.6 V and off below 8.9 V.
-- A fault (over-current, over-voltage) latches the motor supply off until the
-  e-stop or the power is cycled; GPIO5 reads LOW while latched.
+- Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
+  4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
+  reversed supply. U2 turns on above 9.6 V and off below 8.9 V, and only while
+  GPIO3 is high.
+- U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 27.1-28.2 V with
+  1 % parts), below the TMC2209's 29 V limit; a 24 V supply has 13 %
+  headroom to the lowest trip.
+- A fault (over-current, over-voltage) latches the motor supply off until GPIO3
+  is cycled or the power is; GPIO5 reads LOW while latched.
+- TMC2209 modules lose their UART settings when the motor supply is off:
+  firmware sends them again after turning it on.
 - The bus jumpers JP1-JP4 are bridged by default; cut one to isolate that bus
-  line from the Pico.
+  line from the Pico. The bus stays 5 V: U4 and U5 translate it to the Pico's
+  3.3 V ([#11](https://github.com/feastorg/Slice_STPC/issues/11)). Drive INT
+  open-drain (low, or released): another Slice may pull it low while this one
+  drives it high, and U5 would join the two. INT's pull-up R19 (10 k to the bus 5 V)
+  is behind JP22, open by default: close JP22 with a 5 V controller that fits
+  none, leave it open with a 3.3 V controller wired straight to the bus. SI1
+  does not say who provides INT's pull-up.
 
 ### E-stop
 
-The motor supply is on only while the bus e-stop (J2 pin 6) is high, whatever
-the firmware does. The line passes R1 (1 k) to a 100 k pull-down (R11), so an
-unwired line reads low, and an SN74LVC1G17 buffer (U3) on +3V3 drives U2's SHDN
-directly and GPIO0 through R10 (1 k). The Pico only reads the line; it cannot
-hold the motor supply on. If the 3.3 V rail is down, U3's output floats and R7
-(47 k) holds SHDN off.
+The drivers run only while the bus e-stop (J2 pin 6) is high, whatever the
+firmware does. The line passes R1 (1 k) to a 100 k pull-down (R11), so an
+unwired line reads low, and an SN74LVC1G17 buffer (U3) on +3V3 drives ESTOP_OK
+and GPIO0 through R10 (1 k). R21 holds the shared ENABLE high (outputs off);
+it goes low only through Q3 (gate ESTOP_OK) and Q4 (gate DRV_EN, GPIO27) in
+series, so the Pico can turn the drivers off but cannot hold them on through
+an e-stop. If the 3.3 V rail is down, the modules' logic, which runs from the
+same rail, is unpowered, and R7 holds the motor supply off.
 
-Cutting the motor supply also drops the motors' holding torque: a load that
-gravity or a spring can move will move at an e-stop.
+The motor supply stays on through an e-stop, so the TMC2209s keep their
+settings; firmware may turn it off once the motors have stopped. Disabled
+drivers also drop the motors' holding torque: a load that gravity or a spring
+can move will move at an e-stop.
 
 JP5 (BENCH, on the back, open by default, marked OPEN IN LOAF) pulls the line
 high through R12 (10 k) for use off the Loaf; leave it open in a Loaf.
