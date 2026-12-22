@@ -511,6 +511,40 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power_1mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -518,7 +552,40 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "/M?_1A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/M?_1B"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/M?_2A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/M?_2B"
+      },
+      {
+        "netclass": "Power_1mm",
+        "pattern": "VM"
+      },
+      {
+        "netclass": "Power_1mm",
+        "pattern": "/VM_IN"
+      },
+      {
+        "netclass": "Power_1mm",
+        "pattern": "/VM_D"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -655,20 +722,8 @@
       "slice_template"
     ],
     [
-      "f4526ff2-fe07-4467-a937-911c014d52e3",
-      "Stepper_card"
-    ],
-    [
-      "f5513ef3-0e61-46f0-9947-38308ddef54a",
-      "Stepper_card1"
-    ],
-    [
-      "f619a8b7-4532-47fb-ad5f-06ccb6ce9665",
-      "Stepper_card2"
-    ],
-    [
-      "d8306a08-064c-4eaa-a20b-e93bd3d278a4",
-      "Stepper_card3"
+      "b0fa5385-64a9-46fd-8d89-a32e5ce474d4",
+      "Encoders and AUX"
     ]
   ],
   "text_variables": {

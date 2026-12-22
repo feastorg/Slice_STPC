@@ -1,8 +1,8 @@
 # slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+schema_version: '2.3'
 id: slice-stpc
 name: Stepper Motor Controller Carrier
-summary: Carrier for up to four Stepper_card modules (DRV8825) with SPI encoder feedback and RP2040 MCU.
+summary: Four-axis stepper controller with StepStick driver sockets (TMC2209 over UART, A4988, DRV8825) and an RP2040; closed-loop encoders planned.
 category: actuation
 status: development
 hardware:
@@ -15,9 +15,33 @@ hardware:
   mounting:
     pattern: slice-L-v0
   exceptions:
-  - item: copper
-    reason: the 6 A motor supply passes 2.35 mm of F.Cu at U2, a 20 K rise on 1 oz and 6 K on 2 oz (IPC-2221)
-    retire_by: r2 widens the motor supply copper at Q1 and U2
+  - item: zones.front_edge:CE1
+    reason: CE1 marks where the axis 0 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE2
+    reason: CE2 marks where the axis 1 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE3
+    reason: CE3 marks where the axis 2 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE4
+    reason: CE4 marks where the axis 3 encoder Cat5e leaves through the front panel from its RJ45 plug inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE5
+    reason: CE5 marks where the AUX round-jacketed 16-way cable leaves through the front panel from the 2x8 IDC plug on J11 inside the case; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  heights:
+    CE1: 13.1
+    CE2: 13.1
+    CE3: 13.1
+    CE4: 13.1
+    CE5: 20.0
+    # A3-A6: StepStick module on two 1x8 sockets, as Slice_STEP's A2-A5 (same
+    # sockets and modules); measure on the fitted parts (#33)
+    A3: 18.9
+    A4: 18.9
+    A5: 18.9
+    A6: 18.9
   mcu:
     form_factor: pico
   core: v1
@@ -28,8 +52,8 @@ metadata:
   tags:
   - stepper-motor
   - motion-control
-  - drv8825
-  - stepper-card
+  - stepstick
+  - tmc2209
   - rp2040
   - pico
   - spi-encoder
