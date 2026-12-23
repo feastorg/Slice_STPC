@@ -96,7 +96,7 @@ header.
 
 | Pin | Net | Pin | Net |
 | --- | --- | --- | --- |
-| 1 | +5 V (common anode, 0.5 A PTC F5; part number to be chosen at sourcing) | 2 | ENA- (all axes) |
+| 1 | +5 V (common anode, 0.5 A PTC F5, nSMD050-33V) | 2 | ENA- (all axes) |
 | 3 | STEP0- | 4 | DIR0- |
 | 5 | STEP1- | 6 | DIR1- |
 | 7 | STEP2- | 8 | DIR2- |
