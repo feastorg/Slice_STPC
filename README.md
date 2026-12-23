@@ -13,10 +13,6 @@ planned in [#29](https://github.com/feastorg/Slice_STPC/issues/29).
 
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_STPC/)
 
-> **r2 in progress.** The schematic below is r2's; the board layout is still
-> r1's (four vertical stepper-card sockets) until
-> [#33](https://github.com/feastorg/Slice_STPC/issues/33).
-
 ## Connections
 
 The bus socket on this board is J2.
@@ -134,6 +130,8 @@ header.
 
 - Built: not yet built. The silkscreen title reads
   `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts.
 - Tested: no bench records yet.
 
 ## Use
