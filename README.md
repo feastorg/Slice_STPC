@@ -59,8 +59,8 @@ inner tracks. The back copper's reference is In2, so it is cut where back tracks
 
 The lanes are 0.8 mm wide, and narrower where they pass socket pins and vias: 0.5 mm at the least,
 for up to 15 mm. **Order 1 oz inner copper**, as the order sheet says: at 0.7 A rms the narrowest
-lane then rises 9 K by IPC-2221, and 21 K at 1 A. On 0.5 oz inner copper the same formula gives
-37 K at 0.7 A.
+lane then rises 9 K by IPC-2221 at the nominal 35 µm, and 21 K at 1 A. On 0.5 oz inner copper the
+same formula gives 29 K at 0.7 A at the nominal 17.5 µm, or 37 K at a finished 15.2 µm.
 
 ## Encoders, limits and AUX header
 
