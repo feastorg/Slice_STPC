@@ -175,8 +175,8 @@ requires of a G3 board.
   bidirectional, so it does not conduct on one either.
   **They do not protect against swapped J1 wires when the motor supply and the
   Loaf's supply share a negative:** the short then runs through the bus ground.
-  Fuse the motor supply's + lead at the supply, and check the polarity before
-  connecting. **Connect J1's GND first and remove it last,** with the supply off:
+  Fit a 5 A fuse in the motor supply's + lead, at the supply, and check the
+  polarity before connecting. **Connect J1's GND first and remove it last,** with the supply off:
   with GND loose and a shared negative, up to 4.5 A returns through the bus ground.
   U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
