@@ -108,10 +108,42 @@ header.
 - **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
   while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
   supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
-  an unpowered 5 V input. D2 keeps the Pico's USB 5 V off +5V, so USB does not
-  feed the bus +12V either.
+  an unpowered 5 V input. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V,
+  apart from its leakage (50 µA at most at 25 °C), so USB does not feed the bus +12V
+  either.
 - **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
   can glitch.
+
+### Supply budget
+
+Worst case, from the parts' datasheets:
+
+| +3V3, from the Pico's regulator | mA |
+| --- | --- |
+| Four A4988 modules, 8 mA each | 32 |
+| U8 (AM26LV32E) | 17 |
+| MISO bias on four ports (R33, R36, R39, R42), 4.9 mA each | 19.4 |
+| R21, while the drivers are enabled | 4.9 |
+| Pull-ups and address jumpers | 5 |
+| U3, U9-U13 | 2.5 |
+| **Total** | **81** |
+
+The Pico's datasheet asks for less than 300 mA outside the Pico, so about 220 mA is left. That is
+room for modules that take more than an A4988, up to about 60 mA each. I have not checked a
+TMC2209 module's logic current: read its datasheet first.
+
+| +5V, from U1 (AP63205, 2 A) | A |
+| --- | --- |
+| Encoder ports, four at their fuses' 0.2 A | 0.80 |
+| AUX header, at F5's 0.5 A | 0.50 |
+| U6 and U7, eight RS-422 pairs into 120 Ω, 5 V across each at the most | 0.33 |
+| The Pico and +3V3, through D2 | 0.17 |
+| Status LED | 0.04 |
+| **Total** | **1.84** |
+
+The D2 figure takes 96 mA at 5 V for the Pico, the highest in its datasheet, and an efficiency of
+85 % for its regulator, which is my assumption. With all 300 mA of +3V3 in use D2 carries 0.36 A and
+the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 
 ### AUX header J11
 
