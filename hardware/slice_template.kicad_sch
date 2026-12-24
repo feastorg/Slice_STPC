@@ -5,9 +5,9 @@
 	(uuid "036a9c01-9729-44e7-aed4-04aeae3c066b")
 	(paper "A3")
 	(title_block
-		(title "SLC_STPC G3 r2")
+		(title "SLC_STPC G3 r3")
 		(date "2026-12")
-		(rev "G3 r2")
+		(rev "G3 r3")
 	)
 	(lib_symbols
 		(symbol "Jumper:SolderJumper_2_Bridged"

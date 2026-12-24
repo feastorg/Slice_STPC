@@ -19,9 +19,9 @@ The bus socket on this board is J2.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J1 | (none) | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
-| J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: see [Layers and coil current](#layers-and-coil-current) |
-| J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
+| J1 | VM+, GND | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
+| J3-J6 | MOTOR 0-3: 2B, 2A, 1A, 1B | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2). The wire openings face outwards, over the board edge. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: see [Layers and coil current](#layers-and-coil-current) |
+| J7-J10 | ENC0-3 | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
 ## Driver sockets
@@ -38,10 +38,19 @@ Each socket has four solder jumpers, set for the module fitted:
 | MS1 | MS1 | UART address bit 0 | microstep bit, bridge = high |
 | MS2 | MS2 | UART address bit 1 | microstep bit, bridge = high |
 | MS3/UART (3-pad) | 4th from EN | UART side bridged (modules with UART on this pin, e.g. XDG) | **cut the default UART bridge**; bridge to the +3V3 side for MS3 high, or leave open |
-| RST (3-pad) | 5th from EN | open; bridge to UART for modules that carry UART on this pin (BTT TMC2209 V1.3) | bridge to SLP |
+| RST (3-pad) | 5th from EN | open; bridge to UART for modules that carry UART on this pin (BTT TMC2209 V1.3) | open, or bridge to SLP |
 
 MS1 and MS2 come bridged so that socket *n* answers at UART address *n*
 (A3: open/open, A4: MS1, A5: MS2, A6: both).
+
+Each socket's RST has a 15 k pull-up to 3.3 V (R55-R58), so an A4988 or DRV8825 is out of reset with
+its RST jumper open. SLP has none: the module must pull it up itself, or bridge RST to SLP.
+The value is 15 k because the RST jumpers can also join UART. With all four bridged, the pull-ups are
+3.75 k in parallel, and R22 (1 k) pulls the line down to 0.69 V. With 10 k it would be 0.94 V, too near
+the TMC2209's low limit of about 0.99 V (0.3 of 3.3 V, not yet confirmed in its datasheet).
+
+The board marks two corners of each socket, VM (pin 8) and DIR (pin 16). Match them to the module's
+own marks before fitting it: A5 and A6 are turned 180° from A3 and A4.
 
 Check the module's own pin map before fitting it. Some TMC2209 modules carry
 SPREAD, not UART, on the 4th pin: with the default bridge, SPREAD follows the
@@ -76,8 +85,9 @@ header.
   drive SCK and CS, fed through U13 (SN74LVC8T245, 3.3 V to 5 V); U8
   (AM26LV32E, 3.3 V) receives MISO. Each port terminates
   MISO in 120 ohm and biases it high (680 ohm up and down) so an unplugged
-  cable reads as idle, and feeds +5 V to the module through a 0.2 A PTC. The
-  module reads its angle register only: MOSI is not carried.
+  cable reads 0xFFFF, and feeds +5 V to the module through a 0.2 A PTC. The
+  module reads its angle register only: MOSI is not carried. 0xFFFF has valid parity, so parity
+  does not show an unplugged encoder: test the error flag EF (bit 14), which must be 0.
 - **Encoder SPI clock.** Start at 1 MHz: U10's 74HC151 at 3.3 V adds up to
   about 126 ns to MISO, so 4 MHz does not fit without sampling late (PIO can).
   The bench test ([#30](https://github.com/feastorg/Slice_STPC/issues/30))
@@ -86,7 +96,7 @@ header.
   then 10 k and 10 nF into U11 (74HC165). A switch to GND reads LOW. Read them
   with address 4 (load), then address 5 and eight SPI clocks in SPI mode 0:
   four zeros (unused inputs D7-D4), then LIM3, LIM2, LIM1, LIM0. In mode 1, the
-  encoders' mode, every bit arrives one place late.
+  encoders' mode, every bit arrives one place early, so the value read is doubled.
 - **External drivers** (DM542/TB6600 class, opto inputs, common anode): U12
   (SN74LVC8T245, 3.3 V to 5 V, 32 mA) sinks STEP- and DIR- of each axis from
   the same STEP and DIR lines as the sockets, and is three-stated while the
@@ -125,7 +135,7 @@ header.
 | 4 | GPIO2 | SCLK | encoder SPI clock; also clocks the limit register |
 | 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
 | 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
-| 7 | GPIO5 | MOT_FLT | U2 fault, LOW while the motor supply is latched off |
+| 7 | GPIO5 | MOT_FLT | U2 fault, LOW on a latched fault, undervoltage or reverse current; HIGH with J1 unpowered |
 | 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets) |
 | 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses (100 Ω to each socket) |
 | 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions (100 Ω to each socket) |
@@ -140,9 +150,10 @@ header.
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
+  `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r3 12-2026`. The `g3-r2` release is an older layout.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
-  hand parts.
+  hand parts. Soldered by hand: A2 (Pico), A3-A6 (sockets), D1, J1, J2, J3-J11, Q1 and TP1-TP4.
+  The wire openings of J1 and J3-J6 face the board edge.
 - U2 (TPS26631PWPT, C2832195) had no stock at JLC on 2026-12-23, and neither had the
   TPS26631PWPR (C2866319). Pre-order it at JLC before the board order, or leave it out of the
   order and solder it by hand with hot air, as Q1: its pad under the body must be soldered.
@@ -160,13 +171,20 @@ requires of a G3 board.
 
 - Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
   4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
-  reversed supply. U2 turns on above 9.6 V and off below 8.9 V, and only while
+  reversed supply, and D3 is bidirectional, so it does not conduct on one either. U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
-- U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 27.1-28.2 V with
-  1 % parts), below the TMC2209's 29 V limit; a 24 V supply has 13 %
+- U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 26.5-28.7 V with
+  1 % parts and U2's own ±2 %), below the TMC2209's 29 V limit; a 24 V supply has 10 %
   headroom to the lowest trip.
 - A fault (over-current, over-voltage) latches the motor supply off until GPIO3
-  is cycled or the power is; GPIO5 reads LOW while latched.
+  is cycled or the power is; GPIO5 reads LOW while latched. GPIO5 is also LOW on undervoltage and
+  reverse current, and HIGH with J1 unpowered: HIGH does not prove that the motors have power.
+- **Ramp motors down; do not stop a heavy load at once.** A braking motor feeds VM, and U2 lets
+  nothing back into the supply. C12-C15 (400 µF) take 52 mJ from 24 V to 28.9 V. Above that D4
+  (SMBJ26A) conducts: from 28.9-31.9 V at 1 mA, and about 0.7 V more per ampere. It takes 600 W for
+  1 ms, or about 1 W for long, so it catches a short stop only. It does not cover a load that drives
+  the motor (a falling weight), a long fast ramp, or a motor turned fast by hand, and it can let VM
+  pass the TMC2209's 29 V. Those need an external brake resistor.
 - TMC2209 modules lose their UART settings when the motor supply is off:
   firmware sends them again after turning it on.
 - The bus jumpers JP1-JP4 are bridged by default; cut one to isolate that bus
