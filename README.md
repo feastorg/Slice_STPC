@@ -63,11 +63,13 @@ other sockets: cut the bridge and set all three for the step size wanted.
 
 ## Before you connect a motor
 
-1. **Set the current limit first**, with no motor connected: over UART on a TMC2209, or with the
-   module's potentiometer. The formula depends on the module's sense resistors: take it from the
-   module's own page.
+1. **Set the current limit first**, with the module's potentiometer and no motor connected. The
+   formula depends on the module's sense resistors: take it from the module's own page. A TMC2209
+   forgets a limit set over UART whenever VM is off: firmware must send it again after every
+   VM_EN, before it raises DRV_EN.
 2. **Never connect or disconnect a motor while the driver is powered.** That can destroy the driver.
-   Turn VM_EN off, or the motor supply, and wait until VM has fallen.
+   Turn VM_EN off, or the motor supply, and measure that VM has fallen, between the module's VM
+   and GND pins: 400 uF can hold several volts for a while.
 
 ## Layers and coil current
 
