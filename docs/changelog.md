@@ -14,6 +14,7 @@ description: "Changes by board revision."
   and all of +3V3.
 - R55-R58 (15 k) pull each socket's RST up to 3.3 V.
 - The sockets are marked VM and DIR, and the jumper labels no longer run together.
+- The holes of A3-A6 go from 0.8 to 1.02 mm, for the sockets' tails, and those of J3-J6 from 1.1 to 1.2 mm.
 
 ## G3 r2
 

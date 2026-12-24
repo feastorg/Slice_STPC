@@ -14248,7 +14248,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Module:Pololu_Breakout-16_15.2x20.3mm"
+		(property "Footprint" "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 			(at 391.79 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14996,7 +14996,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 			(at 433.07 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16509,7 +16509,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Module:Pololu_Breakout-16_15.2x20.3mm"
+		(property "Footprint" "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 			(at 522.61 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17257,7 +17257,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 			(at 562.61 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18770,7 +18770,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Module:Pololu_Breakout-16_15.2x20.3mm"
+		(property "Footprint" "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 			(at 391.79 254.0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19518,7 +19518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 			(at 433.07 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21031,7 +21031,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Module:Pololu_Breakout-16_15.2x20.3mm"
+		(property "Footprint" "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 			(at 522.61 254.0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21779,7 +21779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 			(at 562.61 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
