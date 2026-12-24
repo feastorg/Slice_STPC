@@ -142,6 +142,11 @@ header.
   `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts.
+- U2 (TPS26631PWPT, C2832195) had no stock at JLC on 2026-12-23, and neither had the
+  TPS26631PWPR (C2866319). Pre-order it at JLC before the board order, or leave it out of the
+  order and solder it by hand with hot air, as Q1: its pad under the body must be soldered.
+  Do not take the TPS26633 or TPS26636 in the same package: they clamp at 35 V and 39 V and
+  cannot cut off at 27.6 V.
 - Tested: no bench records yet.
 
 ## Use
