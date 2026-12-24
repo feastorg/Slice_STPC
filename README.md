@@ -61,6 +61,16 @@ its step table does not list, and MS3 then toggles with UART traffic to the
 other sockets: cut the bridge and set all three for the step size wanted.
 
 
+## Before you connect a motor
+
+1. **Set the current limit first**, with the module's potentiometer and no motor connected. The
+   formula depends on the module's sense resistors: take it from the module's own page. A TMC2209
+   forgets a limit set over UART whenever VM is off: firmware must send it again after every
+   VM_EN, before it raises DRV_EN.
+2. **Never connect or disconnect a motor while the driver is powered.** That can destroy the driver.
+   Turn VM_EN off, or the motor supply, and measure that VM has fallen, between the module's VM
+   and GND pins: 400 uF can hold several volts for a while.
+
 ## Layers and coil current
 
 In1 is an unbroken ground plane under the front copper. The coil lanes run on In2, with the other
@@ -103,8 +113,14 @@ header.
   drivers are disabled (nEN high: e-stop or firmware), so no pulses reach them.
   Q5 (AO3400A) sinks ENA- at the same time, which disables DM542/TB6600-class
   drivers. Set the drivers' signal level to 5 V (DM542: switch S2). An output
-  LOW turns the opto on: before enabling, hold an external axis's STEP HIGH,
-  so enabling is not also a step edge.
+  LOW turns the opto on, so **keep STEP HIGH on all four axes whenever they do not step.**
+  Enabling is then not also a step edge, and U12 stays inside its limits: an opto input takes about
+  13 mA (270 Ω and 1.2 V, assumed for a DM542), so STEP and DIR low on four axes are about 107 mA,
+  and U12's ground pins may carry 100 mA (SCES584D, 5.1). With STEP HIGH it is 53 mA at most between steps.
+- **An external driver keeps holding its motor when this Slice has no power.** Q5 can disable it only
+  while +3V3 is up. With the Loaf off, the ribbon out or the Pico missing, a driver on its own supply
+  is enabled and holds, during an e-stop too. No pulses reach it, because U12 is off. Cut the driver's
+  own supply for a stop that must release the motor.
 - **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
   while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
   supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
@@ -168,7 +184,7 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 | 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
 | 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
 | 7 | GPIO5 | MOT_FLT | U2 fault, LOW on a latched fault, undervoltage or reverse current; HIGH with J1 unpowered |
-| 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets) |
+| 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets). **Needs a PIO UART:** the RP2040 has only UART1 CTS and RTS on these two pins |
 | 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses (100 Ω to each socket) |
 | 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions (100 Ω to each socket) |
 | 21, 22, 24 | GPIO16-18 | SEL_A0-SEL_A2 | select address: 0-3 encoder ports, 4 load the limit register, 5 read it |
@@ -177,7 +193,7 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 | 29 | GPIO22 | INT | bus INT, through JP3 and U5 |
 | 31 | GPIO26 | SYNC | bus SYNC, through JP4 and U5 |
 | 32 | GPIO27 | DRV_EN | drivers enabled, HIGH = enabled (R2 pull-down) |
-| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.31 V/A |
+| 34 | GPIO28 (ADC2) | MOT_IMON | motor supply current, 0.31 V/A, for reporting only: C10 delays it by 0.11 ms, so do not base a fast trip on it |
 
 ## Status
 

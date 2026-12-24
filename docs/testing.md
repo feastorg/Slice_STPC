@@ -24,5 +24,7 @@ No board is built yet, so no result is recorded here.
 1. Feed 12 V to J1, limited to 0.5 A. With GPIO3 low, VM (pin 8 of a socket) stays off.
 2. Drive GPIO3 high: VM follows J1, and GPIO5 reads HIGH.
 3. Turn everything off and fit the driver modules, VM and DIR marks matched.
+4. Set each module's current limit before you connect a motor, and never plug a motor in or out
+   while VM is on.
 
 The encoder clock test is [#30](https://github.com/feastorg/Slice_STPC/issues/30).
