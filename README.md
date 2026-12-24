@@ -21,7 +21,7 @@ The bus socket on this board is J2.
 | --- | --- | --- |
 | J1 | VM+, GND | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
 | J3-J6 | MOTOR 0-3: 2B, 2A, 1A, 1B | motors 0-3: pin 1 1B, pin 2 1A (coil 1), pin 3 2A, pin 4 2B (coil 2). The wire openings face outwards, over the board edge. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: see [Layers and coil current](#layers-and-coil-current) |
-| J7-J10 | ENC0-3 | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
+| J7-J10 | ENC0-3 | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND. **Not for Ethernet or a CAN fieldbus:** see [Encoders](#encoders-limits-and-aux-header) |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
 ## Driver sockets
@@ -98,6 +98,24 @@ header.
   cable reads 0xFFFF, and feeds +5 V to the module through a 0.2 A PTC. The
   module reads its angle register only: MOSI is not carried. 0xFFFF has valid parity, so parity
   does not show an unplugged encoder: test the error flag EF (bit 14), which must be 0.
+- **Never plug a network, PoE or CAN fieldbus cable into J7-J10.**
+  [can-nano-shield-fieldbus](https://github.com/feastorg/can-nano-shield-fieldbus) has the same jack,
+  with its supply on pin 8, up to 24 V. That pin is CS- here, an output of U7 rated for 7 V at most:
+  it will probably destroy U7. Label the encoder cables at both ends.
+- **Encoder faults that parity and EF do not show.** `0x0000` has valid parity and EF clear, so it
+  reads as angle 0. MISO+ shorted to GND, or an open SCK wire, can give it. A magnet that is weak or
+  has fallen off does not set EF either, and the angle may then be noise. So the firmware must also:
+  - **Discard `0x0000`** and keep the last angle. The true angle 0 sends the same frame, so a single
+    one is no fault. Ten in a row are.
+  - **Stop on ten identical frames** while the motor is commanded to move by more than one encoder
+    count (0.022°) per frame.
+  - **Compare the angle change with the steps sent, and stop at a difference of 3.6°,** two full
+    steps of a 1.8° motor. A motor that loses its place slips by 7.2° at a time. Its lag under load,
+    up to 1.8°, and the encoder's 1.2° stay below the limit.
+  - **Before it closes the loop, make a short slow move each way** and require the angle to follow in
+    the right direction and by the right amount.
+
+  The ten frames and the 3.6° are my starting values, not tested: the bench must confirm them.
 - **Encoder SPI clock.** Start at 1 MHz: U10's 74HC151 at 3.3 V adds up to
   about 126 ns to MISO, so 4 MHz does not fit without sampling late (PIO can).
   The bench test ([#30](https://github.com/feastorg/Slice_STPC/issues/30))
