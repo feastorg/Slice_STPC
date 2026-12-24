@@ -171,10 +171,13 @@ requires of a G3 board.
 
 - Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
   4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
-  reversed supply, and D3 is bidirectional, so it does not conduct on one either.
+  reversed supply whose negative is separate from the Loaf's, and D3 is
+  bidirectional, so it does not conduct on one either.
   **They do not protect against swapped J1 wires when the motor supply and the
   Loaf's supply share a negative:** the short then runs through the bus ground.
-  Fuse the motor supply's + lead, and check the polarity before connecting.
+  Fuse the motor supply's + lead at the supply, and check the polarity before
+  connecting. **Connect J1's GND first and remove it last,** with the supply off:
+  with GND loose and a shared negative, up to 4.5 A returns through the bus ground.
   U2 turns on above 9.6 V and off below 8.9 V, and only while
   GPIO3 is high.
 - U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 26.5-28.7 V with
