@@ -146,6 +146,10 @@ header.
   should keep GPIO0 low then. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V,
   apart from its leakage (50 µA at most at 25 °C), so USB does not feed the bus +12V
   either.
+- **The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V
+  (7.4 V at most),** so it stays off on a bus that only another Slice's USB feeds. A bus dip
+  below 7.4 V can switch off +5V and, without the Pico's own USB, reset the Pico. The motor
+  supply then goes off too: the motors lose their torque, and the TMC2209s their settings.
 - **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
   can glitch.
 

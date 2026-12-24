@@ -18,6 +18,9 @@ No board is built yet, so no result is recorded here.
 1. Feed 12 V to the bus socket J2, current-limited. The board makes its own 5 V: do not feed 5 V in.
 2. Measure TP1 12 V, TP2 5 V and TP3 3.3 V.
 3. Measure pin 13 (RST) of each socket: 3.3 V.
+4. Raise the bus from 0 V: +5V comes on between 7.1 and 8.2 V. Lower it: +5V goes off between
+   7.4 and 5.9 V. Then, with this Slice alone on the Loaf and nothing on its outputs, step
+   the bus from 4.6 V to 12 V, with an oscilloscope on +5V. The peak stays under 5.5 V.
 
 ## Motor supply
 
