@@ -239,6 +239,8 @@ requires of a G3 board.
 **Print over USB.** GPIO0 and GPIO1 are also the default serial port of the Pico SDK and of
 Arduino's `Serial1`. Left on, its output only garbles the LED on GPIO0, and GPIO1 still reads
 the stop. Turn it off with `pico_enable_stdio_uart(<target> 0)`. Never make GPIO1 an output.
+Do not wire a debug probe's serial lines to GPIO0 and GPIO1: the probe's TX would hold GPIO1 HIGH
+and hide a stop from the firmware.
 
 - Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
   4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
