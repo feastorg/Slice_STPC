@@ -24,7 +24,7 @@ drawn for the Raspberry Pi Pico (RP2040).
   off above 27.6 V (latch-off on a fault) and soft-starts it, while GPIO3 (VM_EN) is high. The e-stop turns
   the drivers off through their shared ENABLE, not the motor supply. U2 reports a fault on GPIO5 and its current on GPIO28/ADC2
   (0.31 V/A).
-- The WS2812B runs from 5 V with 3.3 V data from GPIO1; the 4020 part's datasheet
+- The WS2812B runs from 5 V with 3.3 V data from GPIO0 through R59 (430 Ω); the 4020 part's datasheet
   asks for at least 2.7 V on DIN.
 
 ## 🧩 Mechanical
