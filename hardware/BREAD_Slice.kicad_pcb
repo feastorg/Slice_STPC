@@ -9874,7 +9874,7 @@
 			)
 		)
 	)
-	(footprint "Module:Pololu_Breakout-16_15.2x20.3mm"
+	(footprint "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 		(layer "F.Cu")
 		(uuid "3442b17e-93ac-44df-b563-fa64c09d2765")
 		(at 109.9 82.5 180)
@@ -10161,7 +10161,7 @@
 		(pad "1" thru_hole rect
 			(at 0 0 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -10170,7 +10170,7 @@
 		(pad "2" thru_hole oval
 			(at 0 2.54 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
@@ -10179,7 +10179,7 @@
 		(pad "3" thru_hole oval
 			(at 0 5.08 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_1B")
@@ -10188,7 +10188,7 @@
 		(pad "4" thru_hole oval
 			(at 0 7.62 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_1A")
@@ -10197,7 +10197,7 @@
 		(pad "5" thru_hole oval
 			(at 0 10.16 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_2A")
@@ -10206,7 +10206,7 @@
 		(pad "6" thru_hole oval
 			(at 0 12.7 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_2B")
@@ -10215,7 +10215,7 @@
 		(pad "7" thru_hole oval
 			(at 0 15.24 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -10224,7 +10224,7 @@
 		(pad "8" thru_hole oval
 			(at 0 17.78 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VM")
@@ -10233,7 +10233,7 @@
 		(pad "9" thru_hole oval
 			(at 12.7 17.78 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/nEN")
@@ -10242,7 +10242,7 @@
 		(pad "10" thru_hole oval
 			(at 12.7 15.24 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS1_3")
@@ -10251,7 +10251,7 @@
 		(pad "11" thru_hole oval
 			(at 12.7 12.7 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS2_3")
@@ -10260,7 +10260,7 @@
 		(pad "12" thru_hole oval
 			(at 12.7 10.16 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS3_3")
@@ -10269,7 +10269,7 @@
 		(pad "13" thru_hole oval
 			(at 12.7 7.62 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/RST_3")
@@ -10278,7 +10278,7 @@
 		(pad "14" thru_hole oval
 			(at 12.7 5.08 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SLP_3")
@@ -10287,7 +10287,7 @@
 		(pad "15" thru_hole oval
 			(at 12.7 2.54 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/STEP3_D")
@@ -10296,7 +10296,7 @@
 		(pad "16" thru_hole oval
 			(at 12.7 0 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DIR3_D")
@@ -11164,7 +11164,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+	(footprint "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 		(layer "F.Cu")
 		(uuid "3b70bde8-9d68-4e3f-9103-9e518f5dea22")
 		(at 186.73 51.54 90)
@@ -11569,7 +11569,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.119048)
@@ -11579,7 +11579,7 @@
 		(pad "2" thru_hole circle
 			(at 2.54 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_1A")
@@ -11588,7 +11588,7 @@
 		(pad "3" thru_hole circle
 			(at 5.08 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_2A")
@@ -11597,7 +11597,7 @@
 		(pad "4" thru_hole circle
 			(at 7.62 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_2B")
@@ -11616,7 +11616,7 @@
 			)
 		)
 	)
-	(footprint "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+	(footprint "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 		(layer "F.Cu")
 		(uuid "3b92a873-f996-409f-9b29-28e241e2de19")
 		(at 186.73 102.54 90)
@@ -12021,7 +12021,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.119048)
@@ -12031,7 +12031,7 @@
 		(pad "2" thru_hole circle
 			(at 2.54 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_1A")
@@ -12040,7 +12040,7 @@
 		(pad "3" thru_hole circle
 			(at 5.08 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_2A")
@@ -12049,7 +12049,7 @@
 		(pad "4" thru_hole circle
 			(at 7.62 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_2B")
@@ -23791,7 +23791,7 @@
 			)
 		)
 	)
-	(footprint "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+	(footprint "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 		(layer "F.Cu")
 		(uuid "7f2f948e-5296-4a6d-97c0-951faead20da")
 		(at 186.73 77.04 90)
@@ -24196,7 +24196,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.119048)
@@ -24206,7 +24206,7 @@
 		(pad "2" thru_hole circle
 			(at 2.54 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_1A")
@@ -24215,7 +24215,7 @@
 		(pad "3" thru_hole circle
 			(at 5.08 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_2A")
@@ -24224,7 +24224,7 @@
 		(pad "4" thru_hole circle
 			(at 7.62 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_2B")
@@ -24243,7 +24243,7 @@
 			)
 		)
 	)
-	(footprint "Module:Pololu_Breakout-16_15.2x20.3mm"
+	(footprint "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 		(layer "F.Cu")
 		(uuid "845874af-e29e-4efc-9239-324d119da706")
 		(at 116.4 30)
@@ -24530,7 +24530,7 @@
 		(pad "1" thru_hole rect
 			(at 0 0)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24539,7 +24539,7 @@
 		(pad "2" thru_hole oval
 			(at 0 2.54)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
@@ -24548,7 +24548,7 @@
 		(pad "3" thru_hole oval
 			(at 0 5.08)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_1B")
@@ -24557,7 +24557,7 @@
 		(pad "4" thru_hole oval
 			(at 0 7.62)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_1A")
@@ -24566,7 +24566,7 @@
 		(pad "5" thru_hole oval
 			(at 0 10.16)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_2A")
@@ -24575,7 +24575,7 @@
 		(pad "6" thru_hole oval
 			(at 0 12.7)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M0_2B")
@@ -24584,7 +24584,7 @@
 		(pad "7" thru_hole oval
 			(at 0 15.24)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24593,7 +24593,7 @@
 		(pad "8" thru_hole oval
 			(at 0 17.78)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VM")
@@ -24602,7 +24602,7 @@
 		(pad "9" thru_hole oval
 			(at 12.7 17.78)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/nEN")
@@ -24611,7 +24611,7 @@
 		(pad "10" thru_hole oval
 			(at 12.7 15.24)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS1_0")
@@ -24620,7 +24620,7 @@
 		(pad "11" thru_hole oval
 			(at 12.7 12.7)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS2_0")
@@ -24629,7 +24629,7 @@
 		(pad "12" thru_hole oval
 			(at 12.7 10.16)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS3_0")
@@ -24638,7 +24638,7 @@
 		(pad "13" thru_hole oval
 			(at 12.7 7.62)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/RST_0")
@@ -24647,7 +24647,7 @@
 		(pad "14" thru_hole oval
 			(at 12.7 5.08)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SLP_0")
@@ -24656,7 +24656,7 @@
 		(pad "15" thru_hole oval
 			(at 12.7 2.54)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/STEP0_D")
@@ -24665,7 +24665,7 @@
 		(pad "16" thru_hole oval
 			(at 12.7 0)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DIR0_D")
@@ -28992,7 +28992,7 @@
 			)
 		)
 	)
-	(footprint "TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal"
+	(footprint "KMLib_Connectors:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal_D1.2mm"
 		(layer "F.Cu")
 		(uuid "a3fba800-d977-4a0c-b4ee-3b8a0813c1b1")
 		(at 186.73 128.04 90)
@@ -29397,7 +29397,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.119048)
@@ -29407,7 +29407,7 @@
 		(pad "2" thru_hole circle
 			(at 2.54 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_1A")
@@ -29416,7 +29416,7 @@
 		(pad "3" thru_hole circle
 			(at 5.08 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_2A")
@@ -29425,7 +29425,7 @@
 		(pad "4" thru_hole circle
 			(at 7.62 0 90)
 			(size 2.1 2.1)
-			(drill 1.1)
+			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M3_2B")
@@ -34891,7 +34891,7 @@
 			)
 		)
 	)
-	(footprint "Module:Pololu_Breakout-16_15.2x20.3mm"
+	(footprint "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 		(layer "F.Cu")
 		(uuid "c9e1d702-3e4e-477f-b44e-18f2d70e07fa")
 		(at 95.9 30)
@@ -35178,7 +35178,7 @@
 		(pad "1" thru_hole rect
 			(at 0 0)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -35187,7 +35187,7 @@
 		(pad "2" thru_hole oval
 			(at 0 2.54)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
@@ -35196,7 +35196,7 @@
 		(pad "3" thru_hole oval
 			(at 0 5.08)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_1B")
@@ -35205,7 +35205,7 @@
 		(pad "4" thru_hole oval
 			(at 0 7.62)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_1A")
@@ -35214,7 +35214,7 @@
 		(pad "5" thru_hole oval
 			(at 0 10.16)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_2A")
@@ -35223,7 +35223,7 @@
 		(pad "6" thru_hole oval
 			(at 0 12.7)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M1_2B")
@@ -35232,7 +35232,7 @@
 		(pad "7" thru_hole oval
 			(at 0 15.24)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -35241,7 +35241,7 @@
 		(pad "8" thru_hole oval
 			(at 0 17.78)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VM")
@@ -35250,7 +35250,7 @@
 		(pad "9" thru_hole oval
 			(at 12.7 17.78)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/nEN")
@@ -35259,7 +35259,7 @@
 		(pad "10" thru_hole oval
 			(at 12.7 15.24)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS1_1")
@@ -35268,7 +35268,7 @@
 		(pad "11" thru_hole oval
 			(at 12.7 12.7)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS2_1")
@@ -35277,7 +35277,7 @@
 		(pad "12" thru_hole oval
 			(at 12.7 10.16)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS3_1")
@@ -35286,7 +35286,7 @@
 		(pad "13" thru_hole oval
 			(at 12.7 7.62)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/RST_1")
@@ -35295,7 +35295,7 @@
 		(pad "14" thru_hole oval
 			(at 12.7 5.08)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SLP_1")
@@ -35304,7 +35304,7 @@
 		(pad "15" thru_hole oval
 			(at 12.7 2.54)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/STEP1_D")
@@ -35313,7 +35313,7 @@
 		(pad "16" thru_hole oval
 			(at 12.7 0)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DIR1_D")
@@ -39257,7 +39257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Module:Pololu_Breakout-16_15.2x20.3mm"
+	(footprint "KMLib_Boards_Modules:Pololu_Breakout-16_15.2x20.3mm_Socket_D1.02mm"
 		(layer "F.Cu")
 		(uuid "f9e5a423-1bc4-4bd8-82bc-b702735157cf")
 		(at 130.4 82.5 180)
@@ -39544,7 +39544,7 @@
 		(pad "1" thru_hole rect
 			(at 0 0 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -39553,7 +39553,7 @@
 		(pad "2" thru_hole oval
 			(at 0 2.54 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
@@ -39562,7 +39562,7 @@
 		(pad "3" thru_hole oval
 			(at 0 5.08 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_1B")
@@ -39571,7 +39571,7 @@
 		(pad "4" thru_hole oval
 			(at 0 7.62 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_1A")
@@ -39580,7 +39580,7 @@
 		(pad "5" thru_hole oval
 			(at 0 10.16 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_2A")
@@ -39589,7 +39589,7 @@
 		(pad "6" thru_hole oval
 			(at 0 12.7 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/M2_2B")
@@ -39598,7 +39598,7 @@
 		(pad "7" thru_hole oval
 			(at 0 15.24 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -39607,7 +39607,7 @@
 		(pad "8" thru_hole oval
 			(at 0 17.78 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VM")
@@ -39616,7 +39616,7 @@
 		(pad "9" thru_hole oval
 			(at 12.7 17.78 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/nEN")
@@ -39625,7 +39625,7 @@
 		(pad "10" thru_hole oval
 			(at 12.7 15.24 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS1_2")
@@ -39634,7 +39634,7 @@
 		(pad "11" thru_hole oval
 			(at 12.7 12.7 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS2_2")
@@ -39643,7 +39643,7 @@
 		(pad "12" thru_hole oval
 			(at 12.7 10.16 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MS3_2")
@@ -39652,7 +39652,7 @@
 		(pad "13" thru_hole oval
 			(at 12.7 7.62 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/RST_2")
@@ -39661,7 +39661,7 @@
 		(pad "14" thru_hole oval
 			(at 12.7 5.08 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SLP_2")
@@ -39670,7 +39670,7 @@
 		(pad "15" thru_hole oval
 			(at 12.7 2.54 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/STEP2_D")
@@ -39679,7 +39679,7 @@
 		(pad "16" thru_hole oval
 			(at 12.7 0 180)
 			(size 1.6 1.6)
-			(drill 0.8)
+			(drill 1.02)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DIR2_D")

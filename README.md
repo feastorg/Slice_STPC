@@ -225,6 +225,16 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts. Soldered by hand: A2 (Pico), A3-A6 (sockets), D1, J1, J2, J3-J11, Q1 and TP1-TP4.
   The wire openings of J1 and J3-J6 face the board edge.
+- Holes of the hand parts. JLC holds a plated hole to +0.13 / -0.08 mm
+  ([PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), read 2026-12-24):
+
+  | Ref | Part | Its pin | Hole, and at least |
+  | --- | --- | --- | --- |
+  | A3-A6 | two 1x08 sockets each, Sullins PPTC081LFBN-RC | 0.75 × 0.40 mm, 0.85 mm across the corners | 1.02 mm, 0.94 mm |
+  | J3-J6 | Dorabo DB125-2.54-4P-GN-S | 0.85 × 0.50 mm, 0.99 mm across the corners | 1.20 mm, 1.12 mm |
+
+  Both are the makers' own hole sizes. The module's pins go into the sockets, not into the board.
+  Boards made from an earlier commit have 0.8 mm holes at A3-A6, and these sockets do not fit them.
 - U2 (TPS26631PWPT, C2832195) had no stock at JLC on 2026-12-23, and neither had the
   TPS26631PWPR (C2866319). Pre-order it at JLC before the board order, or leave it out of the
   order and solder it by hand with hot air, as Q1: its pad under the body must be soldered.
