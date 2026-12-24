@@ -108,8 +108,9 @@ header.
 - **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
   while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
   supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
-  an unpowered 5 V input. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V, so
-  USB does not feed the bus +12V either.
+  an unpowered 5 V input. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V,
+  apart from its leakage (50 µA at most at 25 °C), so USB does not feed the bus +12V
+  either.
 - **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
   can glitch.
 
