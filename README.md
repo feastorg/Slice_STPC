@@ -106,16 +106,16 @@ header.
   reads as angle 0. MISO+ shorted to GND, or an open SCK wire, can give it. A magnet that is weak or
   has fallen off does not set EF either, and the angle may then be noise. So the firmware must also:
   - **Discard `0x0000`** and keep the last angle. The true angle 0 sends the same frame, so a single
-    one is no fault. Ten in a row are.
+    one is no fault. Ten in a row, taken at least 1 ms apart, are.
   - **Stop on ten identical frames** while the motor is commanded to move by more than one encoder
     count (0.022°) per frame.
-  - **Compare the angle change with the steps sent, and stop at a difference of 3.6°,** two full
-    steps of a 1.8° motor. A motor that loses its place slips by 7.2° at a time. Its lag under load,
-    up to 1.8°, and the encoder's 1.2° stay below the limit.
+  - **Compare the angle change with the steps sent, and stop at a difference of 5°.** A 1.8° motor
+    that loses its place slips by 7.2° at a time. Its lag under load, up to 1.8°, and the encoder's
+    error, up to 2.4° between two angles, make 4.2° and stay below the limit.
   - **Before it closes the loop, make a short slow move each way** and require the angle to follow in
     the right direction and by the right amount.
 
-  The ten frames and the 3.6° are my starting values, not tested: the bench must confirm them.
+  The ten frames and the 5° are my starting values, not tested: the bench must confirm them.
 - **Encoder SPI clock.** Start at 1 MHz: U10's 74HC151 at 3.3 V adds up to
   about 126 ns to MISO, so 4 MHz does not fit without sampling late (PIO can).
   The bench test ([#30](https://github.com/feastorg/Slice_STPC/issues/30))
