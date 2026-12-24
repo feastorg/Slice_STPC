@@ -20,7 +20,7 @@ The bus socket on this board is J2.
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J1 | (none) | motor supply in, 12-24 V, up to 4 A for all four axes: **pin 1 VM_IN (+)**, pin 2 GND. Pin 1 is the rounded-square pad. |
-| J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: the coil tracks run 0.5 mm on In1, a 10 K rise at 0.7 A (IPC-2221) and about 21 K at 1 A |
+| J3-J6 | (r2 layout) | motors 0-3: pin 1 2B, pin 2 2A (coil 2), pin 3 1A, pin 4 1B (coil 1), as on Slice_STEP. 2.54 mm terminals: a recorded exception to the fleet's 3.5/5.0 mm rule (only these fit the front edge with four RJ45s). Set drivers to at most 0.7 A rms per coil: see [Layers and coil current](#layers-and-coil-current) |
 | J7-J10 | (r2 layout) | encoders 0-3, RJ45 for shielded Cat5e, RS-422: pins 1/2 SCK+/-, 3/6 MISO+/-, 4 +5 V (0.2 A PTC), 5 GND, 7/8 CS+/-; shield to GND |
 | J11 | AUX (inside the case) | 2x8 IDC header, ribbon out through a panel notch: see [AUX header](#aux-header-j11) |
 
@@ -51,6 +51,16 @@ and its MS1/MS2 address straps as microstep bits. That gives an A4988 codes
 its step table does not list, and MS3 then toggles with UART traffic to the
 other sockets: cut the bridge and set all three for the step size wanted.
 
+
+## Layers and coil current
+
+In1 is an unbroken ground plane under the front copper. The coil lanes run on In2, with the other
+inner tracks. The back copper's reference is In2, so it is cut where back tracks cross a coil lane.
+
+The lanes are 0.8 mm wide, and narrower where they pass socket pins and vias: 0.5 mm at the least,
+for up to 15 mm. **Order 1 oz inner copper**, as the order sheet says: at 0.7 A rms the narrowest
+lane then rises 9 K by IPC-2221 at the nominal 35 µm, and 21 K at 1 A. On 0.5 oz inner copper the
+same formula gives 29 K at 0.7 A at the nominal 17.5 µm, or 37 K at a finished 15.2 µm.
 
 ## Encoders, limits and AUX header
 
@@ -132,6 +142,11 @@ header.
   `BREAD Slice / Stepper Motor Controller Carrier / SLC_STPC / G3 r2 12-2026`.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts.
+- U2 (TPS26631PWPT, C2832195) had no stock at JLC on 2026-12-23, and neither had the
+  TPS26631PWPR (C2866319). Pre-order it at JLC before the board order, or leave it out of the
+  order and solder it by hand with hot air, as Q1: its pad under the body must be soldered.
+  Do not take the TPS26633 or TPS26636 in the same package: they clamp at 35 V and 39 V and
+  cannot cut off at 27.6 V.
 - Tested: no bench records yet.
 
 ## Use
