@@ -4939,7 +4939,7 @@
 		)
 		(uuid "757f0dd6-de53-42d7-9331-f2d97b846ebd")
 	)
-	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO0 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO1, and C7 decouples its supply.\n- 3V3 budget: +3V3 comes from the Pico's regulator; its datasheet asks for less than 300 mA outside the Pico.\n  This board takes at most about 81 mA: four A4988 at 8 mA each, U8 AM26LV32E 17 mA, MISO bias R33/R36/R39/R42\n  4 x 4.9 mA, R21 4.9 mA while enabled, pull-ups and jumpers 5 mA, U3 and U9-U13 2.5 mA.\n- D2 (1N5819HW, 1 A) carries that and the Pico: about 0.17 A, or 0.36 A with all 300 mA in use, for a\n  regulator efficiency of 85 % (my assumption). The encoder and AUX 5 V loads are on +5V, not 3V3."
+	(text "Raspberry Pi Pico (RP2040) notes:\n- GPIO are 3.3 V and not 5 V tolerant.\n- ADC inputs are GPIO26-GPIO28 (ADC0-ADC2).\n- Power: the slice 5V enters VSYS through D2 (Schottky). VBUS is the micro-USB 5 V\n  only and stays unconnected (Pico datasheet 4.5, Powering Pico).\n- Bus I2C reaches I2C0 on GPIO20 (SDA) and GPIO21 (SCL) through the comms jumpers.\n- E-stop: GPIO1 reads the buffered stop line from the root sheet's E-stop gate through R10\n  (ESTOP_MCU; input only, no pull-up); the LED takes data from GPIO0 through R59, and C7 decouples its supply.\n- GPIO0 is the SDK's default serial output and GPIO1 its input: the e-stop must not be on GPIO0.\n- 3V3 budget: +3V3 comes from the Pico's regulator; its datasheet asks for less than 300 mA outside the Pico.\n  This board takes at most about 81 mA: four A4988 at 8 mA each, U8 AM26LV32E 17 mA, MISO bias R33/R36/R39/R42\n  4 x 4.9 mA, R21 4.9 mA while enabled, pull-ups and jumpers 5 mA, U3 and U9-U13 2.5 mA.\n- D2 (1N5819HW, 1 A) carries that and the Pico: about 0.17 A, or 0.36 A with all 300 mA in use, for a\n  regulator efficiency of 85 % (my assumption). The encoder and AUX 5 V loads are on +5V, not 3V3."
 		(exclude_from_sim no)
 		(at 14.478 261.87 0)
 		(effects
@@ -5195,7 +5195,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 106.68) (xy 266.7 106.68)
+			(xy 259.08 109.22) (xy 266.7 109.22)
 		)
 		(stroke
 			(width 0.2032)
@@ -5544,7 +5544,7 @@
 	)
 	(hierarchical_label "ESTOP_MCU"
 		(shape input)
-		(at 259.08 106.68 180)
+		(at 259.08 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5964,7 +5964,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 109.22) (xy 266.7 109.22)
+			(xy 245.11 106.68) (xy 266.7 106.68)
 		)
 		(stroke
 			(width 0.2032)
@@ -6551,7 +6551,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 167.64) (xy 245.11 167.64)
+			(xy 218.44 167.64) (xy 231.14 167.64)
 		)
 		(stroke
 			(width 0.2032)
@@ -6559,6 +6559,17 @@
 			(color 119 0 211 1)
 		)
 		(uuid "d8222674-dc64-4d7a-af61-64f7b0a43cec")
+	)
+	(wire
+		(pts
+			(xy 238.76 167.64) (xy 245.11 167.64)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 119 0 211 1)
+		)
+		(uuid "ee2f79ef-80aa-5fff-8969-724231abe76b")
 	)
 	(wire
 		(pts
@@ -6656,7 +6667,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 109.22) (xy 245.11 167.64)
+			(xy 245.11 106.68) (xy 245.11 167.64)
 		)
 		(stroke
 			(width 0.2032)
@@ -6860,7 +6871,7 @@
 		)
 		(uuid "74cea6df-8423-48fa-96d9-a759aee27c4b")
 	)
-	(label "LED"
+	(label "LED_DIN"
 		(at 224.79 167.64 180)
 		(effects
 			(font
@@ -6891,7 +6902,7 @@
 		(uuid "9c0578a2-9f51-4316-8b3d-335db6db8c79")
 	)
 	(label "LED"
-		(at 248.92 109.22 0)
+		(at 248.92 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9197,6 +9208,108 @@
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 167.64 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ef47325-666b-5e33-96d0-490b7c39338c")
+		(property "Reference" "R59"
+			(at 234.95 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "430R 1%"
+			(at 234.95 165.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 234.95 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4300T5E"
+			(at 234.95 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23170"
+			(at 234.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "179a995d-91c8-59e0-b4f3-efb2d2f5e514")
+		)
+		(pin "2"
+			(uuid "2cf1b72d-b591-51eb-bd11-be812d0e3743")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
+					(reference "R59")
 					(unit 1)
 				)
 			)

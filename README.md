@@ -141,8 +141,9 @@ header.
   own supply for a stop that must release the motor.
 - **No back-feed between the rails.** On USB alone (bus unpowered), +5V is off
   while the Pico's 3.3 V is on. U12 and U13 isolate the 5 V parts: with either
-  supply off their outputs are high-impedance (Ioff), so no 3.3 V output drives
-  an unpowered 5 V input. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V,
+  supply off their outputs are high-impedance (Ioff), so they drive no unpowered
+  5 V input. The status LED is the exception: R59 limits it to about 6 mA, and firmware
+  should keep GPIO0 low then. D2 (1N5819HW, 1 A) keeps the Pico's USB 5 V off +5V,
   apart from its leakage (50 µA at most at 25 °C), so USB does not feed the bus +12V
   either.
 - **Firmware:** change SEL_A0-A2 only while SEL_nEN is HIGH, or a chip select
@@ -196,8 +197,8 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 
 | Pin | GPIO | Net | Purpose |
 | --- | --- | --- | --- |
-| 1 | GPIO0 | ESTOP_MCU | e-stop input (buffered bus e-stop), LOW = stop |
-| 2 | GPIO1 | LED | WS2812B status LED |
+| 1 | GPIO0 | LED | WS2812B status LED, through R59 (430 Ω) |
+| 2 | GPIO1 | ESTOP_MCU | e-stop input (buffered bus e-stop), LOW = stop |
 | 4 | GPIO2 | SCLK | encoder SPI clock; also clocks the limit register |
 | 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
 | 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
@@ -231,9 +232,13 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 
 Firmware: none yet; `firmware/` holds a placeholder
 ([#34](https://github.com/feastorg/Slice_STPC/issues/34)). Firmware must read
-the e-stop (GPIO0 on the Pico) with no internal pull-up, as
+the e-stop (GPIO1 on the Pico) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
+
+**Print over USB.** GPIO0 and GPIO1 are also the default serial port of the Pico SDK and of
+Arduino's `Serial1`. Left on, its output only garbles the LED on GPIO0, and GPIO1 still reads
+the stop. Turn it off with `pico_enable_stdio_uart(<target> 0)`. Never make GPIO1 an output.
 
 - Motor supply: 12-24 V on J1, up to 4 A total for the four axes (U2 limits it at
   4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
@@ -275,7 +280,7 @@ requires of a G3 board.
 The drivers run only while the bus e-stop (J2 pin 6) is high, whatever the
 firmware does. The line passes R1 (1 k) to a 100 k pull-down (R11), so an
 unwired line reads low, and an SN74LVC1G17 buffer (U3) on +3V3 drives ESTOP_OK
-and GPIO0 through R10 (1 k). R21 holds the shared ENABLE high (outputs off);
+and GPIO1 through R10 (1 k). R21 holds the shared ENABLE high (outputs off);
 it goes low only through Q3 (gate ESTOP_OK) and Q4 (gate DRV_EN, GPIO27) in
 series, so the Pico can turn the drivers off but cannot hold them on through
 an e-stop. If the 3.3 V rail is down, the modules' logic, which runs from the
