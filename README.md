@@ -221,13 +221,14 @@ requires of a G3 board.
   4.5 A, 4.19 A minimum; R5 4.02 k). Q1 blocks a
   reversed supply whose negative is separate from the Loaf's, and D3 is
   bidirectional, so it does not conduct on one either.
-  **They do not protect against swapped J1 wires when the motor supply and the
-  Loaf's supply share a negative:** the short then runs through the bus ground.
-  Fit a 5 A fuse in the motor supply's + lead, at the supply, and check the
-  polarity before connecting. **Connect J1's GND first and remove it last,** with the supply off:
-  with GND loose and a shared negative, up to 4.5 A returns through the bus ground.
-  U2 turns on above 9.6 V and off below 8.9 V, and only while
-  GPIO3 is high.
+  Check the polarity, and fit a 5 A fuse in the + lead, at the supply. U2 turns on above
+  9.6 V and off below 8.9 V, and only while GPIO3 is high.
+- **Use a motor supply whose negative is not joined to the Loaf's,** also not by a laptop
+  on USB. Joined, the bus ground carries motor current even with correct wiring: by
+  calculation 2.6 of 4 A with 1 m of AWG18 as GND lead, 1.3 A with 5 mΩ. Readings on other
+  Slices may then shift. If you must join them, keep that lead short and thick. Connect
+  J1's GND first and remove it last, supply off: with it loose, the bus ground carries all
+  of it. Swapped wires short the supply through it, and Q1 and D3 do not stop that.
 - U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 26.5-28.7 V with
   1 % parts and U2's own ±2 %), below the TMC2209's 29 V limit; a 24 V supply has 10 %
   headroom to the lowest trip.
