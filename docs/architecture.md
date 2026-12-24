@@ -20,7 +20,7 @@ drawn for the Raspberry Pi Pico (RP2040).
   Pico's VSYS through D2, and the Pico's 3.3 V feeds the four driver sockets' logic. The
   Pico's VBUS is left unconnected.
 - Motor power (VM): 12-24 V nominal on J1, up to 4 A for all four axes. Q1 blocks
-  reverse polarity; U2, a TPS26631 eFuse, switches VM, limits it to 4.5 A, cuts it
+  reverse polarity while the supply's negative is separate from the Loaf's; U2, a TPS26631 eFuse, switches VM, limits it to 4.5 A, cuts it
   off above 27.6 V (latch-off on a fault) and soft-starts it, while GPIO3 (VM_EN) is high. The e-stop turns
   the drivers off through their shared ENABLE, not the motor supply. U2 reports a fault on GPIO5 and its current on GPIO28/ADC2
   (0.31 V/A).
