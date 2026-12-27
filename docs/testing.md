@@ -173,12 +173,12 @@ repeat it before you go on.
 
 ## At its limits
 
-15. **0.7 A.** Back on the bench as in step 12, A's polarity checked with the meter again. Set the limit
-    to 0.7 A rms as in step 11, B's limit 2 A. `turn(1700000)` runs for about 30 minutes, and the stop
-    lead or Ctrl-C ends it. Then hold for 30 minutes. Stay beside it. Read the module's chip, U2 and the
-    motor after 5, 15 and 30 minutes. **Open the stop lead at 100 °C on the chip or U2,** my own limit.
-    Then fit a heatsink, or set less current. With more modules and motors: all at once. B stays under 4
-    A.
+15. **0.7 A.** Back on the bench as in step 12, A's polarity checked with the meter again. Set the limit to
+    0.7 A rms as in step 11, B's limit 2 A. `turn(1700000)` runs for about 30 minutes, and the stop lead or
+    Ctrl-C ends it. Then hold for 30 minutes. Stay beside it. Read the module's chip, U2 and the motor after
+    5, 15 and 30 minutes. **Open the stop lead at 100 °C on the chip or U2,** my own limit. Then fit a
+    heatsink, or set less current. With more modules and motors: hold them all at once, and turn one. B
+    stays under 4 A.
 16. **24 V.** Only if the module's page allows 28 V or more. Switch off. B's wires off J1, set it to 24.0
     V on the meter, limit 1 A, output off. Then minus first, plus second. The motor stays on MOTOR 0.
     Switch on, `vm.on()`, `en.on()`, close the stop lead. `turn(600000)`, ten minutes: the chip stays
