@@ -240,7 +240,7 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
   order and solder it by hand with hot air, as Q1: its pad under the body must be soldered.
   Do not take the TPS26633 or TPS26636 in the same package: they clamp at 35 V and 39 V and
   cannot cut off at 27.6 V.
-- Tested: no bench records yet.
+- Tested: no bench records yet. Do the [first power-up](docs/testing.md) before you connect a motor.
 
 ## Use
 
@@ -271,9 +271,13 @@ and hide a stop from the firmware.
 - U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 26.5-28.7 V with
   1 % parts and U2's own ±2 %), below the TMC2209's 29 V limit; a 24 V supply has 10 %
   headroom to the lowest trip.
-- A fault (over-current, over-voltage) latches the motor supply off until GPIO3
-  is cycled or the power is; GPIO5 reads LOW while latched. GPIO5 is also LOW on undervoltage and
-  reverse current, and HIGH with J1 unpowered: HIGH does not prove that the motors have power.
+- An over-current or a thermal fault latches the motor supply off until GPIO3
+  is cycled or the power is; GPIO5 reads LOW while latched. **An over-voltage does not latch:** the supply
+  comes back by itself when J1 falls below about 25.8 V (24.6-27.0 V), as it does after an undervoltage
+  (TPS2663 data sheet SLVSE94G, 8.3.3, 8.3.4 and Table 8-1). If GPIO27 is still high the motors then hold
+  again, and the TMC2209s have lost their settings: firmware must drop GPIO27 as soon as GPIO5 goes LOW.
+  GPIO5 is also LOW on undervoltage and reverse current, and HIGH with J1 unpowered: HIGH does not prove
+  that the motors have power.
 - **Ramp motors down; do not stop a heavy load at once.** A braking motor feeds VM, and U2 lets
   nothing back into the supply. C12-C15 (400 µF) take 52 mJ from 24 V to 28.9 V. Above that D4
   (SMBJ26A) conducts: from 28.9-31.9 V at 1 mA, and about 0.7 V more per ampere. It takes 600 W for
@@ -299,8 +303,10 @@ unwired line reads low, and an SN74LVC1G17 buffer (U3) on +3V3 drives ESTOP_OK
 and GPIO1 through R10 (1 k). R21 holds the shared ENABLE high (outputs off);
 it goes low only through Q3 (gate ESTOP_OK) and Q4 (gate DRV_EN, GPIO27) in
 series, so the Pico can turn the drivers off but cannot hold them on through
-an e-stop. If the 3.3 V rail is down, the modules' logic, which runs from the
-same rail, is unpowered, and R7 holds the motor supply off.
+an e-stop. **The hardware does not remember a stop:** when the line goes high again and GPIO27 is
+still high, the motors take holding current at once, and turn if step pulses still come. Firmware must
+drop GPIO27 and its pulses on a stop. If the 3.3 V rail is down, the modules' logic, which runs from
+the same rail, is unpowered, and R7 holds the motor supply off.
 
 The motor supply stays on through an e-stop, so the TMC2209s keep their
 settings; firmware may turn it off once the motors have stopped. Disabled
