@@ -302,9 +302,8 @@ and hide a stop from the firmware.
   3.3 V ([#11](https://github.com/feastorg/Slice_STPC/issues/11)). Drive INT
   open-drain (low, or released): another Slice may pull it low while this one
   drives it high, and U5 would join the two. INT's pull-up R19 (10 k to the bus 5 V)
-  is behind JP22, open by default: close JP22 with a 5 V controller that fits
-  none, leave it open with a 3.3 V controller wired straight to the bus. SI1
-  does not say who provides INT's pull-up.
+  is behind JP22, open by default. Leave it open: the controller's side pulls
+  INT up ([SI1](https://github.com/feastorg/bread-infra/blob/main/spec/slice/slice-interface-1.md#int-and-sync)).
 
 ### E-stop
 
