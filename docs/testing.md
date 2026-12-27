@@ -127,8 +127,8 @@ repeat it before you go on.
    27.0 to 24.6 V **it comes back by itself** (all from the TPS2663 sheet and the parts' tolerances).
    - Still on at 29 V: B down at once. D4 conducts from there. Check R53, R54 and U2. In both cases
      switch off, set B back to 12 V, and **take the bleeder out**.
-10. **The connectors.** B off, A and USB on. Both ends of F1 to F4 read 4.9 to 5.1 V, and so does J11 pin
-    1. J11 pins 11 to 14 read 3.2 to 3.4 V. A wire with sockets from pin 15 (GND) to each of them in
+10. **The connectors.** B off, A and USB on. Both ends of F1 to F4 read 4.9 to 5.1 V, and so does J11
+    pin 1. J11 pins 11 to 14 read 3.2 to 3.4 V. A wire with sockets from pin 15 (GND) to each of them in
     turn: C26, C27, C28 and C29 fall to 0 V, only one at a time. Keep the wire off pin 1.
 
 ## A motor
