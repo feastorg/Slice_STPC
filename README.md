@@ -206,7 +206,7 @@ the +5V total is 2.03 A: then take less from the encoder or AUX supply.
 | 4 | GPIO2 | SCLK | encoder SPI clock; also clocks the limit register |
 | 5 | GPIO3 | VM_EN | motor supply on, HIGH = on (U2 SHDN through R20; R7 holds it off) |
 | 6 | GPIO4 | CIPO | encoder SPI data in, from the port U10 selects |
-| 7 | GPIO5 | MOT_FLT | U2 fault, LOW on a latched fault, undervoltage or reverse current; HIGH with J1 unpowered |
+| 7 | GPIO5 | MOT_FLT | U2 fault, LOW on a latched fault, over-voltage, undervoltage or reverse current; HIGH with J1 unpowered |
 | 9, 10 | GPIO6, GPIO7 | TMC_TX, TMC_RX | TMC2209 UART (TX through 1 k, RX through 100 Ω, one wire to the sockets). **Needs a PIO UART:** the RP2040 has only UART1 CTS and RTS on these two pins |
 | 11, 12, 14, 15 | GPIO8-11 | STEP3, STEP2, STEP1, STEP0 | step pulses (100 Ω to each socket) |
 | 16, 17, 19, 20 | GPIO12-15 | DIR0, DIR1, DIR2, DIR3 | directions (100 Ω to each socket) |
