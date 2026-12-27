@@ -41,13 +41,19 @@ Each socket has four solder jumpers, set for the module fitted:
 | RST (3-pad) | 5th from EN | open; bridge to UART for modules that carry UART on this pin (BTT TMC2209 V1.3) | open, or bridge to SLP |
 
 MS1 and MS2 come bridged so that socket *n* answers at UART address *n*
-(A3: open/open, A4: MS1, A5: MS2, A6: both).
+(A3: open/open, A4: MS1, A5: MS2, A6: both). **They also set a TMC2209's microsteps** until firmware
+sets them over UART: 8 at A3, 32 at A4, 64 at A5 and 16 at A6 (TMC2209 data sheet, Rev. 1.09, section 3.4).
+A TMC2208 has another table.
+
+The UART line is also the TMC2209's PDN_UART pin. While it is low, the chip lowers its holding current by
+itself, to 53 % by default. A UART line at rest is high, and the holding current then stays at the full value.
+Firmware should set `pdn_disable` and choose the holding current with IHOLD (sections 3.4, 5.1 and 5.2).
 
 Each socket's RST has a 15 k pull-up to 3.3 V (R55-R58), so an A4988 or DRV8825 is out of reset with
 its RST jumper open. SLP has none: the module must pull it up itself, or bridge RST to SLP.
 The value is 15 k because the RST jumpers can also join UART. With all four bridged, the pull-ups are
 3.75 k in parallel, and R22 (1 k) pulls the line down to 0.69 V. With 10 k it would be 0.94 V, too near
-the TMC2209's low limit of about 0.99 V (0.3 of 3.3 V, not yet confirmed in its datasheet).
+the TMC2209's low limit of 0.99 V (0.3 of 3.3 V: data sheet, section 20.2).
 
 The board marks two corners of each socket, VM (pin 8) and DIR (pin 16). Match them to the module's
 own marks before fitting it: A5 and A6 are turned 180° from A3 and A4.
@@ -80,6 +86,9 @@ The lanes are 0.8 mm wide, and narrower where they pass socket pins and vias: 0.
 for up to 15 mm. **Order 1 oz inner copper**, as the order sheet says: at 0.7 A rms the narrowest
 lane then rises 9 K by IPC-2221 at the nominal 35 µm, and 21 K at 1 A. On 0.5 oz inner copper the
 same formula gives 29 K at 0.7 A at the nominal 17.5 µm, or 37 K at a finished 15.2 µm.
+
+These lanes set the 0.7 A, not the driver: the TMC2209's data sheet gives 1.4 A rms per coil as a design
+value (section 20.1).
 
 ## Encoders, limits and AUX header
 
@@ -168,8 +177,9 @@ Worst case, from the parts' datasheets:
 | **Total** | **81** |
 
 The Pico's datasheet asks for less than 300 mA outside the Pico, so about 220 mA is left. That is
-room for modules that take more than an A4988, up to about 60 mA each. I have not checked a
-TMC2209 module's logic current: read its datasheet first.
+room for modules that take more than an A4988, up to about 60 mA each. A TMC2209 takes 30 µA at most
+from this rail, without its pull-downs and output loads (data sheet, section 20.2). A module's other parts
+come on top: check its page.
 
 | +5V, from U1 (AP63205, 2 A) | A |
 | --- | --- |
@@ -269,7 +279,7 @@ and hide a stop from the firmware.
   J1's GND first and remove it last, supply off: with it loose, the bus ground carries all
   of it. Swapped wires short the supply through it, and Q1 and D3 do not stop that.
 - U2 cuts the motor supply off above 27.6 V (R53/R54 on OVP; 26.5-28.7 V with
-  1 % parts and U2's own ±2 %), below the TMC2209's 29 V limit; a 24 V supply has 10 %
+  1 % parts and U2's own ±2 %), below the 29 V up to which the TMC2209 works; a 24 V supply has 10 %
   headroom to the lowest trip.
 - An over-current or a thermal fault latches the motor supply off until GPIO3
   is cycled or the power is; GPIO5 reads LOW while latched. **An over-voltage does not latch:** the supply
@@ -283,7 +293,8 @@ and hide a stop from the firmware.
   (SMBJ26A) conducts: from 28.9-31.9 V at 1 mA, and about 0.7 V more per ampere. It takes 600 W for
   1 ms, or about 1 W for long, so it catches a short stop only. It does not cover a load that drives
   the motor (a falling weight), a long fast ramp, or a motor turned fast by hand, and it can let VM
-  pass the TMC2209's 29 V. Those need an external brake resistor.
+  pass the TMC2209's 29 V, and also 32 V, its absolute maximum with a motor (sections 19 and 20.1).
+  Those need an external brake resistor.
 - TMC2209 modules lose their UART settings when the motor supply is off:
   firmware sends them again after turning it on.
 - The bus jumpers JP1-JP4 are bridged by default; cut one to isolate that bus

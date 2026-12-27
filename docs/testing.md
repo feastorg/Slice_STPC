@@ -97,6 +97,7 @@ repeat it before you go on.
    vm, en = Pin(3, Pin.OUT, value=0), Pin(27, Pin.OUT, value=0)
    stop, flt = Pin(1, Pin.IN), Pin(5, Pin.IN)
    step, dr = Pin(11, Pin.OUT, value=1), Pin(12, Pin.OUT, value=0)
+   uart = Pin(6, Pin.OUT, value=0)
    def turn(n):
        for i in range(n):
            if not stop.value():
@@ -108,6 +109,11 @@ repeat it before you go on.
    hangs, or Ctrl-C ends it, the motor keeps its holding current, and gets warm.** Only `en.off()`, the
    stop lead or B takes that away. A lost USB link does not end a move while A is on. Never call `turn`
    in a loop: after a stop the next one would start by itself on release. GPIO1 stays an input.
+
+   `uart` low holds the modules' PDN_UART pin low. A TMC2209 then lowers its holding current by itself, to
+   about half within about a second of the last step (53 % by default: TMC2209 data sheet, Rev. 1.09,
+   sections 1.7, 3.4 and 5.1). This holds for a TMC2209 whose UART pin is joined to the UART jumper: see the
+   [README](../README.md#driver-sockets). On other modules the line moves SPREAD or MS3 instead, or nothing.
 7. **The hardware stop.** Switch off, clip the stop lead, open, from TP2 to J2 pin 6 ("ESTOP"), J1 empty.
    Switch on. Read the hole across from "VM" (enable, HIGH = off) in each socket.
    - `en.on()`: still 3.2 to 3.4 V, and `stop.value()` is 0. Close the stop lead: under 0.2 V, and
@@ -119,7 +125,7 @@ repeat it before you go on.
    limit **0.6 A**, polarity checked at the wire ends. Switch on: "VM" stays under 1 V. `vm.on()`: "VM"
    follows B within 0.2 V, `flt.value()` is 1, and B shows under 0.02 A. `vm.off()`: "VM" falls slowly.
    - "VM" is there without `vm.on()`: check R7, R20 and U2. It never comes: check Q1, U2 and R3 to R5.
-9. **The voltage limits.** Sockets still empty: a module would not survive this. Switch off, put the
+9. **The voltage limits.** Sockets still empty: a module may not survive this. Switch off, put the
    bleeder from a "VM" hole to the GND hole beside it, and leave it there for this step: without it the
    capacitors hold VM up and U2 reports a fault at once. Switch on, `vm.on()`. Lower B slowly: "VM" is
    cut off at 9.3 to 8.5 V, `flt.value()` is 0, and it comes back at 9.2 to 9.9 V on the way up. Then
@@ -146,8 +152,9 @@ repeat it before you go on.
     (J3). B's limit 1 A. Switch on, stop lead open.
     - `vm.on()`, `en.on()`: the shaft is free. Close the stop lead: it holds. It may twitch, and must not
       turn.
-    - `turn(1600)`: about one turn if the module makes 8 microsteps, as I expect with both address
-      jumpers open. Its page has the table. `dr.on()`, `turn(1600)`: back to the mark. `dr.off()`.
+    - `turn(1600)`: one turn of a 1.8° motor in about 2 s, as a TMC2209 makes 8 microsteps with both
+      address jumpers open (data sheet, section 3.4). `dr.on()`, `turn(1600)`: back to the mark.
+      `dr.off()`. A second after the move the shaft resists less: that is the lower holding current.
     - It hums or shakes: one coil is split between the pairs. Switch off, and measure again.
 13. **Stop the motor.** `turn(20000)`, and open the stop lead: it stops, the shaft is free, and `STOP`
     appears. A vertical axis would drop here. Close the lead: **it holds again by itself, and does not
@@ -158,9 +165,17 @@ repeat it before you go on.
       free, and VM goes off. A on: nothing holds or turns. If anything does: B off.
     - Switch off. The other three sockets the same way, steps 11 to 13. For `step` and `dr` take GPIO10
       and 13 (MOTOR 1), 9 and 14 (MOTOR 2), 8 and 15 (MOTOR 3). The address jumpers also set the
-      microsteps. I expect about 400 steps a turn for MOTOR 1, 800 for MOTOR 2 and 3200 for MOTOR 3:
-      check the module's page. MOTOR 1 then turns four times as fast. If it only hums, put `sleep_ms(4)`
-      in the lines.
+      microsteps (same section; a TMC2208 has another table), so these motors turn more slowly, and step
+      12's one turn takes more steps:
+
+      | Socket | Microsteps | One turn | It takes about | `turn(20000)` makes |
+      | --- | --- | --- | --- | --- |
+      | MOTOR 0 | 8 | `turn(1600)` | 2 s | 12.5 turns |
+      | MOTOR 1 | 32 | `turn(6400)` | 7 s | 3.1 turns |
+      | MOTOR 2 | 64 | `turn(12800)` | 14 s | 1.6 turns |
+      | MOTOR 3 | 16 | `turn(3200)` | 3.5 s | 6.3 turns |
+
+      Another number of turns: check that socket's MS1 and MS2 jumpers and the module's page.
 14. **On a Loaf** with its
     [e-stop](https://github.com/feastorg/Loaf_x004/blob/main/docs/controller-wiring/index.md#e-stop)
     wired and no other Slice in it. Switch off, and take A's wires and the stop lead off. JP5 is open. B
@@ -174,12 +189,15 @@ repeat it before you go on.
 ## At its limits
 
 15. **0.7 A.** Back on the bench as in step 12, A's polarity checked with the meter again. Set the limit to
-    0.7 A rms as in step 11, B's limit 2 A. `turn(1700000)` runs for about 30 minutes, and the stop lead or
-    Ctrl-C ends it. Then hold for 30 minutes. Stay beside it. Read the module's chip, U2 and the motor after
-    5, 15 and 30 minutes. **Open the stop lead at 100 °C on the chip or U2,** my own limit. Then fit a
-    heatsink, or set less current. With more modules and motors: hold them all at once, and turn one. B
-    stays under 4 A.
-16. **24 V.** Only if the module's page allows 28 V or more. Switch off. B's wires off J1, set it to 24.0
+    0.7 A rms as in step 11, B's limit 2 A. Give `uart.on()` after the lines of step 6: a TMC2209 then keeps
+    its full holding current, as it also does with a UART line at rest. `turn(1700000)` runs for about 30
+    minutes, and the stop lead or Ctrl-C ends it. Then hold for 30 minutes. Stay beside it. Read the
+    module's chip, U2 and the motor after 5, 15 and 30 minutes. **Open the stop lead at 100 °C on the chip
+    or U2,** my own limit. Then fit a heatsink, or set less current. With more modules and motors: hold them
+    all at once, and turn one. B stays under 4 A.
+16. **24 V.** Only if the module's page allows 28 V or more: the chip works up to 29 V, and 32 V is its
+    absolute maximum with a motor (data sheet, sections 19 and 20.1), but the module's own capacitors may be
+    rated for less. Switch off. B's wires off J1, set it to 24.0
     V on the meter, limit 1 A, output off. Then minus first, plus second. The motor stays on MOTOR 0.
     Switch on, `vm.on()`, `en.on()`, close the stop lead. `turn(600000)`, ten minutes: the chip stays
     below 100 °C, and VM, **on the oscilloscope**, stays under 25 V when the motor stops. Open the stop
@@ -202,6 +220,7 @@ encoder ports, which the
 | 5: +3V3 / +5V on USB alone | 3.2 to 3.4 V / under 1 V | | |
 | 9: VM goes, comes / is cut off, comes back | 8.5 to 9.3 V, 9.2 to 9.9 V / 26.5 to 28.7 V, 24.6 to 27.0 V | | |
 | 11, 15: current limit, sockets 0 to 3 | 0.3 A rms, then 0.7 A rms | | |
+| 12, 13: steps for one turn, sockets 0 to 3 | 1600, 6400, 12800, 3200 | | |
 | 15: hottest chip, U2 | below 100 °C | | |
 | 16: chip / highest VM at 24 V | below 100 °C / under 25 V | | |
 | 7, 8, 10, 12, 13 and 14: as written | yes | | |
